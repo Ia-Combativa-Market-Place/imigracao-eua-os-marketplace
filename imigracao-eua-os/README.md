@@ -40,7 +40,7 @@ Cobre o mapa principal do país: não-imigrante (B→TN e afins), green card (fa
 
 Marketplace público:
 
-`https://github.com/sbroggioadv/imigracao-eua-os-marketplace`
+`https://github.com/Ia-Combativa-Market-Place/imigracao-eua-os-marketplace`
 
 Settings → Plugins → Pessoal → “+” → cola a URL → instala `imigracao-eua-os` → `/start-imigracao` → `/imigracao`.
 

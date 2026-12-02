@@ -21,7 +21,7 @@ Marketplace oficial do **imigracao-eua-os** v0.1.1 (IA Combativa).
 ## Instalação
 
 1. Settings → Plugins → Pessoal → **+**
-2. Cole: `https://github.com/sbroggioadv/imigracao-eua-os-marketplace`
+2. Cole: `https://github.com/Ia-Combativa-Market-Place/imigracao-eua-os-marketplace`
 3. Instale `imigracao-eua-os`
 4. `/start-imigracao` → `/imigracao`
 
