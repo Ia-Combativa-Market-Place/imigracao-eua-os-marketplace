@@ -6,6 +6,44 @@
 > ⛔ Estes tres alertas sao os que **mudaram a pratica** e nao estao no treino de
 > nenhum modelo. O PA-2026-05 e a **TRAVA 2** do produto.
 
+> **Nota de 28/12/2026:** a série de 2026 já chegava ao **PA-2026-21**. Este anexo transcreve só três
+> (04, 05 e o de DNA, que é o **PA-2026-06**). Os demais estão no índice abaixo: abrir o PDF antes de citar.
+
+## Índice dos Policy Alerts de 2026 (conferido em 28/12/2026)
+
+Lista viva, a reler no dia: https://www.uscis.gov/policy-manual/updates
+
+| PA | Data | Assunto | PDF |
+|---|---|---|---|
+| PA-2026-01 | 08/05/2026 | *Deferred action* como uso extraordinário de discricionariedade | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260508-DeferredAction.pdf |
+| PA-2026-02 | 26/06/2026 | Organizações religiosas e continuidade do R-1 | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260626-ReligiousWorkersPeriodOfStay.pdf |
+| PA-2026-03 | 10/07/2026 | **Assinatura** válida em pedidos | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260710-SignatureRequirements.pdf |
+| PA-2026-04 | 13/07/2026 | **Advogados e representantes** (transcrito abaixo) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260713-AttorneysAndRepresentatives.pdf |
+| PA-2026-05 | 05/08/2026 | **Evidência, RFE e NOID** (transcrito abaixo) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-EvidentiaryStandards.pdf |
+| PA-2026-06 | 05/08/2026 | Teste de DNA em RFE (transcrito abaixo) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-DNAEvidence.pdf |
+| PA-2026-07 | 06/08/2026 | Listas de diplomatas estrangeiros acreditados | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260806-ChildrenBornToForeignDiplomaticOfficer.pdf |
+| PA-2026-08 | 12/08/2026 | ONGs em cerimônias administrativas de naturalização | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260812-VoterRegNatzCeremonies.pdf |
+| PA-2026-09 | 18/08/2026 | ***Public charge*** (regra final vigente em 18/09/2026) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260818-PublicChargeFinalRule.pdf |
+| PA-2026-10 | 25/08/2026 | **Investigação de vizinhança** na naturalização | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260825-InvestigationsForNatzEligibility.pdf |
+| PA-2026-11 | 31/08/2026 | Registro eleitoral por ONGs apartidárias em cerimônias; revoga o PA-2025-21 | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260831-VoterRegNatzCeremonies.pdf |
+| PA-2026-12 | 09/09/2026 | Registro de residência de filhos de funcionários de governo estrangeiro | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260909-ChildrenOfForeignGovernmentEmployees.pdf |
+| PA-2026-13 | 14/09/2026 | Encaminhamento para **revogação de naturalização** | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260914-RevocationReferrals.pdf |
+| PA-2026-14 | 23/09/2026 | Inadmissibilidade por tráfico de drogas, tráfico de pessoas e lavagem de dinheiro | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260923-CriminalInadmissibility.pdf |
+| PA-2026-15 | 23/09/2026 | **Contagem de dias** nos prazos (vigente em 23/10/2026) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260923-DefinitionOfDay.pdf |
+| PA-2026-16 | 27/10/2026 | Taxas do L-1 (efeito em 09/09/2026) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261027-IntracompanyTransfereeFees.pdf |
+| PA-2026-17 | 20/11/2026 | Integridade nas petições de *Special Immigrant Juvenile* | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJIntegrity.pdf |
+| PA-2026-18 | 20/11/2026 | Ajuste de status de *Special Immigrant Juvenile* | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJAdjustment.pdf |
+| PA-2026-19 | 09/12/2026 | **Mudança de endereço** (efeito em 08/01/2027) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf |
+| PA-2026-20 | 09/12/2026 | Reemissão de documentos seguros de viagem e identidade | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-SecureDocs.pdf |
+| PA-2026-21 | 18/12/2026 | ***Unlawful presence*** e saída com *advance parole* | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf |
+
+**Memorandos (PM) de naturalização, fora da série de PAs:**
+
+| Memo | Data | Assunto | PDF |
+|---|---|---|---|
+| PM-602-0188 | 15/08/2025 | Bom caráter: avaliação holística | https://www.uscis.gov/sites/default/files/document/policy-alerts/08.15.2025-Restoring_a_Good_Moral_Character_Evaluation_Standard_for_Aliens_Applying_for_Naturalization-Policy_Memorandum_FINAL.pdf |
+| PM-602-0201 | 04/11/2026 | Bom caráter: benefícios públicos e sustento | https://www.uscis.gov/sites/default/files/document/policy-alerts/PM-602-201-GMCPublicBenefits-20261104.pdf |
+
 ---
 
 ## PA-2026-05 — Evidence, Requests for Evidence, and Notices of Intent to Deny (05/08/2026)

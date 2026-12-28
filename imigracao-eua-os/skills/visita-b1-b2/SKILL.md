@@ -64,6 +64,14 @@ https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/v
 - Reaplicar = novo DS-160 + taxa + entrevista (valores só em https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html).
 - Exemplos de *ties*: emprego, moradia, relações familiares, obrigações no exterior.
 
+### Regras consulares de 2026 para B (conferido em 28/12/2026; reler no dia)
+
+- **Caução de visto (*visa bond*):** programa permanente desde 03/08/2026 (91 FR 48757; `22 CFR 41.11(c)`): o oficial pode exigir caução de solicitante B-1/B-2 nacional de país listado. A lista fica em travel.state.gov e aceita inclusões com 15 dias de aviso. **Brasil: não confirmado; checar a lista no dia.** Valor: só na página oficial. https://www.federalregister.gov/d/2026-15726  
+- **Renovação sem entrevista:** possível em casos restritos de B1/B2 válido ou vencido há menos de 12 meses. Requisitos em `entrevista-consular`. https://br.usembassy.gov/non-immigrant-visas-overview/  
+- **Onde agendar:** no país de residência ou nacionalidade. https://br.usembassy.gov/visas/  
+- **Nacionalidade:** a Proclamação 10998 restringe 39 países e **não cita o Brasil**; checar outra nacionalidade do cliente ou da família. https://www.federalregister.gov/d/2025-23570  
+- **Entrevista antecipada paga (B1/B2):** serviço opcional, só em postos selecionados, com regra temporária que vai até **31/12/2026** (91 FR 34768). Prorrogação **não confirmada; checar**. Valor só na página oficial. https://www.federalregister.gov/d/2026-11513
+
 ⛔ **Não prometer aprovação.** ⛔ **Não inventar percentual de recusa.** ⛔ **Não vender B-2 como “caminho fácil de morar e depois ajusto”.**
 
 ---
@@ -135,5 +143,5 @@ Processing times / fees: **só URL** — https://www.uscis.gov/g-1055 · página
 1. B = temporário + residência no exterior **não** abandonada.  
 2. **214(b)** é o núcleo — laços e propósito, sem garantia.  
 3. Zero emprego sob B. Zero estudo creditável sem COS F/M.  
-4. Zero taxa/cota/prazo de processamento hardcoded — só URL + data de consulta.  
+4. Zero taxa/cota/caução/prazo de processamento hardcoded — só URL + data de consulta.  
 5. Toda afirmação normativa: dispositivo + URL oficial de topo.

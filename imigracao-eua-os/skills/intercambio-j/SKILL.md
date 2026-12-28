@@ -1,6 +1,6 @@
 ---
 name: intercambio-j
-description: "Exchange visitor J-1 e dependente J-2. Programa designado, DS-2019, SEVIS I-901, categorias de intercâmbio. Exigência de residência no exterior de 2 anos — INA 212(e)/8 U.S.C. 1182(e) — e waiver (I-612 e vias). Regime de admissão em transição com F/I (91 FR 44976, vigência 15/09/2026). Use em J-1, DS-2019, 212(e), waiver, COS/EOS de intercambista. Nunca ignore o 212(e) no diagnóstico."
+description: "Exchange visitor J-1 e dependente J-2. Programa designado, DS-2019, SEVIS I-901, categorias de intercâmbio. Exigência de residência no exterior de 2 anos — INA 212(e)/8 U.S.C. 1182(e) — e waiver (I-612 e vias). O 212(e) também bloqueia mudança de status nos EUA (8 CFR 248.2). A regra do prazo fixo de admissão (91 FR 44976) foi anulada em 16/11/2026 e nunca vigorou. Use em J-1, DS-2019, 212(e), waiver, COS/EOS de intercambista. Nunca ignore o 212(e) no diagnóstico."
 ---
 
 # INTERCÂMBIO J-1 / J-2 — e o retorno de 2 anos (212(e))
@@ -10,7 +10,7 @@ description: "Exchange visitor J-1 e dependente J-2. Programa designado, DS-2019
 > Regulamento: `8 CFR` part 214 · https://www.ecfr.gov/current/title-8/chapter-I/part-214  
 > DOS Exchange Visitor: https://j1visa.state.gov/ · https://travel.state.gov  
 > SEVIS I-901: https://www.ice.gov/sevis/i901  
-> Transição D/S→fixo: **91 FR 44976** (17/07/2026 → efetiva **15/09/2026**) — mesma final rule de F e I.  
+> Regra do prazo fixo (F, J e I): **91 FR 44976** — **anulada em 16/11/2026**, nunca vigorou (ver seção 3).  
 > https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant
 
 **Gates:** `varredura-de-vigencia` · `trava-de-representacao` (💼/⚖️).
@@ -44,11 +44,15 @@ https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/v
 `8 U.S.C. 1182(e)` (INA 212(e)): certos J (e em casos, J-2) ficam sujeitos a **residência no país de nacionalidade ou última residência por 2 anos** antes de serem elegíveis a:
 
 - visto de imigrante / ajuste de status para LPR, e  
-- certas classificações não-imigrantes de trabalho (H e L, na arquitetura clássica do dispositivo),
+- certas classificações não-imigrantes de trabalho (H e L, na arquitetura clássica do dispositivo), e  
+- **mudança de status dentro dos EUA** para quase todas as categorias, inclusive **F-1 e O-1**: `8 CFR 248.2(a)(4)`. Exceções do próprio texto: A e G, e U (`248.2(b)`),
 
 **salvo** se obtiverem **waiver**.
 
+⛔ **J médico é mais restrito.** Quem teve J para **treinamento médico de pós-graduação** não muda de status dentro dos EUA **mesmo com waiver**, mesmo sem sujeição ao 212(e) ou depois de cumprir os 2 anos: `8 CFR 248.2(a)(3)`. Exceções: (1) waiver pedido por **agência federal interessada** ou **agência estadual de saúde**, que permite mudar para **H-1B** (`8 U.S.C. 1184(l)(2)(A)`: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title8-section1184); o regulamento só cita a via estadual, mas a lei cobre as duas. A mudança vem com contrato de pelo menos 3 anos: quem descumpre perde o acesso a outra mudança de status e ao *green card* até completar 2 anos no país de origem (`1184(l)(2)(B)`); (2) mudança para **U** (`248.2(b)`).
+
 URL estatuto: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title8-section1182  
+Mudança de status: https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-248/section-248.2  
 Orientação DOS/USCIS sobre 212(e) e waiver: buscar “Two-Year Home-Country Physical Presence Requirement” em https://travel.state.gov e https://www.uscis.gov (páginas oficiais no dia).
 
 ### Quem cai no 212(e) (estrutura — confirmar no caso)
@@ -56,10 +60,14 @@ Orientação DOS/USCIS sobre 212(e) e waiver: buscar “Two-Year Home-Country Ph
 O dispositivo e a prática DOS/USCIS ligam o 212(e) a, entre outros gatilhos típicos:
 
 - financiamento de governo (EUA ou país de origem);  
-- *skills list* / lista de habilidades do país;  
+- *skills list* / lista de habilidades do país (ver o quadro do Brasil abaixo);  
 - programas de educação médica de graduação / treino médico sob as regras do próprio 212(e) / 1182(j) quando aplicável.
 
+**Brasil e a *skills list*:** a lista vigente é a de **09/12/2024** (89 FR 97693, Doc. 2024-28718) e o **Brasil não consta nela**. O aviso diz que quem estava sujeito só por lista anterior deixa de estar se o seu país não foi designado na nova. Isso **não** afasta os outros gatilhos: financiamento de governo e treino médico continuam valendo para brasileiros. Na dúvida, pedir *Advisory Opinion* à Waiver Review Division do DOS.  
+https://www.federalregister.gov/d/2024-28718 — conferido em 28/12/2026; checar no dia se há lista mais nova.
+
 ⛔ **Não** afirmar “todo J tem 212(e)” nem “nenhum J tem”.  
+⛔ **Não** afirmar “brasileiro não tem 212(e)”: só o gatilho da lista caiu.  
 ✅ Ler o **DS-2019** (anotação de sujeição) + checagem no sistema/consular + texto do `1182(e)`.
 
 ### Waiver (visão de produto)
@@ -70,20 +78,18 @@ Fees: **só** https://www.uscis.gov/g-1055.
 
 Detalhe fino de cada via de waiver e prazos: **não hardcodar**; reler páginas DOS Waiver Review Division + USCIS no dia (`varredura-de-vigencia` se houver alerta).
 
-**Efeito prático:** um J com 212(e) **ativo e sem waiver** não “pula” para H-1B/L-1/green card como se o 212(e) não existisse. Diagnosticar **antes** de vender a próxima etapa.
+**Efeito prático:** um J com 212(e) **ativo e sem waiver** não “pula” para H-1B/L-1/green card como se o 212(e) não existisse — nem muda para F-1 ou O-1 **de dentro dos EUA** (`8 CFR 248.2(a)(4)`). Diagnosticar **antes** de vender a próxima etapa.
 
 ---
 
-## 3. Regime em transição (com F e I)
+## 3. Admissão: a regra do prazo fixo foi anulada (com F e I)
 
-Mesma final rule **91 FR 44976**:
+Mesma final rule **91 FR 44976**, publicada em **17/07/2026** com vigência prevista para 15/09/2026:
 
-- Publicada **17/07/2026**; efetiva **15/09/2026** (CRA caveat).  
-- Substitui **D/S** por **período fixo** + EOS perante o DHS.  
-- ⛔ Não escrever como se já estivesse 100% no eCFR consolidado **antes** da vigência.  
-- ✅ Após 15/09/2026: reler `8 CFR 214.2(j)` no eCFR.
-
-GAP assumido (corpus): texto amendatório extenso — grace periods por cenário e transição de quem já está em D/S **não** foram todos transcritos. Declarar gap se o detalhe não estiver no eCFR lido.
+- **Adiada** por liminar em **14/09/2026** e **anulada** por sentença em **16/11/2026** — *Presidents' Alliance v. DHS*, **1:26-cv-13799** (D. Mass.), Doc. 73. **Nunca vigorou.**  
+- Fontes oficiais: ordem de 14/09: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_26-cv-13799/pdf/USCOURTS-mad-1_26-cv-13799-0.pdf · https://www.ice.gov/sevis/whats-new · https://www.uscis.gov/i-539 — conferido em 28/12/2026. O DHS avalia os próximos passos: **reler no dia**.  
+- ✅ Vale o regime anterior: D/S, limitado ao período do **DS-2019** mais **30 dias** para viagem (`8 CFR 214.2(j)(1)(ii)`, texto anterior à regra). Extensão por **novo DS-2019** (`214.2(j)(1)(iv)`).  
+- ⛔ **Armadilha:** a versão do eCFR de 22/12/2026 ainda exibe o texto anulado, sem aviso. Usar a versão anterior à regra: https://www.ecfr.gov/on/2026-09-14/title-8/chapter-I/subchapter-B/part-214/section-214.2
 
 ---
 
@@ -99,9 +105,9 @@ GAP assumido (corpus): texto amendatório extenso — grace periods por cenário
 
 | Frente | Entrega |
 |---|---|
-| 👤 | Entender o programa, DS-2019, SEVIS fee (URL), se o 212(e) **aparece** no papel, e que green card/H/L podem estar bloqueados até cumprir ou waivar |
+| 👤 | Entender o programa, DS-2019, SEVIS fee (URL), se o 212(e) **aparece** no papel, e que green card/H/L **e a mudança de status nos EUA** podem estar bloqueados até cumprir ou waivar |
 | 💼 | Match programa designado; dossiê; **alerta 212(e) na proposta** — não esconder; taxa só URL; sem garantia de visto |
-| ⚖️ | Sujeição 212(e); **identificar a base do waiver primeiro** (forma/fluxo variam — I-612 só se a base exigir); COS/EOS pós-regra 2026; RFE; linha geográfica `292.1` |
+| ⚖️ | Sujeição 212(e); **identificar a base do waiver primeiro** (forma/fluxo variam — I-612 só se a base exigir); COS barrado por `248.2(a)(4)` se houver 212(e) sem waiver, e por `248.2(a)(3)` para J médico mesmo com waiver (exceção: waiver por agência federal ou estadual, `8 U.S.C. 1184(l)`); EOS pelo regime anterior à regra anulada; RFE; linha geográfica `292.1` |
 
 **TRAVA 2:** dossiê completo antes de protocolar (negativa sem RFE/NOID desde 05/08/2026).
 
@@ -111,14 +117,14 @@ GAP assumido (corpus): texto amendatório extenso — grace periods por cenário
 
 1. Diagnóstico: categoria J no DS-2019 + **212(e) sim/não/incerto**.  
 2. Se incerto: checar DOS/USCIS + sponsor.  
-3. Se 212(e) e o plano é H/L/LPR: skill de waiver **antes** da petição seguinte.  
+3. Se 212(e) e o plano é H/L/LPR **ou mudar de status nos EUA**: skill de waiver **antes** da petição seguinte. J médico: checar `248.2(a)(3)` e `8 U.S.C. 1184(l)` primeiro.  
 4. Consular: `dossie-consular-ds160` · `entrevista-consular`.  
-5. Pós-15/09/2026: eCFR `214.2(j)`.
+5. Admissão e extensão: seção 3 — não usar o eCFR atual de `214.2(j)` sem retirar o texto anulado.
 
 ## Guard
 
 1. J = programa designado + residência no exterior não abandonada.  
-2. **212(e)** é trava de carreira — diagnosticar sempre.  
+2. **212(e)** é trava de carreira — diagnosticar sempre; bloqueia também COS nos EUA.  
 3. Waiver não é automático; I-612 e vias oficiais.  
-4. Transição 17/07/2026 → 15/09/2026 (com F/I).  
+4. Regra do prazo fixo **anulada em 16/11/2026** — reler ICE/USCIS no dia.  
 5. Zero taxa hardcoded. Dispositivo + URL de topo.

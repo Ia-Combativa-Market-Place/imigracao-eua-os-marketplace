@@ -1,12 +1,13 @@
 ---
 name: investidor-tratado-e
-description: "E-1 treaty trader, E-2 treaty investor e E-3 Australian specialty. ⛔ Elegibilidade E-1/E-2 pela nacionalidade brasileira: CHECAR AO VIVO a lista oficial DOS (travel.state.gov) com URL+data — não hardcodar ausência/presença. Saídas se a lista do dia não incluir o Brasil: outra nacionalidade legítima de país tratado, ou outras letras (L, H, O, EB-5 etc.). Use em E-2, E-1, tratado, investimento tratado, 'brasileiro pode E-2?'."
+description: "E-1 treaty trader, E-2 treaty investor e E-3 Australian specialty. ⛔ O Brasil NÃO tem tratado E com os EUA (Embaixada dos EUA no Brasil, conferido em 28/12/2026): nacionalidade só brasileira não dá E-1/E-2. Reler no dia. Saídas: outra nacionalidade legítima de país tratado, ou outras letras (L, H, O, EB-5 etc.). Use em E-2, E-1, tratado, investimento tratado, 'brasileiro pode E-2?'."
 ---
 
 # INVESTIDOR / TRADER TRATADO E — E-1 / E-2 / E-3
 
 > **Camada C3 · Não-imigrante.** Frentes: 👤 imigrante · 💼 comercial · ⚖️ advogado.  
 > Estatuto: `8 U.S.C. 1101(a)(15)(E)` · *substantial* `1101(a)(45)`.  
+> Brasil sem tratado E: https://br.usembassy.gov/treaty-trader-and-treaty-investor-visas/  
 > Lista de países com tratado: **só** a página oficial DOS no dia —  
 > https://travel.state.gov (buscar “Treaty Countries” / U.S. Visas E-1 E-2).  
 > Visão geral DOS: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/all-visa-categories.html  
@@ -19,22 +20,25 @@ description: "E-1 treaty trader, E-2 treaty investor e E-3 Australian specialty.
 
 ## ⛔ Bloco obrigatório — Brasil e o E-2 (pergunta nº 1)
 
-**Brasil — elegibilidade E-1/E-2 pela nacionalidade brasileira: CHECAR AO VIVO** na lista oficial do Department of State (`travel.state.gov`), com URL direta e data. Enquanto a lista do dia não for aberta: **NÃO COMPROVADO** neste corpus. Se confirmada a ausência, então explicar o efeito e analisar eventual **outra nacionalidade** legítima.
+**O Brasil não tem tratado E com os Estados Unidos.** A Embaixada afirma: “The United States and Brazil do not have such a treaty.” Quem tem **só** a nacionalidade brasileira **não** se qualifica a E-1/E-2. Brasileiro que também é nacional de país tratado **pode** pedir por essa outra nacionalidade.  
+https://br.usembassy.gov/treaty-trader-and-treaty-investor-visas/ — conferido em 28/12/2026; **reler no dia**, porque tratado pode mudar.
+
+No Brasil, o pedido de E-1/E-2 é feito **só** no Consulado-Geral em **São Paulo** (mesma página).
 
 Consequências de produto:
 
 | Frase | Status |
 |---|---|
-| “Brasileiro monta E-2 direto pela nacionalidade brasileira” | ⛔ Só após **CHECAR AO VIVO** a lista DOS; se o Brasil **não** constar no dia, é falso |
+| “Brasileiro monta E-2 direto pela nacionalidade brasileira” | ⛔ **Falso** — não há tratado E entre Brasil e EUA |
 | “Basta investir X dólares que vira E-2” | ⛔ Falso **e** viola TRAVA 3 se inventar valor |
-| “Confira a lista DOS de Treaty Countries no dia” | ✅ Obrigatório — a lista **pode** mudar por ato soberano |
+| “Confira a lista DOS de Treaty Countries no dia” | ✅ Obrigatório para a **outra** nacionalidade — a lista **pode** mudar por ato soberano |
 | “Há saídas se o cliente tiver **outra nacionalidade** de país tratado” | ✅ Se a nacionalidade for **real**, *in good standing*, e a lista DOS incluir esse país — dual nationality é análise de fato + direito, não atalho de marketing |
 
-✅ **Sempre** abrir a lista oficial em https://travel.state.gov no dia da consulta e citar **data da leitura**.  
-⛔ **Nunca** inventar que o Brasil “entrou no tratado” sem a página DOS.  
+✅ **Sempre** abrir a página da Embaixada e a lista oficial em https://travel.state.gov no dia da consulta e citar **data da leitura**.  
+⛔ **Nunca** dizer que o Brasil “entrou no tratado” sem página oficial do DOS ou da Embaixada.  
 ⛔ **Nunca** usar blog de escritório como prova de tratado.
 
-### Saídas reais quando **não** há tratado E-1/E-2
+### Saídas reais para quem só tem nacionalidade brasileira
 
 Não inventar “E-2 brasileiro”. Mapear alternativas honestas (outras skills):
 
@@ -96,8 +100,8 @@ Cônjuges E: USCIS publica employment authorization **incident to status** em c�
 
 | Frente | Entrega |
 |---|---|
-| 👤 | Resposta clara: abrir lista DOS no dia; se Brasil **não** constar e não houver outra nacionalidade tratada, **≠ E-2**; mapa de alternativas |
-| 💼 | **Não vender E-2 “BR garantido”**; só após lista do dia; se dual nationality legítima, package investment + counsel; contrato sem promessa de visto; fees só URL |
+| 👤 | Resposta clara: o Brasil **não** tem tratado E; sem outra nacionalidade tratada, **não há E-2**; mapa de alternativas |
+| 💼 | **Não vender E-2 a quem só é brasileiro**; se dual nationality legítima e país na lista do dia, package investment + counsel; contrato sem promessa de visto; fees só URL |
 | ⚖️ | Memorial E-1/E-2 para nacional de país tratado; corporate + immigration; COS I-129; linha `292.1` |
 
 **TRAVA 2:** dossiê completo se houver petição USCIS.
@@ -106,7 +110,7 @@ Cônjuges E: USCIS publica employment authorization **incident to status** em c�
 
 ## Guard
 
-1. **E-1/E-2 pela nacionalidade BR** — **CHECAR AO VIVO** a lista DOS (URL+data); não afirmar ausência/presença de memória.  
+1. **E-1/E-2 pela nacionalidade BR: não existe** — sem tratado (Embaixada, conferido em 28/12/2026). Reler a página no dia e citar URL + data.  
 2. E-3 = Austrália.  
 3. Sem número de investimento mínimo inventado.  
 4. Nacionalidade tratada é **fato jurídico**, não marketing.  

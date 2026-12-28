@@ -1,6 +1,15 @@
 # Naturalizacao — residencia, presenca e bom carater
 
 > **Fonte:** eCFR, Titulo 8, *up to date as of* 2026-08-04.
+>
+> **Nota de 28/12/2026 (a transcrição abaixo não foi alterada):**
+>
+> - **319.1(a)(3) conflita com o estatuto.** O regulamento conta os 3 anos de união marital até o **exame**; o USCIS segue a INA 319(a) e conta até o **protocolo**: *"The corresponding regulation conflicts with the statute"*. https://www.uscis.gov/policy-manual/volume-12-part-g-chapter-3
+> - **316.5(c)(1)(ii):** após ausência de 1 ano ou mais, com 4 anos e 6 meses de retorno (via de 3 anos: 2 anos e 6 meses) deixa de haver presunção de quebra. https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3
+> - **316.10:** ler com os memorandos de 15/08/2025 (avaliação holística) e de 04/11/2026 (benefícios públicos e sustento) — `bom-carater-gmc`.
+> - **Investigação de vizinhança:** PA-2026-10, de 25/08/2026. https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260825-InvestigationsForNatzEligibility.pdf
+> - **N-400:** edição 01/30/26 é a única aceita a partir de 19 de janeiro de 2027. https://www.uscis.gov/n-400
+> - Reler no dia: https://www.ecfr.gov/current/title-8
 
 
 ---

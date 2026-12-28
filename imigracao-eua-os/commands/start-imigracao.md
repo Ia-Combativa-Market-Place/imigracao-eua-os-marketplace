@@ -1,5 +1,5 @@
 ---
-description: Onboarding do plugin imigracao-eua-os. Por botões: frente (imigrante/comercial/advogado), destino (EUA nesta versão), situação atual e urgência. Use na primeira abertura ou para reconfigurar.
+description: "Onboarding do plugin imigracao-eua-os. Por botões: frente (imigrante/comercial/advogado), destino (EUA nesta versão), situação atual e urgência. Use na primeira abertura ou para reconfigurar."
 ---
 
 # /start-imigracao

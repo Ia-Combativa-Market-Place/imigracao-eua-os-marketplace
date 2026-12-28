@@ -69,7 +69,7 @@ Resposta a RFE: skill `resposta-a-rfe-noid`.
 | C1 | Petição base (I-130 / I-140 / EB-5 etc.) | Prova de vínculo, labor, investimento; dossiê incompleto |
 | C2 | Aprovação da petição | RFE/NOID/negativa; revogação |
 | C3 | *Priority date* corrente? | **Visa Bulletin do mês** — https://travel.state.gov — ler no dia |
-| C4 | Escolha **AOS (I-485)** vs **consular (NVC/DS-260)** | Elegibilidade 245; presença; risco de saída com UP — `ajuste-x-consular` |
+| C4 | Escolha **AOS (I-485)** vs **consular (NVC/DS-260)** | Elegibilidade 245; presença; risco de saída com UP, inclusive com *advance parole* — `ajuste-x-consular`. Caso consular de brasileiro parado em 2026: a pausa foi anulada em 21/08/2026, com recurso — `imigrante-x-nao-imigrante` |
 | C5 | *Affidavit of support* / exames / civil docs | I-864 incompleto; ponte BR (certidão, apostila) |
 | C6 | Entrevista / decisão LPR | Inadmissibilidade 212(a); fraude |
 | C7 | Condicional (se houver) → remoção de condições | Casamento/investimento não sustentado |
@@ -91,9 +91,19 @@ Ajuste: `8 U.S.C. 1255` — https://uscode.house.gov/view.xhtml?req=granuleid:US
 | # | Marco | O que trava |
 |---|---|---|
 | E1 | Ler o notice (RFE/NOID/NTA/decisão) | Prazo no **documento**, não na memória |
-| E2 | Quem representa | 292.1 — inland: só hipóteses fechadas de 292.1(a)(1)-(5) (cada qual sob seus requisitos); só-OAB não é *attorney* de 8 CFR 1.2. Fora: (a)(6)+G-28I discricionário. EOIR: chapter V separado |
+| E2 | Quem representa | 292.1 — inland: só hipóteses fechadas de 292.1(a)(1)-(5) (cada qual sob seus requisitos); só-OAB não é *attorney* de 8 CFR 1.2. Fora: (a)(6)+G-28I, discricionário e só em matéria decidida inteiramente em escritório do USCIS no exterior (nenhum no Brasil, conferido em 28/12/2026). EOIR: chapter V separado |
 | E3 | Resposta / motion / recurso | Tese + prova; prazo teto |
-| E4 | EOIR / BIA / AAO | Só com representação autorizada — `removal-eoir-bia-aao` |
+| E4 | EOIR / BIA / AAO | Só com representação autorizada — `removal-eoir-bia-aao`. Recurso ao **BIA**: o corte para 10 dias foi **adiado** por ordem judicial de 16/12/2026; segue em **30 dias**, em caráter **provisório**. ⚠️ Agendar para **10 dias** e reler o docket antes. O eCFR exibe 10 — ver `removal-eoir-bia-aao` |
+
+### Marco permanente — mudança de endereço (conferido em 28/12/2026)
+
+Base: INA 265 (`8 U.S.C. 1305`) · `8 CFR 265.1` · PA-2026-19, publicado em 09/12/2026, com efeito em 08/01/2027 — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf · alerta: https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements
+
+- Avisar o **USCIS em 10 dias**, com ou sem pedido pendente. O dever já está na lei; não espera 08/01/2027.  
+- Como: conta online do USCIS ou form **AR-11** (https://www.uscis.gov/ar-11). ⛔ Avisar só o correio (**USPS**) **não vale**.  
+- Exceções: status **A ou G** e estada inferior a **30 dias**.  
+- Descumprir é infração penal (multa, prisão de até 30 dias) e pode levar à **remoção**. Também faz perder notice e prazo.  
+- Caso no EOIR: avisar **também** o EOIR, pelo form **EOIR-33**. No recurso ao **BIA**, em **5 dias úteis** (`8 CFR 1003.38(e)` — https://www.ecfr.gov/current/title-8/section-1003.38). Na corte de imigração, em **5 dias** (`8 CFR 1003.15(d)(2)` — https://www.ecfr.gov/current/title-8/section-1003.15). Um aviso não substitui o outro.
 
 ---
 
@@ -105,6 +115,8 @@ Ajuste: `8 U.S.C. 1255` — https://uscode.house.gov/view.xhtml?req=granuleid:US
 - Tipo: A|B|C|D|E (+ categoria)
 - Situação atual: [marco em que o caso ESTÁ]
 - Fora de status / UP? [sim→barras-3-10-anos]
+- Saídas dos EUA: data + documento usado
+- Endereço atualizado no USCIS (e no EOIR, se em corte)? sim | não
 
 ### Marcos
 | Ordem | Marco | Status (feito/pendente/bloqueado) | O que trava | Fonte/URL se móvel |
@@ -133,7 +145,8 @@ Processing times (se o usuário insistir em “quanto demora”): mandar https:/
 |---|---|
 | **TRAVA 2** PA-2026-05 | Marco “protocolar” exige dossiê completo — skill `dossie-pre-protocolo` |
 | **TRAVA 3** | Nenhum cut-off/fee/processing no corpo |
-| **UP / barras** | Saída após UP pode **inserir** anos de bloqueio — `barras-3-10-anos` |
+| **UP / barras** | Saída após UP pode **inserir** anos de bloqueio — `barras-3-10-anos`. Saída a partir de **14/08/2026** com *advance parole* ou documento de TPS **também conta** (`8 USCIS-PM O.5`; PA-2026-21, https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf). Registrar **data** e **documento** de cada saída |
+| **Endereço** | Mudou → USCIS em 10 dias; no EOIR, também o EOIR-33 (5 dias no tribunal; 5 dias úteis no BIA) |
 | **Linha geográfica** | Marcos de “audiência / field office / EOIR” exigem rep autorizada |
 | **PM ≠ lei** | Marco legal vem do estatuto/CFR; PM guia o oficial |
 
@@ -141,7 +154,7 @@ Processing times (se o usuário insistir em “quanto demora”): mandar https:/
 
 ## O que esta skill **não** faz
 
-- Não calcula dias de processamento nem de *unlawful presence*.
+- Não calcula dias de processamento do governo nem de *unlawful presence*.
 - Não redefine elegibilidade (isso é o diagnóstico).
 - Não redige resposta a RFE (só posiciona o marco).
 - Não promete data de entrevista ou de green card.
@@ -152,7 +165,7 @@ Processing times (se o usuário insistir em “quanto demora”): mandar https:/
 
 ## Guard
 
-1. Marcos + **o que trava** cada um — sem número de prazo de governo.  
+1. Marcos + **o que trava** cada um — sem número de prazo de **decisão** do governo. Prazo legal que corre contra o cliente (endereço, recurso) entra, com dispositivo e data da conferência.  
 2. Fila e cut-off só com Visa Bulletin / fonte do dia.  
 3. RFE: prazo do notice; correio internacional +3 (`103.8(b)`), não +14.  
 4. Fora de status → não montar linha “otimista” sem `barras-3-10-anos`.  

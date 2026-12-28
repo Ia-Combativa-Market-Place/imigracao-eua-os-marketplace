@@ -29,7 +29,7 @@ Form típico de classificação: **I-360** — https://www.uscis.gov/i-360
 
 | Linha | Ideia em uma frase | Onde aprofundar |
 |---|---|---|
-| **SIJ** (*Special Immigrant Juvenile*) | Menor sob corte juvenil / custódia estatal com reunificação inviável por abuso/negligência/abandono; consentimento DHS | Página SIJ USCIS + `1101(a)(27)(J)` + `8 CFR 204` SIJ; AOS com regras próprias em `245.1` |
+| **SIJ** (*Special Immigrant Juvenile*) | Menor sob corte juvenil / custódia estatal com reunificação inviável por abuso/negligência/abandono; consentimento DHS | Página SIJ USCIS + `1101(a)(27)(J)` + `8 CFR 204` SIJ; AOS com regras próprias em `245.1`. Desde **20/11/2026** (pendentes e novos): AOS exige **discricionariedade** favorável e a petição aprovada pode ser revogada (PA-2026-18: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJAdjustment.pdf); I-360 aprovado **não** dá status, presença legal nem direito a pedir EAD; protocolar **antes** dos 21 anos, sem contar com agendamento de última hora (PA-2026-17: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJIntegrity.pdf) |
 | **Trabalhador religioso** | Ministro / vocação religiosa / ocupação religiosa em org *nonprofit* com tempo mínimo de filiação/trabalho | EB-4 religious; tetos internos no estatuto — ler `1153` e página USCIS; **não** confundir com não-imigrante **R** |
 | **Empregado governo EUA no exterior / AIT** | Serviço fiel por período longo + recomendação | `1101(a)(27)(D)` e correlatos |
 | **Militar** (*armed forces* special immigrant) | Serviço honorável em faixas de tempo + recomendação do departamento | `1101(a)(27)(K)` |
@@ -47,8 +47,8 @@ Estas **não** são “EB”, mas estão no catálogo de green card do USCIS:
 |---|---|---|
 | **Asylee** | 1+ ano após grant de asilo → I-485 asylee | Páginas *Green Card for Asylees* + asilo (C5) |
 | **Refugee** | 1+ ano após admissão → I-485 refugee | *Green Card for Refugees* |
-| **T / U nonimmigrant → adjustment** | Após status T/U e requisitos de tempo/ajuda à lei | Páginas T/U adjustment USCIS |
-| **VAWA** | Self-petition I-360 + AOS/CP se elegível | Family + VAWA pages |
+| **T / U nonimmigrant → adjustment** | Após status T/U e requisitos de tempo/ajuda à lei. Status U dado **dentro** dos EUA não é “admissão” para o 245(a); a via é 245(m) | Páginas T/U adjustment USCIS · PA-2025-25: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20251103-AOSAdmission.pdf |
+| **VAWA** | Self-petition I-360 + AOS/CP se elegível; prova primária e residência durante a relação, desde 22/12/2025 | Family + VAWA pages · PA-2025-33: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20251222-VAWASelf-Petitioners.pdf |
 | **TPS** | **Não** é green card por si; *designado* ≠ *vigente* | `varredura-de-vigencia` + country page — LPR só se **outra** base existir |
 
 ⛔ TPS **não** vira green card automático.  
@@ -82,7 +82,8 @@ Para cada uma: **zero** cota/taxa/prazo nesta skill → página do form + G-1055
 | Fila EB-4 | Priority date = aceitação I-360 (hub priority dates) + Bulletin |
 
 AOS × CP: `ajuste-x-consular`.  
-Inadmissibilidade: C5 / `8 U.S.C. 1182`.
+Inadmissibilidade: C5 / `8 U.S.C. 1182`.  
+*Public charge*: várias destas vias são **isentas** (asilados, refugiados, SIJ, T, U, VAWA, Cuban Adjustment, registry) — lista em `affidavit-of-support`.
 
 ---
 

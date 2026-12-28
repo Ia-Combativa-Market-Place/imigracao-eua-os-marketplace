@@ -1,6 +1,6 @@
 ---
 name: entrevista-e-juramento
-description: "Entrevista de naturalização (exame do N-400, inglês/civics) e Oath of Allegiance. ⛔ O juramento NÃO obriga renunciar à cidadania brasileira: o DOS descreve dual nationality como possível sob a lei dos EUA; perda da nacionalidade BR é matéria da Constituição brasileira, não da lei americana. Use em prep do dia da entrevista, cerimônia e dúvidas de dupla cidadania. Sem mito, sem taxa hardcoded."
+description: "Entrevista de naturalização (exame do N-400, inglês/civics) e Oath of Allegiance. ⛔ O juramento NÃO obriga renunciar à cidadania brasileira: o DOS descreve dual nationality como possível sob a lei dos EUA; perda da nacionalidade BR é matéria da Constituição brasileira, que desde a EC 131/2023 exige pedido expresso à autoridade brasileira. Trata também da cidadania automática do filho menor (INA 320) e do risco de revogação. Use em prep do dia da entrevista, cerimônia e dúvidas de dupla cidadania. Sem mito, sem taxa hardcoded."
 ---
 
 # ENTREVISTA E JURAMENTO — e a dupla cidadania sem mito
@@ -10,6 +10,7 @@ description: "Entrevista de naturalização (exame do N-400, inglês/civics) e O
 > https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test  
 > Oath / PM: https://www.uscis.gov/policy-manual/volume-12-part-j-chapter-2  
 > Dual nationality (DOS): https://travel.state.gov/content/travel/en/legal/travel-legal-considerations/Relinquishing-US-Nationality/Dual-Nationality.html  
+> Nacionalidade brasileira: CF, art. 12, §§ 4º e 5º, na redação da EC 131/2023 — https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm  
 > Gates: `varredura-de-vigencia` · `trava-de-representacao` se houver representante.
 
 ## 1. Fluxo do dia da entrevista (exame)
@@ -33,6 +34,8 @@ Base procedimental: INA 335 · `8 CFR` part 335 (exame) · página *Interview an
 3. Planilha de viagens atualizada até a véspera.  
 4. Checklist GMC **voto/DMV/crime** já rodado (`bom-carater-gmc`).  
 5. Estudar civics no regime correto (`teste-civico-2025`).  
+   - **Antes** da entrevista pode haver **investigação de vizinhança** (PA-2026-10, 25/08/2026; `12 USCIS-PM B.2` — https://www.uscis.gov/policy-manual/volume-12-part-b-chapter-2). Quem já protocolou também é alcançado. Levar, se ainda não enviou, pelo menos duas cartas de quem conhece a pessoa, não familiares. Ver `n400-elegibilidade`.  
+   - Se recebeu benefício público, deve pensão ou assinou I-864, preparar a prova (memo de 04/11/2026, `bom-carater-gmc`).  
 6. Responder só o perguntado; **não** inventar; se não souber, dizer que não sabe.  
 7. Intérprete: só nas hipóteses permitidas (ex.: isenção de inglês) — não usar “amigo tradutor” fora da regra.
 
@@ -76,20 +79,31 @@ Há tensão **aparente** entre a linguagem do Oath (“renounce … allegiance �
 |---|---|
 | **Oath (naturalização US)** | Compromisso de lealdade aos EUA e renúncia de *allegiance* no sentido do juramento federal |
 | **DOS / dual nationality** | EUA **não** impõem, como regra geral, escolha exclusiva de uma nacionalidade |
-| **Perda da nacionalidade brasileira** | É matéria da **Constituição e legislação brasileiras**, **não** da lei americana de naturalização |
+| **Perda da nacionalidade brasileira** | É matéria da **Constituição brasileira**, **não** da lei americana. Desde a **EC 131/2023**, naturalizar-se em outro país **não** é causa de perda: é preciso **pedido expresso** à autoridade brasileira |
 
-### O que **não** afirmar sem fonte BR
+### O lado brasileiro — CF, art. 12, § 4º, depois da EC 131/2023
 
-- ⛔ “O Brasil aceita dupla automaticamente em todo caso.”  
+https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm
+
+O brasileiro só perde a nacionalidade em duas hipóteses:
+
+- **inciso I** — cancelamento da **naturalização brasileira** por sentença judicial (fraude no processo ou atentado contra a ordem constitucional e o Estado Democrático). Não atinge o brasileiro nato;  
+- **inciso II** — quem *"fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia"*.
+
+As antigas alíneas sobre aquisição de outra nacionalidade foram **revogadas**. O **§ 5º** diz que a renúncia não impede o interessado de **readquirir** a nacionalidade brasileira originária.
+
+### O que **não** afirmar
+
+- ⛔ “O Brasil tira a nacionalidade de quem se naturaliza americano.” Era a regra antiga; caiu com a EC 131, em vigor desde 04/10/2023.  
 - ⛔ “Naturalizar nos EUA cancela o passaporte BR no ato.”  
 - ⛔ “O Oath americano é o ato que a Constituição brasileira trata como perda.”
 
-Para o **lado brasileiro** (CF art. sobre perda de nacionalidade, exceções, passaporte, eleitoral BR): orientar a consultar **fontes oficiais brasileiras** (Planalto / Justiça / PF / cartório eleitoral) ou counsel **brasileiro** — fora do escopo de “o USCIS disse”.  
+Para perda **já declarada** antes da EC 131/2023, reaquisição, passaporte e situação eleitoral: **fontes oficiais brasileiras** (Planalto / Ministério da Justiça / PF / Justiça Eleitoral) ou advogado **brasileiro** — fora do escopo de “o USCIS disse”.  
 Esta skill **não** substitui parecer de direito constitucional BR.
 
 ### Linguagem segura 👤
 
-> “O juramento americano é um compromisso de lealdade aos Estados Unidos. O Departamento de Estado americano explica que a lei dos EUA, em geral, não obriga a pessoa a ficar com uma só nacionalidade. Se a sua nacionalidade brasileira continua ou não depois da naturalização americana depende da **lei brasileira**, não do texto do Oath sozinho. Confira no Brasil com fonte oficial ou advogado brasileiro antes de decidir.”
+> “O juramento americano é um compromisso de lealdade aos Estados Unidos. O Departamento de Estado americano explica que a lei dos EUA, em geral, não obriga a pessoa a ficar com uma só nacionalidade. Do lado brasileiro, quem decide é a Constituição: desde outubro de 2023 (EC 131), o brasileiro **nato** só perde a nacionalidade se **pedir expressamente** a perda à autoridade brasileira. Naturalizar-se americano, por si, não é esse pedido. Se você já teve a perda declarada antes disso, fale com um advogado brasileiro.”
 
 ---
 
@@ -98,12 +112,16 @@ Esta skill **não** substitui parecer de direito constitucional BR.
 - Certificate of Naturalization (documento de cidadania).  
 - Atualizar SSN, passaporte americano (DOS), *voter registration* **já como cidadão** (aí o voto é lícito).  
 - Green card deixa de ser o status — guardar o certificado.  
-- Filhos/cônjuge: naturalização **não** naturaliza a família automaticamente (há vias próprias — fora deste skill).
+- **Cônjuge:** não se naturaliza junto; precisa da própria via.  
+- **Filho menor:** pode virar cidadão **automaticamente**, sem N-400 (INA 320 · `12 USCIS-PM H.4` — https://www.uscis.gov/policy-manual/volume-12-part-h-chapter-4). Condições, todas presentes **ao mesmo tempo, antes dos 18 anos**: filho de cidadão americano (nato **ou naturalizado**), LPR, residindo nos EUA sob guarda **legal e física** desse genitor. ⚠️ **Enteado não entra**, embora conte como filho para visto: só se houver adoção que cumpra os requisitos (`12 USCIS-PM H.2`: https://www.uscis.gov/policy-manual/volume-12-part-h-chapter-2). **Adotado** tem requisitos próprios. Filho que **mora fora dos EUA**, em regra, não entra por aqui (exceção: família de militar ou servidor do governo dos EUA lotado fora, `12 USCIS-PM H.4`); ver INA 322. Prova: passaporte americano ou N-600 (https://www.uscis.gov/n-600). ⛔ Não protocolar N-400 para esse filho nem dizer que “a família não ganha nada”.  
+- **Revogação:** em pedido ligado a cidadão americano, o USCIS verifica se a cidadania foi obtida licitamente e pode encaminhar o caso para revogação (PA-2026-13, 14/09/2026 — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260914-RevocationReferrals.pdf · INA 340). Antes de o naturalizado peticionar parente, conferir se o N-400 e os pedidos anteriores estavam corretos; se houver erro, *attorney* antes de protocolar.
 
 ## Guard
 
 1. ⛔ **Nunca** repetir o mito de que o Oath **obriga** a renúncia efetiva da cidadania brasileira como efeito automático da lei americana.  
-2. Citar DOS (dual nationality) + deixar o lado BR na Constituição/BR counsel.  
+2. Citar DOS (dual nationality) para o lado americano e **CF art. 12, § 4º, II (EC 131/2023)** para o lado brasileiro; caso antigo ou duvidoso → advogado brasileiro.  
 3. Entrevista = verdade sob oath; civics no regime 2025 se N-400 novo.  
 4. Zero fee/processing time — só URL.  
-5. Representação: linha geográfica (`trava-de-representacao`).
+5. Representação: linha geográfica (`trava-de-representacao`).  
+6. Filho menor: checar a INA 320 **antes** de dizer que a família não se beneficia.  
+7. Regras do Policy Manual, PAs e EC 131 conferidos em 28/12/2026: reler no dia.

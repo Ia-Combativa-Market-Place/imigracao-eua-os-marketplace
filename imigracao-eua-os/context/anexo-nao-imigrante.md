@@ -1,6 +1,13 @@
 # Nao-imigrante — regulamento de admissao e status
 
 > **Fonte:** eCFR, Titulo 8, *up to date as of* 2026-08-04.
+>
+> **Nota de vigência (28/12/2026) — ler antes de usar. A transcrição abaixo não foi alterada.**
+>
+> - **F/J/I:** a regra do prazo fixo (91 FR 44976, Doc. 2026-14439) foi adiada em 14/09/2026 e **anulada em 16/11/2026** (*Presidents' Alliance v. DHS*, 1:26-cv-13799, D. Mass.), sem nunca vigorar. O texto de D/S deste anexo é o que vale. Fontes: ordem de 14/09: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_26-cv-13799/pdf/USCOURTS-mad-1_26-cv-13799-0.pdf · https://www.ice.gov/sevis/whats-new · https://www.uscis.gov/i-539
+> - ⛔ **Não regenerar o § 214.1 (nem 214.2(f)/(i)/(j) ou 248.1) a partir do eCFR atual** enquanto ele exibir a regra anulada. A versão de 22/12/2026 ainda a exibia, sem aviso. Versão anterior à regra: https://www.ecfr.gov/on/2026-09-14/title-8/chapter-I/subchapter-B/part-214/section-214.1
+> - **Mudaram de verdade depois desta transcrição:** classes **C e D**, para tripulação de transbordo de carga entre navios (91 FR 51549, 11/08/2026: https://www.federalregister.gov/d/2026-16319); e **Q(ii)/Q(iii)**, programa do processo de paz irlandês, retirado do regulamento (91 FR 84469, 22/12/2026: https://www.federalregister.gov/d/2026-26100). Nesses pontos, ler o eCFR do dia.
+> - **Continuam em vigor, com proposta de revogação:** § 214.1(c)(5), deferência a aprovações anteriores (proposta: https://www.federalregister.gov/d/2026-20941), e § 214.1(l)(2), 60 dias após o fim do emprego (proposta: https://www.federalregister.gov/d/2026-18631). Checar no dia se viraram regra final.
 
 
 ---

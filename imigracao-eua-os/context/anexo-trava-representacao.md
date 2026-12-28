@@ -9,6 +9,12 @@
 > criterio do oficial. Dentro dos EUA, nao.
 
 
+> **Nota de 28/12/2026:**
+>
+> - **Alcance do (a)(6).** O regulamento não mudou, mas o USCIS o lê de forma estreita (`1 USCIS-PM D.2` — https://www.uscis.gov/policy-manual/volume-1-part-d-chapter-2): o advogado estrangeiro só atua em matéria *"received, adjudicated, and decided entirely at a USCIS office outside the United States"*, com licença no país onde a matéria ocorre e permissão **antes** da aparência. Não há escritório do USCIS no Brasil: https://www.uscis.gov/about-us/find-a-uscis-office/international-immigration-offices (reler no dia). A hipótese existe, mas é residual.
+> - **G-28 e G-28I:** a partir de 7 de janeiro de 2027, só a edição **09/14/26**. Até lá também valem G-28 de 09/17/18 e 05/23/18 e G-28I de 05/23/18. https://www.uscis.gov/g-28 · https://www.uscis.gov/g-28i
+> - **8 CFR 1.2** ganhou a definição de *E-filing* (regra de 11/08/2026), transcrita no fim deste anexo.
+
 ---
 
 ## 8 CFR 1.2 — definicoes (*attorney*, *practice*, *preparation*, *representation*)
@@ -284,3 +290,12 @@ USCIS means U.S. Citizenship and Immigration Services.
 Interpretations of this part will be made by the Board of Immigration Appeals, subject to the provisions of 8 CFR part 1003.
 
 [32 FR 9633, July 4, 1967, as amended at 75 FR 5230, Feb. 2, 2010]
+
+---
+
+## 8 CFR 1.2 — definição nova: *E-filing* (regra de 11/08/2026)
+
+> **Fonte:** eCFR, Título 8, versão de **2026-12-22**, capturada em 28/12/2026 pela API oficial.
+> https://www.ecfr.gov/on/2026-12-22/title-8/section-1.2 · regra: https://www.federalregister.gov/documents/2026/08/11/2026-16313/mandatory-electronic-filing-e-filing
+
+E-filing means electronically filing or submitting a benefit request, supporting evidence, document, notice, or communication in a manner made available and approved by USCIS for that purpose, including by completing the form online, in a web portal, via an electronic interface, or by uploading a PDF of the completed form through an approved online account.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "imigracao-eua-os-marketplace",
-  "description": "Marketplace oficial do plugin imigracao-eua-os v0.1.2 — imigração EUA em 3 frentes, gaps declarados, trava 8 CFR 292.1.",
+  "description": "Marketplace oficial do plugin imigracao-eua-os v0.1.4 — imigração EUA em 3 frentes, gaps declarados, trava 8 CFR 292.1.",
   "owner": { "name": "IA Combativa" },
   "plugins": [
     {

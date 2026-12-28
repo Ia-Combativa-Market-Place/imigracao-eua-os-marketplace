@@ -10,7 +10,7 @@ Sistema operacional de imigração para os **Estados Unidos** — três frentes 
 
 ## Escopo (honesto)
 
-**58 skills · 8 anexos · 4 commands · hook echo-only · v0.1.1**
+**58 skills · 8 anexos · 4 commands · hook echo-only · v0.1.4** · regras conferidas em 28/12/2026
 
 Cobre o mapa principal do país: não-imigrante (B→TN e afins), green card (família, EB-1…EB-5, DV), humanitário, naturalização, inadmissibilidade, barras 3/10, waivers, removal (com trava de representação), e a ponte Brasil (apostila, tradução, menor).
 
@@ -18,14 +18,14 @@ Cobre o mapa principal do país: não-imigrante (B→TN e afins), green card (fa
 
 - PERM/DOL (rito e timing) — Gap 7  
 - *Credible fear* / expedited removal — Gap 10  
-- *Public charge* detalhado 2026 — Gap 8  
-- CSPA, UPL estadual, fiscalidade BR–EUA profunda, *Lozada* — Gaps 6/11/13/14  
+- *Public charge* (Gap 8) e CSPA (Gap 6) — a regra atual está citada nas skills, com releitura no dia; o cálculo ou a avaliação do caso concreto não é automatizado  
+- UPL estadual, fiscalidade BR–EUA profunda, *Lozada* — Gaps 11/13/14  
 - Lista E-1/E-2 e fees/Visa Bulletin — **sempre** lidos no dia (URLs oficiais)
 
 ## Gates estruturais
 
-1. **`varredura-de-vigencia`** — taxas, cotas, Visa Bulletin, TPS, DACA e alertas móveis só com URL lida no dia.  
-2. **`trava-de-representacao`** — `8 CFR 292.1`: dentro dos EUA, só hipóteses (a)(1)–(5); fora, (a)(6) com OAB + discricionariedade do oficial.
+1. **`varredura-de-vigencia`** — taxas, cotas, Visa Bulletin, TPS, DACA e alertas móveis só com URL lida no dia; o eCFR sozinho não prova vigência quando há ordem judicial.  
+2. **`trava-de-representacao`** — `8 CFR 292.1`: dentro dos EUA, só hipóteses (a)(1)–(5); fora, a (a)(6) é hipótese residual e discricionária, sem escritório do USCIS no Brasil hoje.
 
 ## Comandos
 

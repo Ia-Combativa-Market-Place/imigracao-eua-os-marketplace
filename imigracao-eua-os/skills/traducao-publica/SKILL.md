@@ -1,6 +1,6 @@
 ---
 name: traducao-publica
-description: "Tradução de documentos na ponte BR↔EUA. TRAVA: regime de tradutor público juramentado é brasileiro (órgãos/tribunais BR) — dispositivos BR (CPC/Lei 14.195) ficam NÃO-PROVADOS neste corpus até recaptura Planalto/gov.br com data. Para o USCIS, a regra é 8 CFR 103.2(b)(3): tradução completa para o inglês com certificação do tradutor (competência + complete/accurate) — não generalizar 'juramentado BR' como regra americana. Use ao orçar tradução, montar dossiê, ou corrigir cliente que gastou com o regime errado. Frentes 👤💼."
+description: "Tradução de documentos na ponte BR↔EUA. TRAVA: regime de tradutor público juramentado é brasileiro (órgãos/tribunais BR): CPC art. 192, p.ú., e Lei 14.195/2021, arts. 22 a 34. Para o USCIS, a regra é 8 CFR 103.2(b)(3): tradução completa para o inglês com certificação do tradutor (competência + complete/accurate) — não generalizar 'juramentado BR' como regra americana. Use ao orçar tradução, montar dossiê, ou corrigir cliente que gastou com o regime errado. Frentes 👤💼."
 ---
 
 # TRADUÇÃO-PÚBLICA — exigência BR ≠ exigência americana
@@ -13,9 +13,9 @@ description: "Tradução de documentos na ponte BR↔EUA. TRAVA: regime de tradu
 
 | Destino do documento | Regime de tradução | Base |
 |---|---|---|
-| **Órgão / tribunal / PF no Brasil** (uso de doc estrangeiro no BR) | Em regra, **tradutor público juramentado** (Tradutor e Intérprete Público) | **NÃO-PROVADO neste corpus** o encaixe literal de CPC 192 / Lei 14.195/2021 (Gap 12) — reler URL oficial Planalto/gov.br, registrar data e só então afirmar o dispositivo |
+| **Órgão / tribunal / PF no Brasil** (uso de doc estrangeiro no BR) | Em regra, **tradutor público juramentado** (Tradutor e Intérprete Público) | **CPC, art. 192, parágrafo único** (autos judiciais): versão por via diplomática, pela autoridade central **ou** por **tradutor juramentado** — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm · **Lei 14.195/2021**, arts. 22 a 34 (o ofício) — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14195.htm |
 | **USCIS** (benefit request) | Tradução **completa para o inglês** + **certificação do tradutor** de que a tradução é completa e precisa e de que o tradutor é competente | **`8 CFR 103.2(b)(3)`** |
-| **Consulado / DOS** | Seguir a **página do visto/posto** no dia — pode espelhar certificação em inglês; **não** assumir juramentado BR por default | https://travel.state.gov · https://br.usembassy.gov |
+| **Consulado / DOS** | Seguir a **página do visto/posto** no dia; **não** assumir juramentado BR por default. 🟡 Regra geral atribuída ao NVC, **não confirmada nesta conferência; checar** em https://travel.state.gov/content/travel/en/us-visas/immigrate/the-immigrant-visa-process/step-5-collect-financial-evidence-and-other-supporting-documents/step-7-collect-civil-documents.html: só se traduz o que não está em inglês **nem no idioma oficial do país onde a pessoa se candidata**. Se confirmada, documento em português, em regra, não precisa de tradução para visto pedido no Brasil. O posto pode exigir mais | https://travel.state.gov · https://br.usembassy.gov |
 
 ### `8 CFR 103.2(b)(3)` — o texto que governa o USCIS
 
@@ -29,7 +29,8 @@ Fonte: https://www.ecfr.gov/current/title-8/chapter-I/part-103/section-103.2
 
 ## Lado Brasil — tradutor público
 
-- Profissão regulada no Brasil (tradutor e intérprete público). **Lei 14.195/2021** e seu eventual efeito sobre o ofício: **NÃO-PROVADO** neste corpus (Gap 12) — recapturar texto oficial no Planalto/gov.br, registrar URL e data, só então afirmar a reforma.  
+- Profissão regulada no Brasil (tradutor e intérprete público). Base conferida no Planalto em 28/12/2026 — **Lei 14.195/2021** (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14195.htm): concurso e registro na junta comercial (art. 22), atuação em **todo o país** (art. 24), atividades privativas (art. 26), fé pública da tradução (art. 27, §1º) e ato em meio eletrônico (art. 33).  
+  ⚠️ **ADI 7196** (STF, 26/02/2026, unânime): estão **suspensas** as habilitações **sem concurso**, por exame de proficiência (art. 22, parágrafo único), até nova regulamentação; os demais pedidos foram rejeitados. Conferir se o tradutor tem concurso e registro na junta: https://noticias.stf.jus.br/postsnoticias/stf-suspende-habilitacao-sem-concurso-publico-para-tradutores-publicos-ate-nova-regulamentacao/  
   Referência operacional MRE (espelhos consulares): páginas em `gov.br/mre` — **relê no dia** antes de afirmar detalhe de matrícula/junta.  
 - Listas de profissionais: **Juntas Comerciais** estaduais (orientação MRE/consular).  
 - Uso típico: documento em língua estrangeira para valer perante **autoridade brasileira**.
@@ -58,8 +59,9 @@ Quem pode traduzir para o USCIS: o regulamento fala em tradutor **competente** q
 1. **Para quem é o documento?** (USCIS · consulado · cartório/juiz BR · empregador · outro)  
 2. Se **BR** → regime de tradutor público; orientar junta comercial / TIP.  
 3. Se **USCIS** → inglês completo + certificação 103.2(b)(3); ler se a *form instruction* acrescenta algo.  
-4. Se **consular** → abrir a página do posto/visto no dia.  
+4. Se **consular** → abrir a página do posto/visto no dia **antes** de orçar: documento em português pode não precisar de tradução.  
 5. Ordem com apostila: em geral **documento-base correto → apostila (se cabível) → tradução do que o destino recebe**. Não traduzir versão errada.  
+   - Se o destino pedir a **tradução apostilada**: tradutor público (ou *ad hoc* da junta) e **duas apostilas**, primeiro o original, depois a tradução (Prov. CNJ 149/2023, art. 15 — `apostila-de-haia`). O USCIS não pede isso no `103.2(b)(3)`.  
 6. Indexar no dossiê (`dossie-pre-protocolo`).
 
 ### Formato de saída
@@ -99,6 +101,6 @@ Quem pode traduzir para o USCIS: o regulamento fala em tradutor **competente** q
 
 1. **Sempre** separar destino BR × USCIS × consular.  
 2. Citar **`8 CFR 103.2(b)(3)` + URL eCFR** para USCIS.  
-3. Citar base BR (CPC 192 / Lei 14.195/2021 / página `gov.br` do dia) para uso no Brasil — sem inventar artigo sem URL.  
+3. Citar base BR (CPC art. 192, p.ú. / Lei 14.195/2021, arts. 22 a 34) com URL do Planalto para uso no Brasil.  
 4. Zero preço hardcoded.  
 5. Corpus: exigência de *sworn translator BR* como regra universal USCIS = 🔴 — **não afirmar**.

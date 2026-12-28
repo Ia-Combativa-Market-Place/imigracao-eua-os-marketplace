@@ -1,6 +1,6 @@
 ---
 name: trava-de-representacao
-description: "GATE 2 — linha geográfica de representação perante o DHS. Lista fechada do 8 CFR 292.1; dentro dos EUA o advogado só-OAB não representa; fora, 292.1(a)(6)+G-28I a critério do oficial. Define practice/preparation (8 CFR 1.2), UPL, accredited rep só de nonprofit, notario≠notary. Use antes de qualquer entrega comercial ou de advogado, contrato, proposta, G-28/G-28I, ou frase sobre 'representar no USCIS'. Nunca proibição absoluta — a faixa (a)(6) existe e é do produto."
+description: "GATE 2 — linha geográfica de representação perante o DHS. Lista fechada do 8 CFR 292.1; dentro dos EUA o advogado só-OAB não representa; fora, 292.1(a)(6)+G-28I a critério do oficial e só em matéria decidida inteiramente em escritório do USCIS no exterior (nenhum no Brasil, conferido em 28/12/2026). Define practice/preparation (8 CFR 1.2), UPL, accredited rep só de nonprofit, notario≠notary. Use antes de qualquer entrega comercial ou de advogado, contrato, proposta, G-28/G-28I, ou frase sobre 'representar no USCIS'. Nunca proibição absoluta — a faixa (a)(6) existe, mas é residual."
 ---
 
 # TRAVA-DE-REPRESENTAÇÃO ⭐ GATE 2 — a linha geográfica
@@ -11,7 +11,7 @@ description: "GATE 2 — linha geográfica de representação perante o DHS. Lis
 > Política consolidada: **PA-2026-04** (Attorneys and Representatives) → `1 USCIS-PM Part D` — PDF: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260713-AttorneysAndRepresentatives.pdf  
 > eCFR Título 8: https://www.ecfr.gov/current/title-8
 
-⛔ **Nunca escreva a proibição como absoluta.** A faixa `(a)(6)` existe. Dizer *"advogado brasileiro não representa perante o USCIS"* ponto final é **errado** — a linha é **geográfica**, não uma proibição cega.
+⛔ **Nunca escreva a proibição como absoluta.** A faixa `(a)(6)` existe. Dizer *"advogado brasileiro não representa perante o USCIS"* ponto final é **errado** — a linha é **geográfica**, não uma proibição cega. O erro oposto também é grave: vender a `(a)(6)` como receita corrente de quem só tem OAB no Brasil (ver §2).
 
 ---
 
@@ -25,7 +25,7 @@ Só entram as hipóteses do `292.1(a)(1)–(6)` (e residual histórico `(b)`). N
 
 ---
 
-## 2. A faixa do produto — `8 CFR 292.1(a)(6)` (verbatim)
+## 2. A faixa residual — `8 CFR 292.1(a)(6)` (verbatim)
 
 Fonte: eCFR, `8 CFR 292.1(a)(6)` — https://www.ecfr.gov/current/title-8/chapter-I/part-292/section-292.1
 
@@ -36,10 +36,13 @@ Fonte: eCFR, `8 CFR 292.1(a)(6)` — https://www.ecfr.gov/current/title-8/chapte
 | Onde está a matéria perante o DHS | Advogado brasileiro (só OAB, sem bar dos EUA) | Instrumento / limite |
 |---|---|---|
 | **Dentro** dos confins geográficos dos EUA (AOS, field office USCIS, adjudications inland, EOIR com regras próprias de quem aparece) | **Não** representa perante o DHS pelas vias `(a)(1)–(5)` se não for *attorney* no sentido de `8 CFR 1.2` | Só as hipóteses do `292.1(a)(1)–(5)` |
-| **Fora** dos confins geográficos dos EUA | **Sim**, se licenciado e *in good standing* no país de residência **e** o oficial do DHS **permitir** (discricionário) | `292.1(a)(6)` + aparência no formulário adequado (**G-28I** na prática USCIS para attorneys outside the U.S.) |
+| **Fora** dos confins geográficos dos EUA | **Possível, em hipótese estreita:** licenciado e *in good standing* no país de residência, matéria recebida, julgada e decidida **inteiramente** em escritório do USCIS no exterior **e** permissão **prévia** do oficial (discricionária). **No Brasil não há escritório do USCIS** (conferido em 28/12/2026) | `292.1(a)(6)` + aparência no formulário adequado (**G-28I** na prática USCIS para attorneys outside the U.S.) |
 
 - ⛔ Proibido: "representa no USCIS", "protocola no USCIS", "entra com G-28" **em caso adjudicado dentro dos EUA** (só-OAB).
-- ✅ Permitido e vendável na faixa: representação **em matéria fora dos EUA** sob `(a)(6)`, quando o oficial aceitar; + todo o **direito brasileiro** próprio (ver §6).
+- ✅ Vendável: todo o **direito brasileiro** próprio, dossiê, educação e referral (ver §6).  
+- 🟡 A `(a)(6)` **não** é item de tabela de preços: só se avalia, caso a caso, em `faixa-292-1-a-6`.
+
+**Como o USCIS lê "fora dos EUA"** (`1 USCIS-PM D.2`, orientação ao oficial — https://www.uscis.gov/policy-manual/volume-1-part-d-chapter-2): só matérias *"received, adjudicated, and decided entirely at a USCIS office outside the United States"*; licença no país onde a matéria ocorre; permissão **antes** da aparência. Cliente que mora no Brasil com petição decidida nos EUA é matéria **de dentro**. Consulado é DOS, não DHS. Lista de escritórios, a reler no dia: https://www.uscis.gov/about-us/find-a-uscis-office/international-immigration-offices
 
 *Attorney* no sentido de `8 CFR 1.2` = bar da highest court de um Estado/território/DC dos EUA, *good standing*. URL: https://www.ecfr.gov/current/title-8/chapter-I/part-1/section-1.2
 
@@ -73,6 +76,8 @@ Resumo fiel ao eCFR (detalhe no anexo):
 5. **Accredited officials** — oficial do governo do alien, só em capacidade oficial.
 
 Aparências: `8 CFR 292.4` — formulário prescrito pelo DHS (G-28 para attorney/accredited rep nos EUA). https://www.ecfr.gov/current/title-8/chapter-I/part-292/section-292.4 · formulários: https://www.uscis.gov/g-28
+
+**Edição (conferido em 28/12/2026; reler no dia):** a partir de **7 de janeiro de 2027** o USCIS só aceita a edição **09/14/26** do G-28 e do G-28I. Até lá também valem o G-28 de 09/17/18 e de 05/23/18 e o G-28I de 05/23/18. https://www.uscis.gov/g-28 · https://www.uscis.gov/g-28i
 
 ---
 
@@ -120,9 +125,9 @@ Isso **não** amplia quem é "authorized"; quem aparece na corte de imigração 
 
 Antes de proposta, contrato, peça ou frase de marketing, a skill força:
 
-1. **Onde** está a matéria? (dentro vs fora dos confins geográficos dos EUA — INA 101(a)(38) / `8 U.S.C. 1101(a)(38)`).
+1. **Onde** está a matéria? (dentro vs fora dos confins geográficos dos EUA — INA 101(a)(38) / `8 U.S.C. 1101(a)(38)`). Qual escritório recebe, julga e decide?
 2. **Quem** assina aparência? (G-28 *attorney* EUA / accredited · G-28I *attorney* outside · ou **ninguém** — cliente *pro se* + apoio BR legítimo).
-3. **O que** está sendo vendido? (direito BR / educação / dossiê / referral / representação `(a)(6)`).
+3. **O que** está sendo vendido? (direito BR / educação / dossiê / referral). Se aparecer representação `(a)(6)`, passar antes por `faixa-292-1-a-6`.
 4. Se a frase implicar representação inland só-OAB → **bloquear e reescrever**.
 
 ### Frases proibidas → substitutas
@@ -130,7 +135,7 @@ Antes de proposta, contrato, peça ou frase de marketing, a skill força:
 | Proibido | Correto |
 |---|---|
 | "Representamos você no USCIS" (inland, só OAB) | "Organizamos o dossiê no Brasil e trabalhamos com attorney admitido nos EUA para a aparência perante o DHS" |
-| "Advogado brasileiro não pode atuar perante o DHS" (absoluto) | "Dentro dos EUA, só as hipóteses do 292.1(a)(1)–(5); **fora**, (a)(6) com permissão discricionária do oficial" |
+| "Advogado brasileiro não pode atuar perante o DHS" (absoluto) | "Dentro dos EUA, só as hipóteses do 292.1(a)(1)–(5); **fora**, existe a (a)(6), com permissão prévia e discricionária, só em matéria decidida inteiramente em escritório do USCIS no exterior" |
 | "Somos accredited representatives" (for-profit) | Remover — accredited exige org nonprofit reconhecida |
 | "Notário resolve o visto" | Fraude clássica — redirecionar a attorney/org authorized |
 
@@ -138,7 +143,7 @@ Antes de proposta, contrato, peça ou frase de marketing, a skill força:
 
 ## Guard (inviolável)
 
-1. Reproduzir a linha **geográfica** nas duas direções — nunca só uma.
+1. Reproduzir a linha **geográfica** nas duas direções — nunca só uma. A `(a)(6)` aparece como hipótese **residual**, nunca como receita própria no Brasil.
 2. Manter o verbatim de `(a)(6)` e `(e)` quando a trava for invocada em profundidade.
 3. *Practice* com conselho = UPL fora da lista.
 4. Accredited = **nonprofit** + **da organização**.

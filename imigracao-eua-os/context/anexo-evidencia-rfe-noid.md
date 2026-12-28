@@ -8,6 +8,13 @@
 > correspondencia internacional — agora so os +3 dias do 103.8(b).
 
 
+> **Nota de 28/12/2026 — o que mudou depois desta captura:**
+>
+> - O **103.2(a)(1)** transcrito abaixo é o de 04/08/2026. Foi substituído pela regra de *e-filing* de **11/08/2026** (https://www.federalregister.gov/documents/2026/08/11/2026-16313/mandatory-electronic-filing-e-filing). O texto novo está no fim deste anexo.
+> - **Contagem de dias** (`8 CFR 1.2`, *day*): PA-2026-15, vigente em 23/10/2026. Último dia em sábado, domingo ou feriado federal passa ao próximo dia útil **só no envio em papel**. Envio online não é prorrogado (`1 USCIS-PM B.6`, seção E: https://www.uscis.gov/policy-manual/volume-1-part-b-chapter-6). Não vale para limite de idade. https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260923-DefinitionOfDay.pdf
+> - **Assinatura** (`103.2(a)(7)(ii)(A)`): PA-2026-03, de 10/07/2026. Imagem de assinatura colada depois não é válida. https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260710-SignatureRequirements.pdf
+> - Reler no dia: https://www.ecfr.gov/current/title-8/section-103.2
+
 ---
 
 ## 8 CFR 103.2 — Submission and adjudication of benefit requests
@@ -318,3 +325,36 @@ This section states authorized means of service by the Service on parties and on
 (d) When personal service not required. Service of other types of papers in proceedings described in paragraph (c) of this section, and service of any type of papers in any other proceedings, may be accomplished either by routine service or by personal service.
 
 [37 FR 11470, June 8, 1972, as amended at 39 FR 23247, June 27, 1974; 62 FR 10336, Mar. 6, 1997; 64 FR 17944, Apr. 13, 1999. Redesignated and amended at 76 FR 53781, Aug. 29, 2011]
+
+---
+
+## 8 CFR 103.2(a)(1) — texto novo (regra de *e-filing*, 11/08/2026)
+
+> **Fonte:** eCFR, Título 8, versão de **2026-12-22**, capturada em 28/12/2026 pela API oficial.
+> https://www.ecfr.gov/on/2026-12-22/title-8/section-103.2 · regra: https://www.federalregister.gov/documents/2026/08/11/2026-16313/mandatory-electronic-filing-e-filing
+> Substitui o (a)(1) transcrito no início deste anexo. Os demais parágrafos: reler no eCFR no dia.
+
+(a) Filing—(1) Preparation and submission. (i) Every form, benefit request, or other document must be submitted and executed in accordance with this section, other applicable provisions of this chapter, and the form instructions designated by DHS for that request. DHS may prescribe the manner of submission and the format of benefit requests, including through form instructions and related materials, to implement and administer the requirements set forth in this section and other applicable regulations. A benefit request that does not comply with applicable statutes, regulations, or form instructions may be rejected or denied in accordance with this section. In the event of any inconsistency, the governing statute and regulations control, and DHS will construe form instructions in a manner consistent with those authorities.
+
+(ii) A form filed with USCIS, as defined in 8 CFR 1.2, must be filed electronically, unless waived pursuant to paragraph (a)(1)(iii) of this section, where:
+
+(A) The form has been available for e-filing for more than 180 days;
+
+(B) USCIS has, in its discretion, mandated that the form be e-filed (either in general or in specified circumstances); and
+
+(C) USCIS has published 60 days of advance notice on https://www.uscis.gov providing the date that the paper form will no longer be accepted and the request must be e-filed (either in general or in specified circumstances).
+
+(iii) USCIS, in its discretion, may waive mandatory e-filing. Benefit requestors may request a waiver of mandatory e-filing by submitting a Request for Waiver of E-Filing Requirement.
+
+(iv) Each form, benefit request, or other document must be filed with the fee(s) required by regulation. Except as otherwise provided in this chapter, fees must be paid when the request is filed or submitted.
+
+(v) Filing fees generally are non-refundable regardless of the outcome of the benefit request, or how much time the adjudication requires, and any decision to refund a fee is at the discretion of USCIS.
+
+---
+
+## 8 CFR 1.2 — definição de *Day* (contagem de prazos)
+
+> **Fonte:** eCFR, Título 8, versão de **2026-12-22**, capturada em 28/12/2026 pela API oficial.
+> https://www.ecfr.gov/on/2026-12-22/title-8/section-1.2
+
+Day, when computing the period of time for taking any action provided in this chapter I including the taking of an appeal, shall include Saturdays, Sundays, and legal holidays, except that when the last day of the period computed falls on a Saturday, Sunday, or a legal holiday, the period shall run until the end of the next day which is not a Saturday, Sunday, or a legal holiday.

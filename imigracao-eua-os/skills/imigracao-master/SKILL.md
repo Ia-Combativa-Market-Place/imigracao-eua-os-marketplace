@@ -47,12 +47,12 @@ Nenhuma skill operacional responde antes:
 
 | Ordem | Gate | Quando |
 |---|---|---|
-| **GATE 1** | `varredura-de-vigencia` | **Sempre.** Lei que se move sozinha: litígio H.R. 1 · TPS · Visa Bulletin · taxas. Lê a fonte **no dia** e devolve a data da consulta. |
+| **GATE 1** | `varredura-de-vigencia` | **Sempre.** Cinco camadas móveis: litígio de pagamentos e políticas (proclamações, *holds*, H.R. 1) · TPS · Visa Bulletin · taxas · **ordem judicial sobre regra publicada** (o eCFR pode exibir texto anulado). Lê a fonte **no dia** e devolve a data da consulta. |
 | **GATE 2** | `trava-de-representacao` | Sempre que a resposta envolver **representação**, **venda de serviço** ou peça em nome de terceiro (frentes 💼 e ⚖️; e 👤 se falar de “meu advogado / consultor”). |
 
 **Linha geográfica (8 CFR 292.1)** — fonte: `https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-292`:
 - **Dentro dos EUA** (AOS, office USCIS, EOIR): advogado só OAB **não** representa. Só a lista fechada de 292.1(a)(1)–(5).
-- **Fora dos EUA**: advogado licenciado no país de residência **pode** representar perante o DHS em matéria **fora** dos confins geográficos dos EUA, **a critério do oficial** — 292.1(a)(6) + aparência no formulário prescrito (G-28I). ⛔ Não escrever a proibição como absoluta; ⛔ não escrever que o brasileiro “protocola no USCIS” / “entra com G-28” em caso **dentro** dos EUA.
+- **Fora dos EUA**: o regulamento admite o advogado licenciado no país de residência em matéria **fora** dos confins geográficos dos EUA, **a critério do oficial** — 292.1(a)(6) + G-28I. O USCIS restringe isso a matéria decidida **inteiramente** em escritório seu no exterior, e **não há nenhum no Brasil** (conferido em 28/12/2026). Hipótese **residual**: não ofertar como receita própria (`faixa-292-1-a-6`). ⛔ Não escrever a proibição como absoluta; ⛔ não escrever que o brasileiro “protocola no USCIS” / “entra com G-28” em caso **dentro** dos EUA.
 
 Lista fechada — 292.1(e) verbatim no anexo: *"Except as set forth in this section, no other person or persons shall represent others in any case."*
 
@@ -63,11 +63,11 @@ Lista fechada — 292.1(e) verbatim no anexo: *"Except as set forth in this sect
 
 ### 6. Conduzir a trilha (por camada)
 - **C2 triagem:** `triagem-por-conversa` · `diagnostico-de-elegibilidade` · `mapa-de-caminhos` · `linha-do-tempo-do-caso`.
-- **C3 não-imigrante:** visita B · estudante F/M (regime em transição) · J · H · L · O · E · dossiê DS-160 · entrevista consular.
+- **C3 não-imigrante:** visita B · estudante F/M (D/S continua; prazo fixo anulado) · J · H · L · O · E · dossiê DS-160 · entrevista consular.
 - **C4 green card:** família · emprego · EB-5 · DV · priority date/Visa Bulletin · ajuste×consular · I-864 · especiais.
 - **C5 humanitário / o que dá errado:** asilo · TPS · U/T/VAWA · parole/refúgio · 212(a) · barras · waivers · removal/EOIR.
 - **C6 naturalização:** N-400 · residência/presença · GMC · teste cívico 2025 · entrevista/juramento · N-336/I-290B.
-- **C7 comercial (fosso):** arquitetura do serviço · faixa 292.1(a)(6) · contrato · precificação · rede · captação honesta · o-que-nao-vender.
+- **C7 comercial (fosso):** arquitetura do serviço · faixa 292.1(a)(6) (teste de hipótese residual, não produto) · contrato · precificação · rede · captação honesta · o-que-nao-vender.
 - **C8 ponte Brasil:** cadeia documental · apostila · tradução pública · menor emigrante · saída fiscal.
 - **Transversais:** `dossie-pre-protocolo` ⭐⭐ (espinha — PA-2026-05: USCIS pode **negar sem RFE/NOID**) · `resposta-a-rfe-noid`.
 
@@ -85,8 +85,8 @@ Toda entrega passa por `suprema-corte-imigratoria` (R1–R4) + `validador-imigra
 1. Representação = lista fechada + linha **geográfica** (292.1).
 2. Desde o PA-2026-05: **não** ensinar “se faltar documento vem RFE”. Dossiê completo **antes** de protocolar.
 3. **Zero** taxa/cota/prazo de processamento/cut-off hardcoded — só URL oficial lida no dia.
-4. Camada H.R. 1 em litígio: **não** misturar os três casos; liminar muda de estado — reler alerta USCIS no dia.
-5. F/J/I: regime em transição (publicação × vigência no FR/eCFR) — skill de estudante fala das duas datas.
+4. Litígio de pagamentos e políticas: casos distintos, origens distintas. **Não** misturar nem atribuir à H.R. 1 o que vem de proclamação (pagamento do H-1B, *holds*). Ordem judicial muda de estado — reler alerta USCIS no dia. Texto no eCFR **não** prova vigência.
+5. F/J/I: a regra do prazo fixo (91 FR 44976) foi **anulada em 16/11/2026** e nunca vigorou; **D/S continua**. O eCFR ainda exibe o texto anulado — ver `estudante-f-m`. Conferido em 28/12/2026; reler no dia: https://www.ice.gov/sevis/whats-new
 6. Civics default = teste **2025** para N-400 novos (não o de 2008).
 7. Designado ≠ vigente (TPS/DACA/USRAP) — country page no dia.
 8. Policy Manual não é lei.

@@ -1,6 +1,6 @@
 ---
 name: o-que-nao-vender
-description: "Lista bloqueante do que o escritório NÃO vende em imigração BR→EUA: UPL/practice fora do 8 CFR 292.1, accredited representative for-profit (exige org nonprofit tax-exempt), fraude do notario (notário BR ≠ notary US; notary não representa), promessa de prazo ou resultado (uscis.gov/avoid-scams), G-28 inland só-OAB, 'autorizado pelo USCIS'. Use como filtro final de proposta, copy, contrato e onboarding comercial. Cita GATE 2; não reescreve o verbatim completo da trava."
+description: "Lista bloqueante do que o escritório NÃO vende em imigração BR→EUA: UPL/practice fora do 8 CFR 292.1, accredited representative for-profit (exige org nonprofit tax-exempt), fraude do notario (notário BR ≠ notary US; notary não representa), promessa de prazo ou resultado (uscis.gov/avoid-scams), G-28 inland só-OAB, representação 292.1(a)(6) como produto do escritório no Brasil, 'autorizado pelo USCIS'. Use como filtro final de proposta, copy, contrato e onboarding comercial. Cita GATE 2; não reescreve o verbatim completo da trava."
 ---
 
 # O-QUE-NÃO-VENDER ⭐ — UPL, *notario*, promessa de prazo e resultado
@@ -16,7 +16,7 @@ description: "Lista bloqueante do que o escritório NÃO vende em imigração BR
 ## Linha geográfica (sempre)
 
 - **Dentro** dos EUA: só-OAB **não** vende representação DHS inland.  
-- **Fora**: (a)(6) é **possível e discricionário** — vender como direito adquirido ou como bar americana = **bloqueio** (`faixa-292-1-a-6`).
+- **Fora**: a (a)(6) **existe**, mas é residual e discricionária: só matéria decidida **inteiramente** em escritório do USCIS no exterior, e **não há nenhum no Brasil** (`1 USCIS-PM D.2`; conferido em 28/12/2026, reler no dia). Vender como linha de receita própria, como direito adquirido ou como bar americana = **bloqueio** (`faixa-292-1-a-6`).
 
 ---
 
@@ -40,7 +40,7 @@ description: "Lista bloqueante do que o escritório NÃO vende em imigração BR
 
 ### ✅ Ainda se vende (lembrete positivo)
 
-Direito **brasileiro**, educação **geral**, dossiê documental **sem** aparência inland, referral a B, e (a)(6) **só** se couber — ver `arquitetura-do-servico`.
+Direito **brasileiro**, educação **geral**, dossiê documental **sem** aparência inland e referral a B — ver `arquitetura-do-servico`. A (a)(6) não entra na lista de produtos; se surgir caso concreto, testar em `faixa-292-1-a-6`.
 
 Lista fechada residual: `292.1(e)` — *except as set forth in this section, no other person… shall represent others*.
 
@@ -123,7 +123,8 @@ https://www.uscis.gov/avoid-scams
 | “Consultor de imigração BR→US autorizado pelo USCIS” | Não há categoria federal |
 | “Estrutura licenciada pelo DHS” | Modelo = **compliance**, não licença |
 | “G-28I = bar americana” | (a)(6) ≠ `1.2` |
-| “Garantimos que o oficial aceita nossa aparência (a)(6)” | Discricionário |
+| “Garantimos que o oficial aceita nossa aparência (a)(6)” | Discricionário, com permissão prévia |
+| “Representamos perante o DHS a partir do Brasil, com G-28I” | Não há escritório do USCIS no Brasil; petição decidida nos EUA é matéria **de dentro** |
 | Taxa de governo “congelada” no anúncio eterno | Só G-1055 no dia — https://www.uscis.gov/g-1055 |
 | DACA inicial como obtenível | Policy/judicial: iniciais podem não ser processadas — checar página no dia (TRAVA 7) |
 | TPS de país “de memória” | Country page no dia |
@@ -140,7 +141,7 @@ Antes de publicar proposta, anúncio ou contrato, responder:
 4. Garantia de **resultado** ou de **prazo**?  
 5. “Autorizado pelo USCIS” / licença federal de consultor?  
 6. Taxa em **dólar** copiada de memória?  
-7. (a)(6) vendido como direito adquirido ou bar US?  
+7. (a)(6) vendido como produto do escritório no Brasil, direito adquirido ou bar US?  
 8. “Se faltar documento, vem RFE” como regra geral pós-PA-2026-05?
 
 **Qualquer “sim” → não publicar.** Reescrever com `captacao-honesta` / `contrato-e-escopo` / `arquitetura-do-servico`.
@@ -162,7 +163,7 @@ Antes de publicar proposta, anúncio ou contrato, responder:
 ## 8. Encadeamento
 
 Filtro final de C7:  
-`trava-de-representacao` → arquitetura → (a)(6) se couber → contrato → preço → rede → captação → **esta skill**.  
+`trava-de-representacao` → arquitetura → contrato → preço → rede → captação → **esta skill**.  
 Se passar no checklist §6, liberar entrega comercial.
 
 ## Guard
@@ -172,5 +173,5 @@ Se passar no checklist §6, liberar entrega comercial.
 3. ⛔ Promessa de prazo ou resultado — linguagem de golpe (Avoid Scams).  
 4. ⛔ UPL / *practice* fora do 292.1.  
 5. ⛔ “Autorizado pelo USCIS” como consultor federal BR→US.  
-6. Linha geográfica nas duas direções; (a)(6) sem direito adquirido.  
+6. Linha geográfica nas duas direções; (a)(6) é hipótese residual, não receita própria.  
 7. Zero número operacional de taxa/cota/cut-off no corpo.

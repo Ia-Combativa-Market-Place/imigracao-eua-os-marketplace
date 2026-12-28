@@ -16,7 +16,7 @@ description: "Como escolher, checar e documentar o attorney (ou estrutura author
 ## Linha geográfica (por que a rede existe)
 
 Matéria **dentro** dos confins geográficos dos EUA: o operador só-OAB **não** preenche o papel de *attorney* `1.2`. A rede de B é o que torna o produto **vendável com conformidade**, sem fingir bar americana.  
-Matéria **fora**: A pode avaliar `faixa-292-1-a-6`; ainda assim, ter B de backup é boa arquitetura se o oficial recusar a aparência.
+Matéria **fora**: a `faixa-292-1-a-6` é residual (não há escritório do USCIS no Brasil, conferido em 28/12/2026). Petição de cliente que mora no Brasil, mas decidida nos EUA, é matéria **de dentro**: precisa de B ou *pro se*.
 
 ---
 

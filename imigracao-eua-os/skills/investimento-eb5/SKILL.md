@@ -10,7 +10,7 @@ description: "EB-5 (employment creation / immigrant investor): RIA 2022, set-asi
 > **Fonte operacional de classificação:**  
 > https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification  
 > Green card investors: https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-immigrant-investors  
-> Gates: `varredura-de-vigencia` (taxas/fees em litígio) · `trava-de-representacao`.
+> Gates: `varredura-de-vigencia` (taxas e reajuste do mínimo) · `trava-de-representacao`.
 
 ---
 
@@ -45,7 +45,8 @@ A **EB-5 Reform and Integrity Act of 2022 (RIA)** **mudou os patamares mínimos 
 1. Abrir a página **About the EB-5 Visa Classification** (URL acima) **no dia**.  
 2. Registrar **data da consulta** (bloco de `varredura-de-vigencia` se houver fee/litígio).  
 3. Informar o cliente com o valor **lido na página**, sem gravar o número no template da skill.  
-4. Avisar que a RIA prevê **ajustes periódicos** (ex.: por índice de preços em datas futuras publicadas na própria página) — confirmar no dia.
+4. Avisar que a RIA prevê **ajustes periódicos** (ex.: por índice de preços em datas futuras publicadas na própria página) — confirmar no dia.  
+5. ⛔ **O mínimo é reajustado em 01/01/2027**, para petições protocoladas **a partir** dessa data, no padrão e na faixa reduzida (TEA/infraestrutura). Ler os valores no ato: 91 FR 86220, https://www.federalregister.gov/d/2026-26241. Confirmar em qual lado da data cai o protocolo **antes** de falar em capital; reajuste seguinte a cada 5 anos (INA 203(b)(5)(C)(iii)).
 
 ⛔ **Nunca** usar o hub “EB-5 Immigrant Investor Program” defasado (narrativa de valores pré-RIA) como fonte de amounts. Se o hub e o About divergirem, **About + Green Card for Immigrant Investors** prevalecem para operação — e ainda assim **sem** copiar o número para o corpo permanente desta skill.
 
@@ -60,7 +61,7 @@ A **EB-5 Reform and Integrity Act of 2022 (RIA)** **mudou os patamares mínimos 
 | **Jobs** | Criar o número mínimo de empregos full-time qualificados exigido pelo estatuto/policy (página About) |
 | **Capital at risk** | Investimento sujeito a risco de perda; *source of funds* documentada (origem lícita — ponto crítico BR) |
 | **Regional Center Program** | Autorização temporal no estatuto/página — **não** afirmar “para sempre”; checar data de autorização no dia |
-| **I-829** | Remove condições da residência permanente condicional |
+| **I-829** | Remove condições da residência permanente condicional. A partir de **04/01/2027**, só a edição **11/30/26** (conferido em 28/12/2026; reler https://www.uscis.gov/i-829) |
 
 ---
 
@@ -68,7 +69,7 @@ A **EB-5 Reform and Integrity Act of 2022 (RIA)** **mudou os patamares mínimos 
 
 - Fee schedule canônico: https://www.uscis.gov/g-1055  
 - Há taxas de petição **e** componentes específicos da RIA (ex.: *Integrity Fund* de regional centers) — **só** o G-1055 e a página do form no dia.  
-- Alertas de **court order** podem reverter fees para níveis anteriores (o corpus registrou alerta em About EB-5) — **nunca** afirmar valor de taxa sem reler o alerta + G-1055 (`varredura-de-vigencia`).
+- **Taxas novas** valem para pedidos postados desde **30/11/2026** (91 FR 61940: https://www.federalregister.gov/d/2026-20016 · `8 CFR 106.2(d)`: https://www.ecfr.gov/current/title-8/section-106.2). A ordem judicial de 12/11/2025 que trouxe de volta as taxas antigas (*Moody v. Noem*, D. Colo.) tratava da regra anterior: não usar aquela tabela. **Nunca** afirmar valor sem reler G-1055 (`varredura-de-vigencia`).
 
 ---
 
@@ -104,5 +105,5 @@ Cut-offs: **Visa Bulletin** no dia — skill `priority-date-e-visa-bulletin`.
 2. ⛔ **Nenhum** dólar de investimento ou taxa no corpo desta skill.  
 3. ⛔ **Não** usar narrativa da hub antiga pré-RIA.  
 4. Forms: I-526 / I-526E → IV ou I-485 → I-829.  
-5. Fees em litígio: `varredura-de-vigencia`.  
+5. Fees: regra nova desde 30/11/2026 — G-1055 no dia + `varredura-de-vigencia`.  
 6. Representação: `trava-de-representacao`.

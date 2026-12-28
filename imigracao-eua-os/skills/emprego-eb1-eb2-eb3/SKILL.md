@@ -63,6 +63,8 @@ Expertise **significativamente acima** do ordinariamente encontrado; número mí
 ### 3.3 Labor certification (quando não há waiver)
 
 **PERM/DOL:** este corpus prova apenas a exigência geral de *labor certification* quando `8 U.S.C. 1153(b)(3)(C)` / `1182(a)(5)(A)` se aplicam. Etapas de recrutamento, ETA-9089/FLAG, Schedule A, *prevailing wage* e prazos permanecem **NÃO-PROVADOS (Gap 7)** — abrir sub-dossiê DOL e instruções oficiais vigentes **antes** de orientar.  
+- **Prevailing wage:** regra **final** do DOL eleva os níveis salariais do PERM a partir de **09/02/2027** (91 FR 82032: https://www.federalregister.gov/d/2026-25225). Alcança pedidos de *prevailing wage* feitos desde essa data; não reabre determinações já aprovadas. Ler os níveis no ato.  
+- **Só proposta, não aplicar:** mudança no teste de mercado de trabalho do PERM, com fim do Schedule A (91 FR 73916: https://www.federalregister.gov/d/2026-23370).  
 - ⛔ **Validade da labor cert / I-140:** ler https://www.uscis.gov/i-140 no dia — **não** hardcodar número de dias nem narrativa de “prazo curto” sem a página do dia.
 
 ### 3.4 National Interest Waiver (NIW) ⭐
@@ -89,12 +91,13 @@ Expertise **significativamente acima** do ordinariamente encontrado; número mí
 - Form: https://www.uscis.gov/i-140  
 - *Ability to pay* do empregador (quando há employer): prova financeira contínua — peça típica de ⚖️.  
 - Taxas e *Asylum Program Fee* se aplicável: **só** https://www.uscis.gov/g-1055.  
-- *Premium processing* (I-907): se disponível para a subclasse — ler a página I-140/I-907 no dia.
+- *Premium processing* (I-907): se disponível para a subclasse — ler a página I-140/I-907 no dia. Há **proposta**, não vigente, de mudar o prazo do serviço para EB-1A e EB-1B (91 FR 82691: https://www.federalregister.gov/d/2026-25482).
 
 ### Portabilidade AC21 / INA 204(j)
 
 Se **I-485** pendente há o período estatutário aplicável e o **I-140** está aprovado, o I-140 pode permanecer válido se o novo emprego for da **mesma ou similar** classificação ocupacional.  
 Form **I-485 Supplement J** confirma oferta válida ou pede portabilidade.  
+⛔ EAD, viagem com *advance parole*, edição do I-485 e discricionariedade do ajuste: regras novas em `ajuste-x-consular`.  
 Overview EB: https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-employment-based-immigrants
 
 ### Concurrent filing

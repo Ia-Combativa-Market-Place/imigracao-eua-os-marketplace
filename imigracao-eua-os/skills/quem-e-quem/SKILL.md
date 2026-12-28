@@ -81,6 +81,11 @@ Diferença que o imigrante precisa gravar:
 - **BIA** (*Board of Immigration Appeals*): apelação administrativa das decisões do IJ (regras em `8 CFR` chapter V).
 - Direito a counsel: `8 U.S.C. 1362` — https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title8-section1362
 - **Recorre para onde depois do BIA?** Em regra, **U.S. Court of Appeals** (petition for review) em hipóteses e prazos da lei — skill de *removal* detalha; ⛔ não afirmar prazo numérico aqui.
+- ⚠️ **Prazo para recorrer ao BIA — o eCFR mostra texto adiado pela Justiça** (conferido em 28/12/2026; reler no dia):
+  - A regra final do EOIR (FR 2026-23320, publicada em 17/11/2026, vigente em 17/12/2026) reduzia o prazo, em regra, a **10 dias** (30 em certas decisões de asilo) e tratava como renunciado o argumento não levantado: https://www.govinfo.gov/content/pkg/FR-2026-11-17/pdf/2026-23320.pdf
+  - Em 16/12/2026, em *Amica Center for Immigrant Rights v. EOIR*, 26-cv-696 (RDM) (D.D.C.), Dkt. 68, o juiz **adiou** a vigência das mudanças em `8 CFR 1003.1(d)(2)(ii)`, `1003.38(b)` e `1003.106(c)`, até julgar o mérito. A ordem alcança só esses três dispositivos. (Ordem no site do tribunal: https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2026cv0696-68)
+  - **Hoje segue o prazo de 30 dias**, em caráter **provisório**. O eCFR ainda exibe 10: https://www.ecfr.gov/current/title-8/section-1003.38
+  - **Conduta prudente:** protocolar em até 10 dias e listar **todos** os argumentos no form EOIR-26. Detalhe em `removal-eoir-bia-aao`.
 
 ⛔ Representação em EOIR **não** é "qualquer advogado OAB". Vale a linha de quem é *practitioner* autorizado (EOIR + paralelos DHS). Dentro dos EUA, só-OAB **não** se apresenta como attorney USCIS/EOIR.
 
@@ -118,14 +123,14 @@ Sempre estruturar a resposta em quatro linhas:
 3. **Via de revisão:** (AAO / motion / BIA / consular re-file / judicial estreita / "via estreita ou inexistente")  
 4. **Representação:** quem pode aparecer (link mental para GATE 2)
 
-### Exemplos (sem taxa nem prazo)
+### Exemplos (sem taxa; prazo só o de recurso, com fonte)
 
 | Situação | Decisor | Recurso típico (mapa, não receita) |
 |---|---|---|
 | Negativa de I-130/I-140 com appeal rights | USCIS | AAO (se o form/regra prever) |
 | Negativa de visto B-1/B-2 por 214(b) | Consulado DOS | Em geral novo pedido; sem AAO |
 | I-485 pendente e entrada futura | USCIS + CBP na volta | AOS é USCIS; reentrada é CBP/parole |
-| NTA servido | EOIR | IJ → BIA → circuit |
+| NTA servido | EOIR | IJ → BIA (prazo sob litígio: ver §3) → circuit |
 
 ---
 
@@ -141,5 +146,5 @@ Sempre estruturar a resposta em quatro linhas:
 1. Sempre responder **decisor + via de revisão**.  
 2. Visto (DOS) ≠ admissão (CBP) ≠ benefício (USCIS) ≠ *removal* (EOIR).  
 3. AAO ≠ BIA.  
-4. Não inventar prazo de recurso em dias — URL da instrução do form / eCFR.  
+4. Não inventar prazo de recurso em dias. O do BIA está no §3, com a ordem judicial e a data da conferência; os demais, na URL da instrução do form / eCFR, checando se há ordem judicial sobre o texto.  
 5. Representação: nunca autorizar só-OAB inland como *attorney* USCIS/EOIR.

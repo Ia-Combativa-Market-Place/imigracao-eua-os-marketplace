@@ -16,7 +16,7 @@
 > 11/08/2026 em diante, para quem chega ao repositório sem ter adquirido.
 
 
-Marketplace oficial do **imigracao-eua-os** v0.1.1 (IA Combativa).
+Marketplace oficial do **imigracao-eua-os** v0.1.4 (IA Combativa).
 
 ## Instalação
 

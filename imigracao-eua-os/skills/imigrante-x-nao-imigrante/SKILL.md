@@ -83,7 +83,7 @@ Ou seja: **H-1B** (H(i)(b)) está na exceção estatutária da presunção; **H-
 
 **Fecha / limita:**
 
-- Prazo e condições da admissão (e, em F/J/I, **regime em transição** para prazo fixo — skill `estudante-f-m` / FR; não afirmar o detalhe operacional sem eCFR do dia).
+- Prazo e condições da admissão. Em F/J/I continua **D/S**: a regra do prazo fixo (91 FR 44976) foi **anulada em 16/11/2026** e nunca vigorou, mas o eCFR ainda a exibe — ver `estudante-f-m`. Conferido em 28/12/2026: https://www.ice.gov/sevis/whats-new
 - Muitas categorias **não** autorizam intenção de residir permanentemente.
 - *Unlawful presence* e barras de reentrada se estourar status — skill `barras-3-10-anos`.
 - Trabalho só se a categoria/EAD permitir — não "pegar qualquer emprego".
@@ -98,6 +98,21 @@ Ou seja: **H-1B** (H(i)(b)) está na exceção estatutária da presunção; **H-
 - Inadmissibilidade `8 U.S.C. 1182` (INA 212) — waivers em hipóteses.
 - Escolha **ajuste de status (USCIS, dentro dos EUA)** vs **processamento consular (DOS)** — skill `ajuste-x-consular`; muda o caso inteiro.
 - Cotas e preferências: **sem** número hardcoded — estatuto `8 U.S.C. 1151`–`1153` + bulletin.
+- **Visto de imigrante no consulado — brasileiros foram atingidos pela pausa de 2026** (quadro abaixo).
+
+**Pausa de vistos de imigrante para 75 nacionalidades, Brasil incluído** (conferido em 28/12/2026; reler no dia):
+
+| Data | Ato | Efeito |
+|---|---|---|
+| **21/01/2026** | DOS | Pausa a **emissão** de vistos de imigrante para as nacionalidades listadas. Não atingia visto temporário |
+| **21/08/2026** | *CLINIC v. Rubio*, **1:26-cv-00858** (S.D.N.Y.) | Política **anulada** |
+| **19/10/2026** | 2º Circuito, **26-2573** | Decisão **provisória**: a anulação da política **continua valendo**; fica suspensa a parte que devolvia os casos já recusados para nova análise. Painel de três juízes ainda ia decidir |
+| **09/12/2026** | S.D.N.Y., Doc. 150 | Ordena ao DOS todas as medidas razoáveis para concluir, até **19/03/2027**, os casos recusados só pela pausa |
+
+- ✅ Dizer: “a pausa foi anulada; há recurso; o ritmo do posto precisa ser checado no dia”.  
+- ⛔ Não dizer que brasileiro está proibido de receber visto de imigrante, nem prometer data de emissão.  
+- Quem foi recusado **só** pela pausa: acompanhar a comunicação do posto.  
+- Lista de países: https://ge.usembassy.gov/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage/ · Ordem de 09/12/2026: conferir no *docket* (cópia não oficial: https://iptp-production.s3.amazonaws.com/media/documents/2026.12.09_Order_-_Catholic_Legal_Immigration_Network_Inc._v._Rubio.pdf)
 
 ### Humanitário
 
@@ -150,4 +165,5 @@ Comercial: a proposta **nomeia a trilha**. Advogado: a peça **não** mistura te
 2. **214(b)** presume imigrante; exceções L, V, H(i) exceto (b1) — citar o estatuto.  
 3. Dual intent ≠ mentira no formulário.  
 4. Zero taxa, cota, cut-off ou processing time no corpo — URL.  
-5. Toda afirmação normativa: dispositivo + URL oficial.
+5. Toda afirmação normativa: dispositivo + URL oficial.  
+6. Pausa de vistos de imigrante (Brasil na lista) = **anulada, com recurso** — reler no dia antes de orientar.

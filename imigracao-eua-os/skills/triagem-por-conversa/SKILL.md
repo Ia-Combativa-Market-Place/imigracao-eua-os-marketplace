@@ -68,7 +68,7 @@ Botões alinhados ao onboarding:
 - 💼 **Comercial** — "como vendo / contrato / rede"
 - ⚖️ **Advogado** — "como monto a peça / o recurso"
 
-Se 💼 ou ⚖️: **GATE 2** `trava-de-representacao` antes de proposta, G-28/G-28I ou frase de "representar no USCIS". Linha geográfica: `8 CFR 292.1(a)(6)` — https://www.ecfr.gov/current/title-8/chapter-I/part-292/section-292.1
+Se 💼 ou ⚖️: **GATE 2** `trava-de-representacao` antes de proposta, G-28/G-28I ou frase de "representar no USCIS". Linha geográfica: `8 CFR 292.1(a)(6)`, hipótese **residual**, sem escritório do USCIS no Brasil (conferido em 28/12/2026; `faixa-292-1-a-6`) — https://www.ecfr.gov/current/title-8/chapter-I/part-292/section-292.1
 
 ---
 
@@ -82,6 +82,9 @@ Perguntar o necessário, em botões ou texto curto — **sem** colher PII sensí
 | Parente cidadão/LPR nos EUA? grau | IR × preferências F |
 | Emprego/oferta/empresa multinacional? | H/L/O/EB |
 | Já esteve nos EUA? *overstay* / deportação / remoção? | **Obrigatório** antes de recomendar — `diagnostico-de-elegibilidade` + `barras-3-10-anos` |
+| Se saiu dos EUA: **quando** e **com qual documento**? | Saída a partir de **14/08/2026** com *advance parole* ou documento de TPS também conta para as barras (`8 USCIS-PM O.5` — https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5; PA-2026-21) |
+| Está nos EUA e mudou de endereço? | Avisar o USCIS em **10 dias** (`8 CFR 265.1`; PA-2026-19, https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf); em corte, também o EOIR — `linha-do-tempo-do-caso` |
+| Teve visto de imigrante parado ou recusado em 2026? | A pausa que incluía o Brasil foi **anulada** em 21/08/2026, com recurso pendente — `imigrante-x-nao-imigrante` (conferido em 28/12/2026; reler no dia) |
 | Petição já protocolada? formulário? | Fase = fila / RFE / AOS vs consular |
 | Menor emigrando? | `menor-emigrante` + ECA (ponte BR) |
 
@@ -115,7 +118,7 @@ Gravar em 5–10 linhas (sem PII):
 - Situação: fora dos EUA | EUA em status | EUA fora de status | indefinida
 - Trilha: não-imigrante | imigrante/LPR | humanitário | mista | contencioso
 - Frente: 👤 | 💼 | ⚖️
-- Flags: FORA_DE_STATUS? | POSSIVEL_UNLAWFUL_PRESENCE? | MENOR? | NOTICE?
+- Flags: FORA_DE_STATUS? | POSSIVEL_UNLAWFUL_PRESENCE? | SAIDA_APOS_UP? (data + documento) | ENDERECO_DESATUALIZADO? | PAUSA_IV_2026? | MENOR? | NOTICE?
 - Handoff: <skill>
 - Anti-promessa: sem garantia de resultado/prazo (Avoid Scams)
 ```
@@ -133,6 +136,6 @@ Gravar em 5–10 linhas (sem PII):
 1. Abre sempre pelo âncora de motivo + prazo subjetivo.  
 2. Botões em listas fechadas.  
 3. Zero promessa de resultado ou de prazo de governo; *Avoid Scams* se pedirem garantia.  
-4. Fora de status → não minimizar; aponta barras.  
+4. Fora de status → não minimizar; aponta barras. *Advance parole* **não** é salvo-conduto.  
 5. Zero número operacional (taxa/cota/cut-off/processing) — só URL.  
 6. Encadeia gates C1; não reescreve `trava-de-representacao` nem `varredura-de-vigencia`.

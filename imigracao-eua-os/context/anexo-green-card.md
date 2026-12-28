@@ -1,6 +1,10 @@
 # Residencia permanente — peticao e ajuste
 
 > **Fonte:** eCFR, Titulo 8, *up to date as of* 2026-08-04.
+>
+> **Nota de 28/12/2026:** os textos de 8 CFR 204.1, 204.2, 245.1 e 245.2 foram comparados com o eCFR de 22/12/2026 e não mudaram. Fora deste anexo mudaram atos que afetam o ajuste: *public charge* (8 CFR 212.20-212.23 revogados em 18/09/2026, https://www.federalregister.gov/d/2026-14539), saída com *advance parole* (PA-2026-21), discricionariedade (PM-602-0199), idade CSPA (PA-2025-15) e EAD (8 CFR 274a.13(e)). Regra operacional nas skills `ajuste-x-consular`, `affidavit-of-support` e `priority-date-e-visa-bulletin`.
+>
+> ⚠️ **Trecho do regulamento superado pela lei (VAWA):** 204.2(c)(1)(iii), (e)(1)(iii) e a última frase do (i)(3), transcritos abaixo, dizem que a *self-petition* contra LPR não sobe a *immediate relative* quando o abusador naturaliza. **Não aplicar.** A lei manda reclassificar automaticamente, sem nova petição (INA 204(a)(1)(B)(v)(II); `3 USCIS-PM D.3`, seção F: https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-3). Também está superado o 204.2(e)(4), que nega derivação ao filho do filho *self-petitioner* (Pub. L. 106-386; `3 USCIS-PM D.2`: https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-2).
 
 
 ---

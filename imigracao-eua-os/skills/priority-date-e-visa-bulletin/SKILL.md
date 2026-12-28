@@ -1,6 +1,6 @@
 ---
 name: priority-date-e-visa-bulletin
-description: "Priority date, Visa Bulletin (Final Action × Dates for Filing), retrogressão e concurrent filing. ⛔ Nenhuma data de corte no texto — mudam todo mês. Use em filas F1–F4, EB, DV rank, quando perguntar 'quando sai o green card', I-485 timing e charts do USCIS."
+description: "Priority date, Visa Bulletin (Final Action × Dates for Filing), retrogressão, idade CSPA (sempre Final Action) e concurrent filing. ⛔ Nenhuma data de corte no texto — mudam todo mês. Use em filas F1–F4, EB, DV rank, quando perguntar 'quando sai o green card', I-485 timing e charts do USCIS."
 ---
 
 # PRIORITY DATE · VISA BULLETIN · RETROGRESSÃO
@@ -72,6 +72,13 @@ Quando o DOS/DHS entendem que há mais vistos do que *applicants* conhecidos, o 
 Códigos típicos: **“C”** = *current* (disponível de imediato); **“U”** = *unavailable*.  
 Visto “disponível” na leitura de cut-off: priority date **anterior** à data de corte da categoria/país de *chargeability* (regra da página priority dates — sem colar datas).
 
+### ⛔ Idade CSPA: **sempre** *Final Action Dates*
+
+- Para calcular a idade do filho (INA **203(h)** / `8 U.S.C. 1153(h)`), o visto só fica “disponível” pelo chart **Final Action Dates** — **mesmo** no mês em que o USCIS libera *Dates for Filing* para protocolar o I-485. Protocolar cedo **não** congela a idade.  
+- Vale para pedidos protocolados desde **15/08/2025**; a regra anterior ficou só para AOS já pendente antes dessa data.  
+- O filho precisa buscar a residência em até **1 ano** da disponibilidade, salvo circunstância extraordinária.  
+- PA-2025-15: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20250808-CSPAAgeCalculation.pdf
+
 ---
 
 ## 4. Retrogressão (*visa retrogression*)
@@ -86,6 +93,8 @@ Hub: URL de retrogression acima.
 
 - Caso pode ficar **em abeyance** até o visto voltar a estar disponível.  
 - Benefícios incidentais (ex.: EAD I-765, Advance Parole I-131) **podem** continuar disponíveis se o I-485 foi *properly filed* antes da retrogressão — confirmar nas páginas dos forms no dia.  
+- ⛔ **Advance Parole não protege da barra de 3/10 anos:** com mais de 180 dias de *unlawful presence*, a saída desde 14/08/2026 dispara a inadmissibilidade mesmo com AP (PA-2026-21: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf). Rodar `barras-3-10-anos` antes de viajar.  
+- ⛔ **EAD:** renovação protocolada desde 30/10/2025 não tem extensão automática (`8 CFR 274a.13(e)`: https://www.ecfr.gov/current/title-8/section-274a.13). Em fila longa, controlar o vencimento.  
 - ⛔ Retrogressão **não** é “negativa do green card”; é **falta de número** no mês.
 
 ---
@@ -110,6 +119,7 @@ https://www.uscis.gov/green-card/green-card-processes-and-procedures/concurrent-
 - Categoria + chargeability:
 - Bulletin lido: <URL do mês>
 - Chart usado para a pergunta (Final Action / Filing) + se USCIS liberou Filing:
+- Se houver filho: idade CSPA calculada pelo Final Action Dates:
 - Resultado: CURRENT | NÃO CURRENT | UNAVAILABLE | FALHA DE LEITURA
 - ⛔ Se travel.state.gov bloquear: declarar falha — não inventar cut-off
 ```
@@ -122,7 +132,7 @@ Isso é a materialização da **camada 3** de `varredura-de-vigencia`.
 
 | 👤 | ⚖️ | 💼 |
 |---|---|---|
-| Entende: fila ≠ “processando”; cut-off muda; retrogressão existe | Aplica charts corretos ao I-485; CSPA/*aging out* quando o filho envelhece na fila | Expectativa honesta; **nunca** data prometida de aprovação |
+| Entende: fila ≠ “processando”; cut-off muda; retrogressão existe | Aplica charts corretos ao I-485; CSPA/*aging out* pelo **Final Action** quando o filho envelhece na fila | Expectativa honesta; **nunca** data prometida de aprovação |
 
 ## Encadeamento
 
@@ -130,7 +140,7 @@ Skills de categoria (família/EB/DV) → **esta** → `ajuste-x-consular` → pr
 
 ## Guard
 
-1. **Dois charts** — Final Action × Dates for Filing; USCIS default = Final Action salvo chart page.  
+1. **Dois charts** — Final Action × Dates for Filing; USCIS default = Final Action salvo chart page. **CSPA = sempre Final Action.**  
 2. **Retrogressão** explicada sem drama falso nem promessa.  
 3. ⛔ **Nenhuma** data de corte no corpo da skill.  
 4. Priority date: tabela de fixação + URL.  

@@ -14,7 +14,7 @@ description: "Monta proposta comercial de imigração BR→EUA com TRÊS linhas 
 ## Linha geográfica (na proposta, em uma frase)
 
 Quem cobra **representação federal inland** é o *attorney* da camada B (G-28).  
-O prestador só-OAB cobra camada A (direito BR / educação / dossiê / referral) e, **só se encaixar**, representação sob `292.1(a)(6)` fora dos EUA — discricionária (`faixa-292-1-a-6`).
+O prestador só-OAB cobra camada A (direito BR / educação / dossiê / referral). Representação sob `292.1(a)(6)` **não** é linha de preço: a hipótese é residual e não há escritório do USCIS no Brasil (conferido em 28/12/2026; `faixa-292-1-a-6`).
 
 ---
 
@@ -24,7 +24,7 @@ Toda proposta comercial **discrimina** no mínimo:
 
 | Linha | O que é | Quem recebe | Como precificar |
 |---|---|---|---|
-| **1 — Honorário A (Brasil)** | Direito BR, educação geral, dossiê, coordenação, referral; opcional (a)(6) se aplicável | Operador BR | Livre negocial + ética OAB; **escopo escrito** (`contrato-e-escopo`) |
+| **1 — Honorário A (Brasil)** | Direito BR, educação geral, dossiê, coordenação, referral | Operador BR | Livre negocial + ética OAB; **escopo escrito** (`contrato-e-escopo`) |
 | **2 — Taxas de governo** | Filing fees, biometrics e demais custas oficiais do benefit request / visto | Tesouro / agência (USCIS, DOS, etc.) — **não** é lucro de A | **Só** ler a fonte no dia — ⛔ **nenhum valor em dólar** no texto da skill nem copiado de memória |
 | **3 — Honorário B (correspondente EUA)** | *Practice* / aparência G-28, estratégia federal inland, resposta a RFE com tese, etc. | Attorney (ou estrutura autorizada) nos EUA | Acordo B–C ou A–B transparente; **não** misturar com linha 1 sem discriminação |
 
@@ -75,14 +75,15 @@ Antes de fechar orçamento que mencione custo oficial:
 | **Ponte Brasil** | certidões, apostila, tradução pública (eixo BR), menor | filing federal |
 | **Dossiê pré-protocolo** | checklist, organização de provas, revisão de completude (TRAVA 2) | garantia de aprovação; aparência inland |
 | **Coordenação A+B** | briefing ao attorney, tradução de contexto, agenda | honorário de B (linha 3) |
-| **Representação (a)(6)** | só se checklist de `faixa-292-1-a-6` fechar; preço **condicionado** à aceitação do oficial | equivalência a bar US |
+
+⛔ **Representação (a)(6) não é pacote.** Se aparecer caso ligado a escritório do USCIS em outro país, passar antes por `faixa-292-1-a-6` e orçar à parte, condicionado à permissão prévia do oficial.
 
 ### Critérios de precificação (sem número mágico)
 
 - Complexidade fática (vínculos, criminal, status irregular → `barras-3-10-anos`).  
 - Volume documental e necessidade de ponte BR (C8).  
 - Se haverá B (coordenação custa tempo de A).  
-- Risco de recusa de aparência (a)(6) — preço de representação federal **não** se vende como certo.  
+- Representação federal em nome próprio **não** entra na conta de A.  
 - Ética: honorário compatível com o que o contrato **pode** entregar (`o-que-nao-vender`).
 
 ---
@@ -127,7 +128,7 @@ Declarações:
   (https://www.uscis.gov/avoid-scams).
 - Modelo = conformidade com 8 CFR 292.1; não somos “autorizados pelo USCIS”
   como consultores federais BR→US.
-- Se (a)(6): aparência sujeita a discricionariedade do oficial.
+- O operador A não representa o cliente perante o DHS.
 ```
 
 ---
@@ -141,14 +142,14 @@ Declarações:
 | “Inclui advogado nos EUA” sem B nomeado ou processo de escolha | `rede-de-correspondentes` |
 | “Garantido em X meses” | Remover — Avoid Scams |
 | Só-OAB cobrando “representação no USCIS” inland | Bloquear — linha geográfica |
-| (a)(6) cobrado como se fosse bar US | Renomear e condicionar |
+| (a)(6) cobrada como produto do escritório no Brasil | Retirar da proposta — `faixa-292-1-a-6` |
 
 ---
 
 ## 7. Encadeamento
 
 `arquitetura-do-servico` → escopo em `contrato-e-escopo` → **esta skill** → se B: `rede-de-correspondentes` → copy em `captacao-honesta` → filtro final `o-que-nao-vender`.  
-Se a proposta citar fila/Visa Bulletin/litígio H.R.1: GATE 1 (`varredura-de-vigencia`) — **sem** cut-off hardcoded.
+Se a proposta citar fila/Visa Bulletin/litígio (H.R. 1 ou outro): GATE 1 (`varredura-de-vigencia`) — **sem** cut-off hardcoded.
 
 ## Guard
 
@@ -157,4 +158,4 @@ Se a proposta citar fila/Visa Bulletin/litígio H.R.1: GATE 1 (`varredura-de-vig
 3. Proposta datada + URL G-1055 + data de leitura.  
 4. Linha geográfica e A/B/C explícitos.  
 5. Sem promessa de prazo/resultado.  
-6. (a)(6) só com discricionariedade no preço e no texto.
+6. (a)(6) fora da tabela de preços; exceção só depois do teste em `faixa-292-1-a-6`.

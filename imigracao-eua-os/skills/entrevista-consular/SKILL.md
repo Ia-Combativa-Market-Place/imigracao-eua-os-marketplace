@@ -1,6 +1,6 @@
 ---
 name: entrevista-consular
-description: "Preparação para entrevista de visto não-imigrante no consulado/embaixada: o que o officer decide, 214(b), 221(g) (documentos incompletos / administrative processing), o que fazer depois de recusa, reaplicação sem garantia. Use em mock interview, recusa 214(b), 221(g), admin processing, 'negou o visto e agora?'. Nunca promete aprovação nem inventa prazo de admin processing."
+description: "Preparação para entrevista de visto não-imigrante no consulado/embaixada: o que o officer decide, 214(b), 221(g) (documentos incompletos / administrative processing), renovação sem entrevista, redes sociais públicas, o que fazer depois de recusa, reaplicação sem garantia. Use em mock interview, recusa 214(b), 221(g), admin processing, 'negou o visto e agora?'. Nunca promete aprovação nem inventa prazo de admin processing."
 ---
 
 # ENTREVISTA CONSULAR — preparação, 221(g) e pós-recusa
@@ -10,7 +10,7 @@ description: "Preparação para entrevista de visto não-imigrante no consulado/
 > DS-160: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application.html  
 > INA 214(b) = `8 U.S.C. 1184(b)` · INA 221(g) = `8 U.S.C. 1201(g)`  
 > https://uscode.house.gov/  
-> Instruções do **posto** (Brasil ou outro): site da embaixada/consulado dos EUA no país.
+> Instruções do **posto** (Brasil ou outro): site da embaixada/consulado dos EUA no país. Brasil: https://br.usembassy.gov/visas/
 
 **Gates:** `varredura-de-vigencia` se tocar taxa · `trava-de-representacao` se a entrega for 💼 com tom de representação.
 
@@ -25,6 +25,32 @@ description: "Preparação para entrevista de visto não-imigrante no consulado/
 | Petição de classificação (H/L/O…) | **USCIS** (I-129) — aprovação ≠ visto automático |
 
 `8 U.S.C. 1184(c)`: aprovação da petição **não** estabelece, por si, que o alien é não-imigrante.
+
+---
+
+### Precisa de entrevista? (posto no Brasil — conferido em 28/12/2026; reler no dia)
+
+Regra geral: comparecimento pessoal (`22 CFR 41.102`). A renovação **sem entrevista** só cabe se **todos** os requisitos estiverem presentes (https://br.usembassy.gov/non-immigrant-visas-overview/):
+
+- cidadão brasileiro ou residente permanente, solicitando no Brasil;  
+- visto **B1/B2** ou **H-2A** ainda válido ou vencido há **menos de 12 meses**;  
+- 18 anos ou mais quando o visto anterior foi emitido;  
+- visto anterior emitido com validade plena, e não perdido, roubado, cancelado ou revogado;  
+- nenhuma recusa anterior, salvo se superada;  
+- nenhuma inelegibilidade aparente ou potencial.
+
+Mesmo assim, o posto **pode** chamar para entrevista. ⛔ Não prometer dispensa. Menores de 14 e maiores de 79 anos: prática atual **não confirmada; checar** no posto.
+
+### Antes de ir
+
+- Agendar no país de **residência ou nacionalidade**. https://br.usembassy.gov/visas/  
+- DS-160 com o **mesmo** código de barras do agendamento. https://br.usembassy.gov/non-immigrant-visas-overview/  
+- **Redes sociais em modo público** para F, M, J, H-1B, certos H-4 e outras categorias; H-1B leva currículo impresso em inglês. Lista completa em `dossie-consular-ds160`. https://br.usembassy.gov/visas/
+
+### Restrições por nacionalidade
+
+A **Proclamação 10998** (90 FR 59717, desde 01/01/2026) suspende ou limita visto e entrada para nacionais de 39 países. O **Brasil não é citado** no texto. Checar se o cliente ou familiar tem **outra** nacionalidade. https://www.federalregister.gov/d/2025-23570  
+**Caução de visto B-1/B-2:** ver `visita-b1-b2`.
 
 ---
 
@@ -71,7 +97,7 @@ Página DOS: denegação 214(b) = não qualificou **e/ou** não superou a presun
 | “Reaplicar amanhã com o mesmo dossiê resolve” | Reaplicar sem mudança material **normalmente** não corrige a razão da recusa e **pode** levar a nova negativa; cada pedido é adjudicado de novo pelo oficial — **sem garantia** de resultado |
 | “Carta de senador garante” | Não substitui a decisão do consular |
 
-**Reaplicar:** novo DS-160 + nova taxa (URL fees) + nova entrevista, se o posto permitir fila.  
+**Reaplicar:** novo DS-160 + nova taxa (URL fees; a anterior não é reembolsada nem transferida) + nova entrevista, se o posto permitir fila.  
 Skill de laços: `visita-b1-b2` e `imigrante-x-nao-imigrante`.
 
 ---
@@ -149,5 +175,5 @@ Overstay prévio: impacto em visto futuro e em `222(g)` / barras — não minimi
 2. **214(b)** sem recurso; reaplicar com prova nova.  
 3. **221(g)** = incompleto/processing — cumprir lista ou aguardar; **zero prazo inventado**.  
 4. Zero taxa hardcoded.  
-5. Sem garantia de aprovação.  
+5. Sem garantia de aprovação nem de dispensa de entrevista.  
 6. Dispositivo + URL oficial de topo.

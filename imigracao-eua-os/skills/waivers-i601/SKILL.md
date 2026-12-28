@@ -66,6 +66,8 @@ Hardship **além** do que a separação familiar comum já causa. Dimensões usu
 
 Entre outros: certos grounds **não** só de UP; *removal proceedings* ativos sem *administrative closure* estável; *final order* sem I-212 já aprovado antes; *reinstatement* de ordem anterior; etc. **Conferir o texto vigente no eCFR no dia do caso.**
 
+⚠ **Não contar com o caso parado no tribunal.** Em *Matter of Medina Madrid*, 29 I&N Dec. 514 (BIA 2026), processo fechado administrativamente havia mais de 13 anos, o BIA decidiu que a intenção de pedir o *provisional waiver* **não justifica manter** o *administrative closure*. https://www.justice.gov/eoir/volume-29. Se o caso volta à pauta, a pessoa pode ficar inelegível ao I-601A: alinhar antes com *attorney* do EOIR (`removal-eoir-bia-aao`). Conferido em 28/12/2026; reler no dia.
+
 ### Efeitos e limites (não negociar na venda)
 
 | Afirmação | Base |
@@ -102,7 +104,7 @@ Validade do waiver imigrante (não provisional): em regra **indefinida** para os
 4. Montar **índice de provas** do Q.R. (primárias).  
 5. Memo de discricionariedade (equities vs adverse factors: UP longa, mentiras, criminal).  
 6. `dossie-pre-protocolo` · fees só G-1055.  
-7. Se saída: coordenar **não sair** até o 601A (se usado) estar **aprovado** e o pacote consular pronto — e ainda assim explicar risco residual de **outros** grounds.
+7. Se saída: coordenar **não sair**, nem com *advance parole* (é saída para (9)(B) desde 14/08/2026 — `barras-3-10-anos`), até o 601A (se usado) estar **aprovado** e o pacote consular pronto — e ainda assim explicar risco residual de **outros** grounds.
 
 Representação: G-28 / attorney EUA inland — `trava-de-representacao`.
 

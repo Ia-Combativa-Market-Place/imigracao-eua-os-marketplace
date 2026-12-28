@@ -1,6 +1,6 @@
 ---
 name: barras-3-10-anos
-description: "Barras de 3 e 10 anos por unlawful presence — INA 212(a)(9)(B) / 8 U.S.C. 1182(a)(9)(B). Mais de 180 dias e menos de 1 ano + saída = 3 anos; 1 ano ou mais + saída/remoção = 10 anos. A barra DISPARA NA SAÍDA: 'ir resolver no consulado' pode ser o pior movimento. Exceções (menor, asilo bona fide, trafficking, tolling 120 dias) e ponte para waivers I-601/I-601A. Frentes 👤⚖️. Use em overstay, EWI, saída voluntária, consular processing com histórico irregular."
+description: "Barras de 3 e 10 anos por unlawful presence — INA 212(a)(9)(B) / 8 U.S.C. 1182(a)(9)(B). Mais de 180 dias e menos de 1 ano + saída = 3 anos; 1 ano ou mais + saída/remoção = 10 anos. A barra DISPARA NA SAÍDA: 'ir resolver no consulado' pode ser o pior movimento, e sair com advance parole também conta como saída (Matter of Delcarmen-Lara, BIA 13/08/2026). Exceções (menor, asilo bona fide, trafficking, tolling 120 dias) e ponte para waivers I-601/I-601A. Frentes 👤⚖️. Use em overstay, EWI, saída voluntária, viagem com advance parole (DACA, TPS, I-485 pendente), consular processing com histórico irregular."
 ---
 
 # BARRAS DE 3 E 10 ANOS — o erro mais caro do brasileiro
@@ -32,6 +32,8 @@ Presente **depois** do período de estadia autorizado **ou** presente **sem** te
 
 ⛔ *Unlawful presence* ≠ todo *unlawful status* em todas as contagens históricas de policy — mas para esta barra o estatuto usa a definição acima. Contagem fina (D/S, *period of stay authorized*, *nunc pro tunc*) é trabalho de ⚖️ com o record (I-94, carimbo, EAD, pending EOS/COS).
 
+**D/S (F, J, I):** a admissão por *duration of status* continua, porque a regra de prazo fixo foi anulada em 16/11/2026 (`varredura-de-vigencia`, camada 5). O USCIS informa que, em D/S, a contagem em geral começa no dia seguinte ao fim do *status*: https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility. O dia exato em cada caso: **não confirmado; checar** — planejar pela leitura mais rígida. Conferido em 28/12/2026; reler no dia.
+
 ---
 
 ## 2. A barra **dispara na saída**
@@ -54,6 +56,13 @@ Dentro dos EUA com presença ilegal acumulada
 | AOS elegível **dentro** dos EUA sem precisar sair | Pode **evitar** disparar a barra de saída — skill `ajuste-x-consular` |
 | Precisa de *consular processing* e já tem **mais de 180 dias e menos de 1 ano** de UP | Planejar **waiver** **antes** ou **provisional** (I-601A) se elegível — **não** sair no escuro |
 | "É só uma visita à família" com 2 anos de overstay | Saída = **10 anos** de barra se UP ≥1 ano |
+| "Tenho *advance parole*, posso viajar" (DACA, TPS, I-485 pendente) com UP acumulada | **É saída** e dispara a barra — ver abaixo |
+
+### ⛔ *Advance parole* não protege mais da barra
+
+- *Matter of Delcarmen-Lara*, 29 I&N Dec. 830 (BIA, 13/08/2026): sair com *advance parole* **é** "departure" para o (9)(B)(i)(II). A decisão derrubou *Matter of Arrabally and Yerrabelly*, 25 I&N Dec. 771 (BIA 2012), e se aplica **para a frente**. https://www.justice.gov/eoir/media/1457741/dl
+- O USCIS aplica desde **14/08/2026**, para as barras de 3 e de 10 anos, a quem sai com *Advance Parole Document* (I-512L) ou documento de viagem de TPS (I-512T). Saída com *Refugee Travel Document* também conta como saída. https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility
+- Conselho antigo de "viaje com *advance parole* que não dispara" está **superado**. Antes de qualquer viagem: contar a UP e ouvir ⚖️ com bar dos EUA. Conferido em 28/12/2026; reler no dia.
 
 ⛔ Não diga "enquanto não sair está tudo bem para sempre" — *removal*, *status*, benefícios e crimes têm outros eixos. Diga: **para a barra 3/10 de (9)(B), o ato clássico de sair é o gatilho.**
 
@@ -102,7 +111,7 @@ Sair e voltar **sem inspeção** depois de UP longa pode **somar** (9)(C) — pi
 
 | Frente | Entrega |
 |---|---|
-| 👤 | Contar dias de UP com o record · **mostrar o mapa de saída** · "resolver no consulado" só com plano de waiver/AOS · honestidade: às vezes a porta é **esperar os anos** ou **não sair** |
+| 👤 | Contar dias de UP com o record · **mostrar o mapa de saída** · "resolver no consulado" só com plano de waiver/AOS · honestidade: às vezes a porta é **esperar os anos** ou **não sair**, nem com *advance parole* |
 | ⚖️ | Chronology I-94/entries · se AOS possível · se I-601A · se (9)(C) risk · dossiê de *extreme hardship* no Q.R. |
 
 ---
@@ -114,4 +123,4 @@ Sair e voltar **sem inspeção** depois de UP longa pode **somar** (9)(C) — pi
 3. Escolha AOS × consular → `ajuste-x-consular`.  
 4. Outras classes → `inadmissibilidade-212a`.
 
-**Guard:** **>180d e <1y** + saída voluntária nas condições de (i)(I) = **3y** · ≥1y + saída = **10y** · **dispara na saída** · exceções literais · zero $ · não confundir com (9)(C).
+**Guard:** **>180d e <1y** + saída voluntária nas condições de (i)(I) = **3y** · ≥1y + saída = **10y** · **dispara na saída**, inclusive com *advance parole* · exceções literais · zero $ · não confundir com (9)(C).

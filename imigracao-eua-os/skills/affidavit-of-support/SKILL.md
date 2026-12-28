@@ -1,6 +1,6 @@
 ---
 name: affidavit-of-support
-description: "I-864 Affidavit of Support: sponsor, joint sponsor, I-864A/EZ, household size, e que o I-864 é contrato exigível com o governo. ⛔ Nenhum valor de poverty guideline — só I-864P no dia. Use em green card familiar e vias que exigem affidavit; sufficiency de renda e substitute sponsor."
+description: "I-864 Affidavit of Support: sponsor, joint sponsor, I-864A/EZ, household size, e que o I-864 é contrato exigível com o governo. Inclui o teste de public charge vigente desde 18/09/2026: I-864 suficiente não garante aprovação. ⛔ Nenhum valor de poverty guideline — só I-864P no dia. Use em green card familiar e vias que exigem affidavit; sufficiency de renda e substitute sponsor."
 ---
 
 # AFFIDAVIT OF SUPPORT — I-864 (contrato exigível)
@@ -9,7 +9,7 @@ description: "I-864 Affidavit of Support: sponsor, joint sponsor, I-864A/EZ, hou
 > Form: https://www.uscis.gov/i-864  
 > Instruções: https://www.uscis.gov/sites/default/files/document/forms/i-864instr.pdf  
 > **Poverty guidelines (mudam por ano):** https://www.uscis.gov/i-864p  
-> Relacionados: **I-864EZ** · **I-864A** (household member) · **I-864W** (quando isento — ler form).  
+> Relacionados: **I-864EZ** · **I-864A** (household member) · **I-864W**: página **arquivada** pelo USCIS (conferido em 28/12/2026: https://www.uscis.gov/i-864w); não indicar sem confirmar nas instruções vigentes do I-864.  
 > Gate: `varredura-de-vigencia` se misturar taxas; representação: `trava-de-representacao`.
 
 ---
@@ -32,6 +32,19 @@ As instruções do I-864 deixam claro: completar e assinar o formulário cria ob
 | “Joint sponsor some da história” | Joint sponsor **também** assina contrato exigível |
 
 Fonte: instruções I-864 (PDF oficial, URL acima) + alertas USCIS na página do form.
+
+### ⛔ *Public charge* é um teste **próprio** — I-864 suficiente **não** garante aprovação
+
+INA **212(a)(4)** / `8 U.S.C. 1182(a)(4)`. A regra de 2022 (`8 CFR 212.20–212.23`) foi **revogada** (91 FR 45324: https://www.federalregister.gov/d/2026-14539). Conferido em 28/12/2026; reler no dia.
+
+- **Vale para** AOS postado ou enviado online desde **18/09/2026**.  
+- **Como decide:** idade, saúde, situação familiar, patrimônio/renda, educação/qualificação e qualquer outro fator relevante, no conjunto. Só a **falta** de I-864 suficiente, quando exigido, pode decidir sozinha.  
+- **Benefícios:** recebidos desde 18/09/2026, o USCIS considera **todos** os *means-tested*; antes disso, só dinheiro para manutenção de renda e institucionalização de longo prazo.  
+- **Caução (I-945):** só se o USCIS convidar, em NOID.  
+- **Isentos** (lista completa no alerta): asilados e refugiados, SIJ, T, U, VAWA, Cuban Adjustment, registry, entre outros.  
+- **Litígio:** há ações na S.D.N.Y. (26-cv-7978, 26-cv-7982, 26-cv-8129); não localizei suspensão da regra.  
+- Fontes: https://www.uscis.gov/newsroom/alerts/uscis-issues-guidance-on-making-public-charge-inadmissibility-determination · PA-2026-09: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260818-PublicChargeFinalRule.pdf
+- ⛔ Não mandar ninguém cancelar benefício por conta própria: levar o histórico a *attorney*.
 
 ---
 
@@ -80,7 +93,7 @@ Mecanismo (instruções I-864 — sem copiar tabelas):
 - **Household size** inclui sponsor, dependentes, imigrantes patrocinados neste affidavit, obrigações de I-864 **anteriores ainda em vigor**, e opcionalmente parentes co-residentes com I-864A.  
 - Erro clássico: subcontar *household* → “parece suficiente” e falha no NVC/USCIS.
 
-*Means-tested benefits* (exemplos nas páginas oficiais: SNAP, Medicaid, SSI, TANF, SCHIP, etc.) importam para o risco de *repayment* — exclusões (emergency Medicaid, merenda escolar, etc.) também estão listadas no material I-864P/instruções.
+*Means-tested benefits* (exemplos nas páginas oficiais: SNAP, Medicaid, SSI, TANF, SCHIP, etc.) importam para o risco de *repayment* **e** para o teste de *public charge* (§ 1) — exclusões (emergency Medicaid, merenda escolar, etc.) também estão listadas no material I-864P/instruções.
 
 ---
 
@@ -95,7 +108,7 @@ I-864 / I-864A / I-864EZ perante USCIS: consultar https://www.uscis.gov/g-1055 n
 | 👤 Imigrante | ⚖️ Advogado | 💼 (apoio) |
 |---|---|---|
 | Entende: o sponsor **fica obrigado** por anos; joint sponsor é sério | *Sufficiency*, domicile, substitute, joint sponsor strategy, I-864A | Coleta IR/tax returns, organiza pasta; **não** assina como se fosse o sponsor |
-| Lê I-864P com o sponsor | Contesta/corrige NVC checklist incompleto | ⛔ Não prometer “passou na renda” sem I-864P do dia |
+| Lê I-864P com o sponsor | Contesta/corrige NVC checklist incompleto | ⛔ Não prometer “passou na renda” sem I-864P do dia, nem “renda ok = aprovado” |
 
 ---
 
@@ -110,4 +123,5 @@ I-864 / I-864A / I-864EZ perante USCIS: consultar https://www.uscis.gov/g-1055 n
 3. Joint sponsor ≠ I-864A (papéis diferentes).  
 4. Domicile do sponsor é requisito — não ignorar quem “mora no Brasil e assina”.  
 5. Taxas: G-1055 / DOS no dia.  
-6. Representação inland: `trava-de-representacao`.
+6. *Public charge* ≠ I-864: affidavit suficiente **não** encerra a análise.  
+7. Representação inland: `trava-de-representacao`.

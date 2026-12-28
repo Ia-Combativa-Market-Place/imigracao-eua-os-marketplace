@@ -81,7 +81,7 @@ Toda comparação inclui **o que se desfaz** e **o que queima a ponte**.
 | Ação | Por que queima |
 |---|---|
 | **Alegação falsa** / *material misrepresentation* em DS-160, petição, entrevista | Inadmissibilidade 212(a)(6)(C); contamina o histórico; avaliar waiver com o subsection aplicável |
-| Acumular ***unlawful presence*** e depois **sair** dos EUA | Dispara barras de reentrada — `barras-3-10-anos` |
+| Acumular ***unlawful presence*** e depois **sair** dos EUA | Dispara barras de reentrada — `barras-3-10-anos`. Desde **14/08/2026** vale também para quem sai com *advance parole* ou documento de TPS (`8 USCIS-PM O.5`, https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5; PA-2026-21, https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf) |
 | Entrar em B-1/B-2 **com plano fixo de imigrar/trabalhar** | 214(b) / fraude de visto — não é “atalho” |
 | Protocolar **incompleto** na era PA-2026-05 | Negativa **sem** RFE/NOID — queima tempo, taxa e às vezes a teoria do caso |
 | Assinar / vender representação **fora** do 292.1 | UPL + risco ético/criminal; queima o modelo comercial |
@@ -112,8 +112,8 @@ Pré-condição: diagnóstico com gate zero de status = [SIM ok / BLOQUEADO→ba
 | Par | O mapa deve forçar |
 |---|---|
 | B-2 “rápido” × IR cônjuge | 214(b)/intenção vs fila familiar + dossiê; reversibilidade da mentira no B |
-| F-1 × H-1B × EB-2 | estudo com laços vs dual-intent vs green card; regime F em transição (skill `estudante-f-m`) |
-| Ajuste inland × consular | presença nos EUA, elegibilidade 245, risco de saída com UP |
+| F-1 × H-1B × EB-2 | estudo com laços vs dual-intent vs green card; F-1 segue em **D/S**: a regra do prazo fixo foi **anulada em 16/11/2026** e nunca vigorou, mas o eCFR ainda a exibe (skill `estudante-f-m`; conferido em 28/12/2026: https://www.ice.gov/sevis/whats-new) |
+| Ajuste inland × consular | presença nos EUA, elegibilidade 245, risco de saída com UP (inclusive com *advance parole*). No consular, a pausa de vistos de imigrante que incluía o Brasil foi **anulada** em 21/08/2026, com recurso pendente: checar o ritmo do posto no dia (`imigrante-x-nao-imigrante`; conferido em 28/12/2026) |
 | “Protocolar agora incompleto” × dossiê completo | TRAVA 2 — incompleto **não** é atalho desde PA-2026-05 |
 
 ---

@@ -1,6 +1,6 @@
 ---
 name: dossie-consular-ds160
-description: "Pacote ANTES da entrevista consular de não-imigrante: DS-160 online (CEAC), barcode page, taxa MRV só por URL, agendamento no posto, documentos de laços e propósito, consistência com petição I-129 quando houver. Use ao montar DS-160, checklist pré-entrevista, dossiê de ties, preparação de visto B/F/J/H/L/O/E. Não garante aprovação; não hardcodar taxa."
+description: "Pacote ANTES da entrevista consular de não-imigrante: DS-160 online (CEAC), barcode page, taxa MRV só por URL, agendamento no posto, redes sociais em modo público nas categorias exigidas, documentos de laços e propósito, consistência com petição I-129 quando houver. Use ao montar DS-160, checklist pré-entrevista, dossiê de ties, preparação de visto B/F/J/H/L/O/E. Não garante aprovação; não hardcodar taxa."
 ---
 
 # DOSSIÊ CONSULAR DS-160 — o pacote antes da entrevista
@@ -10,7 +10,7 @@ description: "Pacote ANTES da entrevista consular de não-imigrante: DS-160 onli
 > DS-160 info: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application.html  
 > Form online: https://ceac.state.gov/genniv/  
 > Fees DOS: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html  
-> Agendamento: instruções do **posto** (embaixada/consulado) — portal do país.  
+> Agendamento: instruções do **posto** (embaixada/consulado) — portal do país. Brasil: https://br.usembassy.gov/visas/ · https://br.usembassy.gov/non-immigrant-visas-overview/  
 > Denials: https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-denials.html  
 > Reciprocidade: Visa Reciprocity and Civil Documents by Country em travel.state.gov
 
@@ -36,13 +36,20 @@ description: "Pacote ANTES da entrevista consular de não-imigrante: DS-160 onli
 3. Se F/M/J: I-20 ou DS-2019 + SEVIS I-901 pago (URL ice.gov/sevis/i901)
 4. Preencher DS-160 com dados IDÊNTICOS aos documentos
 5. Pagar taxa de processing (MRV) — valor SÓ na página fees DOS no dia
-6. Agendar entrevista / entregar docs conforme instrução do POSTO
+6. Agendar entrevista / entregar docs conforme instrução do POSTO,
+   com o MESMO código de barras do DS-160 que será levado
 7. Montar pasta física/digital de apoio (laços, propósito, petição)
 8. Ensaio de consistência → skill entrevista-consular
 ```
 
 ⛔ Embaixada **não** preenche nem agenda o DS-160 por você (página DOS).  
 ⛔ Não hardcodar valor de taxa MRV, reciprocity fee ou SEVIS — **URL + data**.
+
+### Regras do posto no Brasil (conferido em 28/12/2026; reler no dia)
+
+- **Código de barras:** desde 01/05/2025, o DS-160 levado precisa ter o **mesmo** código usado no agendamento. Se não bater perto da data, pode ser preciso remarcar. https://br.usembassy.gov/non-immigrant-visas-overview/  
+- **Onde agendar:** no país de **residência ou nacionalidade** do solicitante. https://br.usembassy.gov/visas/  
+- **Taxa de solicitação:** não é reembolsável nem transferível. https://br.usembassy.gov/visas/
 
 ---
 
@@ -56,7 +63,15 @@ Tudo o que está no DS-160 deve bater com:
 | I-20 / DS-2019 / I-797 | Escola, SEVIS ID, empregador, datas, classificação |
 | Histórico de viagens | Entradas anteriores, vistos, recusas |
 | Emprego / estudos | Empregador atual, cargo, renda (se perguntado), escola |
-| Redes sociais / contatos | Campos do formulário vigente — responder com verdade |
+| Redes sociais / contatos | Campos do formulário vigente — responder com verdade; contas em modo **público** nas categorias abaixo |
+
+### Redes sociais em modo público (conferido em 28/12/2026; reler no dia)
+
+A Embaixada no Brasil instrui estes solicitantes a deixar **todas** as contas em “público” ou “aberto”: A-3, C-3 (empregado doméstico), G-5, **H-1B**, H-3, **H-4** (dependente de H-1B ou H-3), **F, M, J**, I, K-1, K-2, K-3, Q, R-1, R-2, S, T, TN, TD e U. https://br.usembassy.gov/visas/
+
+- **H-1B:** levar também o **currículo impresso em inglês** à entrevista (mesma página).  
+- B-1/B-2, L, O e E **não** aparecem nessa lista — checar no dia.  
+- ⛔ Não orientar a apagar conta ou esconder conteúdo: o cliente ajusta a privacidade e responde com verdade.
 
 **Mentira no DS-160** pode virar `8 U.S.C. 1182(a)(6)(C)` (*misrepresentation*) — inadmissibilidade grave, fora do “só 214(b)”.  
 ✅ Se errou: corrigir conforme instruções CEAC/posto **antes** da entrevista; se já submeteu, seguir orientação oficial do posto (não inventar “protocolo de blog”).
@@ -68,7 +83,7 @@ Tudo o que está no DS-160 deve bater com:
 ### 👤 Núcleo comum (quase todo NIV)
 
 - Passaporte válido (regra de validade do posto / admissão).  
-- Confirmation page DS-160.  
+- Confirmation page DS-160, com o mesmo código de barras do agendamento.  
 - Comprovante de pagamento da taxa (conforme posto).  
 - Foto se o posto ainda exigir à parte (instruções do post).  
 - Prova de **propósito** da viagem (itinerário, convite, I-20, carta do empregador US, agenda de eventos O-1, etc.).  
@@ -78,7 +93,7 @@ Tudo o que está no DS-160 deve bater com:
 ### Petition-based (H, L, O, P, Q, R…)
 
 - Notice de aprovação / recibo I-129 conforme o caso.  
-- Carta do empregador, LCA se H-1B, organograma se L, exhibits se O.  
+- Carta do empregador, LCA e currículo impresso em inglês se H-1B, organograma se L, exhibits se O.  
 - Não reabrir a petição na pasta sem alinhar com o que o USCIS aprovou.
 
 ### Estudante / intercambista
@@ -90,7 +105,7 @@ Tudo o que está no DS-160 deve bater com:
 
 ### E-1/E-2
 
-- Só se nacionalidade na lista de tratados DOS (`investidor-tratado-e`).  
+- Só se nacionalidade na lista de tratados DOS (`investidor-tratado-e`). O Brasil **não** tem tratado E, segundo a Embaixada.  
 - ⛔ Brasileiro sem outra nacionalidade tratada: **não** montar dossiê E-2 fantasma.
 
 ---
@@ -115,7 +130,10 @@ Linha geográfica e *practice*: `trava-de-representacao` · `8 CFR 1.2` / `292.1
 | MRV / processing NIV | https://travel.state.gov/.../fees/fees-visa-services.html |
 | Reciprocity issuance | Visa Reciprocity by Country (travel.state.gov) |
 | SEVIS I-901 | https://www.ice.gov/sevis/i901 |
+| *Visa Integrity Fee* | https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm (sec. 100007) + página fees DOS |
 | I-129 / USCIS | https://www.uscis.gov/g-1055 |
+
+***Visa Integrity Fee*:** criada por lei (Pub. L. 119-21, sec. 100007; `8 U.S.C. 1806`), devida **na emissão** do visto não-imigrante, sem isenção, com reembolso possível sob condições. **Início da cobrança: não confirmado; checar** (28/12/2026). ⛔ Não dizer que já se cobra nem que foi abandonada.
 
 **TRAVA 3:** nenhum valor em dólar no corpo da skill.
 
@@ -130,7 +148,7 @@ Linha geográfica e *practice*: `trava-de-representacao` · `8 CFR 1.2` / `292.1
 
 ## Guard
 
-1. DS-160 = verdade + consistência + barcode.  
+1. DS-160 = verdade + consistência + barcode **igual ao do agendamento** + redes sociais públicas quando exigido.  
 2. Petition-based: I-129 **antes** do visto quando a lei exige.  
 3. Zero taxa hardcoded.  
 4. Sem garantia de resultado.  

@@ -19,8 +19,12 @@ description: "Diagnostica quais categorias de imigração EUA a pessoa realmente
 | Resposta | Ação |
 |---|---|
 | **Sim** / **não sei** / indícios | ⛔ **Não** recomendar rota ainda. Abrir **`barras-3-10-anos`** (*unlawful presence* — o erro mais caro e mais comum). Mapear inadmissibilidade `8 U.S.C. 1182` (INA 212(a)). Só depois reabrir categorias. |
+| **Sim, e já saiu dos EUA** | Perguntar a **data da saída** e **com qual documento** (visto, *advance parole*, documento de TPS ou de refugiado). A resposta muda em **14/08/2026** — ver abaixo. |
 | **Não**, com fatos claros de status mantido | Seguir o protocolo abaixo. |
 | **Nunca esteve nos EUA** | Seguir; ainda assim checar deportação de outro país, fraude de visto, crime, se relevarem. |
+
+**Saída com *advance parole* ou documento de TPS também conta.** Quem acumulou **mais de 180 dias** de *unlawful presence*, saiu em ou depois de **14/08/2026** com *advance parole* ou documento de viagem de TPS e pede nova admissão dentro dos 3 ou 10 anos fica inadmissível (`8 USCIS-PM O.5` — https://www.uscis.gov/policy-manual/volume-8-part-o-chapter-5 · PA-2026-21, 18/12/2026 — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf · *Matter of Delcarmen-Lara*, 29 I&N Dec. 830 (BIA 2026), que superou *Arrabally*). Saída com esses documentos **antes** de 14/08/2026 não conta. Documento de viagem de **refugiado** não protege: a saída conta em qualquer data.  
+⛔ Não dizer “com *advance parole* pode viajar sem risco”.
 
 Por que é a primeira pergunta: é a variável que **mais muda o caso** e a que o cliente **mais esconde** ou minimiza. Diagnosticar “H-1B lindo” em cima de barra de reentrada é produto que queima o cliente.
 
@@ -69,7 +73,8 @@ Para **cada** categoria candidata, classificar:
 | Filtro | Efeito típico |
 |---|---|
 | Sem laços / intenção permanente em B/F típico | 214(b) — rota turística/estudo **fechada** como “morar” |
-| Fora de status + saída planejada | Risco de barras 3/10 — ver `barras-3-10-anos` |
+| Fora de status + saída planejada | Risco de barras 3/10, **mesmo com *advance parole* ou documento de TPS** (saída a partir de 14/08/2026) — ver `barras-3-10-anos` |
+| “Brasileiro não recebe visto de imigrante” (pausa de 2026) | A pausa foi **anulada** em 21/08/2026 (*CLINIC v. Rubio*, 1:26-cv-00858, S.D.N.Y.); há recurso (2º Circuito, 26-2573). **Não** fecha a rota, mas a situação é provisória. Quadro em `imigrante-x-nao-imigrante`; conferido em 28/12/2026, reler no dia |
 | Sem *qualifying relative* / sem oferta / sem investimento enquadrado | IR/F/EB correspondente **fechado** |
 | TPS “do país X” de memória | ⛔ Checar country page no dia (`varredura-de-vigencia`) |
 | DACA **inicial** | Acionar `varredura-de-vigencia`, abrir https://www.uscis.gov/DACA no dia e devolver URL + data; enquanto o estado de referência persistir, dizer “aceita, mas não processada” — **nunca** “obtenível” (TRAVA 7) |
@@ -94,6 +99,7 @@ PDF: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20
 ## Diagnóstico de elegibilidade
 - Data: AAAA-MM-DD
 - Gate zero (fora de status / UP): SIM | NÃO | INCERTO → barras-3-10-anos? SIM/NÃO
+- Já saiu após UP? data da saída: … | documento usado: visto | advance parole | TPS | refugiado | nenhum
 - Objetivo: temporário | permanente | proteção
 - Situação: fora EUA | EUA em status | EUA fora de status
 
@@ -135,7 +141,7 @@ PDF: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20
 ## Guard
 
 1. **Pergunta de fora de status / UP antes de qualquer recomendação.**  
-2. Apontar `barras-3-10-anos` quando SIM/INCERTO.  
+2. Apontar `barras-3-10-anos` quando SIM/INCERTO, com data e documento da saída.  
 3. Separar ✅ / 🟡 / 🔴 com honestidade.  
 4. Toda afirmação normativa: dispositivo + URL oficial.  
 5. Zero número operacional no corpo — só URL.  

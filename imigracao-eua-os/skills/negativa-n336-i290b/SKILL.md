@@ -78,6 +78,8 @@ Form: https://www.uscis.gov/i-290b
 Q&A: https://www.uscis.gov/forms/all-forms/questions-and-answers-appeals-and-motions  
 
 Prazos gerais de motion na prática USCIS costumam espelhar **30 days** da decision (**+3** se mailed) — **confirmar na form page e no notice** no dia.  
+⚠ No I-290B, decisão enviada por correio conta da data do **envio**, não do recebimento (diferente do N-336, que conta do recebimento). Apelação de **revogação** de petição de imigrante aprovada (`8 CFR 205.2`) tem prazo menor: **15 days**, ou **18** se mailed. https://www.uscis.gov/i-290b — conferido em 28/12/2026.  
+⚠ Negativa de **I-130** ou de **I-360 de viúvo(a)** não vai por apelação no I-290B: vai ao **BIA**, com EOIR-29 — `removal-eoir-bia-aao`.  
 Fee: de novo **só** G-1055.
 
 ### Quando I-290B **não** é o substituto do N-336
@@ -126,7 +128,7 @@ Fee: de novo **só** G-1055.
 ## Guard
 
 1. **N-336 = caminho do N-400 negado.** I-290B = geral / motions — **não** colapsar.  
-2. Prazo: reg. *thirty days after receives* + prática 30/33 mail na form page — **reler notice**.  
+2. Prazo: reg. *thirty days after receives* + prática 30/33 mail na form page — **reler notice**. No I-290B, conta do **envio**; 15/18 na revogação.  
 3. Zero valor de taxa no corpo.  
 4. Hearing pode ser *de novo* e aceitar prova nova (`336.2(b)`).  
 5. Representação geográfica: `trava-de-representacao`.

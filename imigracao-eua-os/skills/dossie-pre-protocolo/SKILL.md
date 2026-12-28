@@ -41,7 +41,8 @@ Exceção de regime: asilo e refúgio têm regras próprias de RFE/NOID (nota 5 
 | `8 CFR 103.2(b)(1)` | Elegibilidade **no filing** e até a adjudicação; pedido completo com **toda** *initial evidence* exigida por regulamento e **instruções do form** | https://www.ecfr.gov/current/title-8/chapter-I/part-103/section-103.2 |
 | `8 CFR 103.2(b)(8)(ii)` | Sem *initial evidence* completa ou sem elegibilidade: USCIS **pode negar** ou pedir o que falta (discricionário) | idem |
 | `8 CFR 103.2(b)(8)(iii)` | Com *initial evidence* mas sem elegibilidade: negar, RFE de prova adicional, **ou** NOID | idem |
-| `8 CFR 103.2(a)(1)` | Form executado **conforme form instructions** | idem |
+| `8 CFR 103.2(a)(1)` | Form executado **conforme form instructions**. Desde 11/08/2026, o USCIS pode tornar **obrigatório** o protocolo eletrônico de form disponível online há **mais de** 180 dias, com aviso de 60 dias no site (91 FR 51924) | https://www.federalregister.gov/d/2026-16313 |
+| `8 CFR 103.2(a)(7)(ii)(A)` | **Assinatura inválida:** o USCIS pode rejeitar **ou negar** mesmo depois de receber. Assinatura gerada em software comercial não é aceita; eletrônica, só na conta online do USCIS (PA-2026-03, 10/07/2026) | https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260710-SignatureRequirements.pdf |
 | INA 291 / ônus da prova | O *requestor* carrega o ônus (citado no PA-2026-05) | https://uscode.house.gov/ |
 
 Policy Manual **obriga o oficial**, **não** cria direito acionável (TRAVA 8). Cascata: estatuto → 8 CFR → PM → PA.
@@ -63,7 +64,16 @@ Policy Manual **obriga o oficial**, **não** cria direito acionável (TRAVA 8). 
    - 🟡 existe mas fraco (secundário, affidavit, lacuna de tradução)  
    - ⛔ ausente  
 6. **Gate de protocolo:** se houver ⛔ de *initial evidence* **obrigatória** → **não protocolar**. Diz o gap e o que falta.  
-7. **Registrar na saída** a data da leitura das instruções e a URL do form.
+7. **Gate de forma, no dia do envio** (página oficial do form):  
+   - **Edição** aceita hoje, com todas as páginas da **mesma** edição.  
+   - **Via** (papel ou online) e se há aviso de protocolo eletrônico obrigatório para aquele form.  
+   - **Endereço** de envio vigente.  
+   - **Assinatura** válida.  
+   - **Anexos que travam o recebimento** (ex.: I-693 com o I-485).  
+   - **Endereço do cliente** atualizado no USCIS: mudança se avisa em **10 dias**, com ou sem caso pendente; aviso só aos correios não vale (`8 CFR 265.1`: https://www.ecfr.gov/current/title-8/section-265.1 · https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements). Quem está em *removal* avisa também o tribunal → `removal-eoir-bia-aao`.  
+8. **Registrar na saída** a data da leitura das instruções e a URL do form.
+
+**Alertas de forma (conferido em 28/12/2026; reler no dia):** I-485 só na edição **09/18/26**, com I-693 junto quando exigido (https://www.uscis.gov/i-485) · endereços de I-485, I-130 e I-864 mudaram em 01/12/2026, e o antigo só vale para postagem até 04/01/2027 · I-829 só na edição **11/30/26** a partir de 04/01/2027 (https://www.uscis.gov/i-829).
 
 ### Formato de saída obrigatório
 
@@ -71,6 +81,7 @@ Policy Manual **obriga o oficial**, **não** cria direito acionável (TRAVA 8). 
 ## Dossiê pré-protocolo
 - Form: <código>
 - URL instruções: <uscis.gov/...>
+- Edição aceita / via / endereço de envio / assinatura: conferidos em AAAA-MM-DD
 - Data da leitura: AAAA-MM-DD
 - Initial evidence (checklist):
   - [ ] item — status ✅/🟡/⛔ — fonte (instrução § / 8 CFR)
@@ -111,4 +122,5 @@ Policy Manual **obriga o oficial**, **não** cria direito acionável (TRAVA 8). 
 4. Zero taxa, cota, processing time ou cut-off hardcoded — só URL + data.  
 5. Policy Manual / Policy Alert **não** são lei (TRAVA 8).  
 6. Asilo/refúgio: não generalizar o regime de RFE/NOID do 103.2.  
-7. Entrega 💼/⚖️ passa por `trava-de-representacao`.
+7. Edição, via, endereço e assinatura conferidos **no dia do envio** — nunca de memória.  
+8. Entrega 💼/⚖️ passa por `trava-de-representacao`.

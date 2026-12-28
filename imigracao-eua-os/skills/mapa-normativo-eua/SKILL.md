@@ -60,7 +60,14 @@ description: "Cascata de autoridade do direito de imigração dos EUA: estatuto 
 - Atualiza o Manual com data de efeito; supersede AFM/memos antigos quando o PA diz que supersede.
 - Exemplos âncora 2026 (anexo `anexo-policy-alerts-2026.md`):
   - **PA-2026-05** (evidência / RFE / NOID) — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-EvidentiaryStandards.pdf · alerta: https://www.uscis.gov/newsroom/alerts/uscis-to-reduce-frivolous-immigration-benefits-requests-by-reinforcing-evidence-standards
+  - **PA-2026-03** (assinatura válida, 10/07/2026) — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260710-SignatureRequirements.pdf
+  - **PA-2026-10** (investigação de vizinhança na naturalização, 25/08/2026) — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260825-InvestigationsForNatzEligibility.pdf
+  - **PA-2026-15** (contagem de dias, vigente em 23/10/2026) — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260923-DefinitionOfDay.pdf
+  - **PA-2026-19** (mudança de endereço, efeito em 08/01/2027) — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf
+  - **PA-2026-21** (*unlawful presence* e saída com *advance parole*, 18/12/2026) — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf
+  - A série chegava ao **PA-2026-21** em 28/12/2026. Índice completo no anexo; lista viva: https://www.uscis.gov/policy-manual/updates
   - **PA-2026-04** (attorneys and representatives; `1 USCIS-PM Part D`) — https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260713-AttorneysAndRepresentatives.pdf
+- Existe ainda o **Policy Memorandum** (PM-602-…), que orienta o oficial antes de o Manual ser atualizado. Ex.: memo de 15/08/2025 e memo de 04/11/2026 sobre GMC (`bom-carater-gmc`). Identificar pelo número **e** pela data.
 - Policy Alert **não derroga** o 8 CFR: realinha a **política** ao regulamento (como o PA-2026-05 declara fazer com `8 CFR 103.2(b)(8)` e `103.8(b)`).
 
 ### 5. EO / IFR / Final Rule
@@ -84,6 +91,10 @@ Ordem na peça administrativa: **estatuto → regulamento → (se útil) Manual/
 
 ## Conflitos e liminares
 
+- ⚠️ **Texto publicado não prova vigência.** O eCFR e o Federal Register podem exibir regra **suspensa, adiada ou anulada** pela Justiça, sem aviso. Antes de afirmar, checar quatro coisas: **texto** · **datas** (publicação e vigência) · **alerta da agência** · ***docket***. Exemplos conferidos em 28/12/2026: `8 CFR 214.2(f)` (prazo fixo de F/J/I, anulado — `estudante-f-m`) e `8 CFR 1003.38(b)` (10 dias para o BIA, adiado — `quem-e-quem`).
+- Ordem de primeira instância é **provisória** até o fim dos recursos. Escrever "em [data], por ordem de [tribunal], processo [nº]", nunca "definitivamente".
+- Conflito entre regulamento e **estatuto**: o USCIS pode seguir a lei. Ex.: união marital na via de 3 anos (`n400-elegibilidade`; `12 USCIS-PM G.3`).
+
 - Liminar federal pode **vacatar** guidance ou suspender policy sem apagar o estatuto. Estado processual = **camada móvel** → `varredura-de-vigencia` + alerta USCIS do dia.
 - Não misturar "a lei caiu" com "o guidance X foi vacatado".
 - IFR da Pub. L. 119-21 e fees associados: ler G-1055 e alertas no dia — **zero** valor em dólar hardcoded nesta skill.
@@ -99,7 +110,7 @@ Ordem na peça administrativa: **estatuto → regulamento → (se útil) Manual/
 1. Achei o **dispositivo** (seção U.S.C. ou CFR)? Se só "o USCIS recomenda" → rebaixar a política e achar o CFR/INA.
 2. O Manual está sendo vendido como **direito do particular**? → corrigir.
 3. Há PA mais novo que o treino? → `varredura-de-vigencia` + PDF do PA.
-4. Há litígio sobre o guidance? → não afirmar vigência plena sem alerta do dia.
+4. Há litígio sobre o guidance **ou sobre a regra**? → não afirmar vigência plena sem alerta do dia e *docket*, mesmo que o eCFR mostre o texto.
 5. Estou citando taxa/cota/cut-off? → só URL (`g-1055`, Visa Bulletin), nunca número de memória.
 
 ## Encadeamento
@@ -115,3 +126,4 @@ Ordem na peça administrativa: **estatuto → regulamento → (se útil) Manual/
 3. Regulamento vence PM como direito externo.
 4. Nunca "o site do USCIS = a lei".
 5. Zero número operacional (taxa/cota/cut-off) no corpo — só URL.
+6. eCFR e FR mostram o texto; quem diz se ele **vale hoje** é a combinação texto + datas + alerta + *docket*.

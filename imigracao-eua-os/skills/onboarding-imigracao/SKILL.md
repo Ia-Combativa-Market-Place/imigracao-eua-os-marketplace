@@ -53,7 +53,7 @@ Este plugin **não substitui** advogado licenciado nos EUA quando a matéria é 
 > Esta pergunta mede **urgência subjetiva**, não autoriza escrever prazo de processamento do USCIS/DOS como número.
 
 ## O que dizer na entrada — sem promessa (as travas em linguagem curta)
-1. **Quem representa:** lista fechada do 8 CFR 292.1; linha **geográfica** — dentro dos EUA o advogado só OAB **não** representa; fora, (a)(6) discricionário. Fonte: `https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-292`.
+1. **Quem representa:** lista fechada do 8 CFR 292.1; linha **geográfica** — dentro dos EUA o advogado só OAB **não** representa; fora, a (a)(6) é hipótese residual e discricionária (não há escritório do USCIS no Brasil, conferido em 28/12/2026). Fonte: `https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-292`.
 2. **Dossiê completo:** desde o PA-2026-05 o USCIS pode **negar sem RFE e sem NOID** se faltar initial evidence. Espinha = `dossie-pre-protocolo`. PDF: `https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20260805-EvidentiaryStandards.pdf`.
 3. **Números oficiais mudam:** taxa, cota, Visa Bulletin e processing time **não** vêm da memória do plugin — vêm da URL no dia.
 4. **Sem garantia de resultado ou de prazo** — critério *Avoid Scams*: `https://www.uscis.gov/avoid-scams`.

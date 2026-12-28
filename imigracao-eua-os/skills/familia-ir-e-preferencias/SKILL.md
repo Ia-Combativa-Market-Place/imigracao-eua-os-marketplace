@@ -34,6 +34,8 @@ Estatuto: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title8-se
 Fonte: mesma página IR do USCIS.  
 Consequência: cada filho do cônjuge IR de cidadão costuma precisar de **I-130 próprio** (não “anda junto” como em F2A).
 
+**Exceção:** na petição de **viúvo(a)** e na *self-petition* **VAWA** de cônjuge ou filho, o filho do próprio peticionário, solteiro e menor de 21 anos no protocolo, entra como **derivado**, sem petição separada. **Genitor** abusado que se autopeticiona **não** transmite a derivados (`8 CFR 204.2(b)(4)` e `(c)(4)`; INA 204(a)(1)(A)(iii)(I) e (B)(ii)(I); `3 USCIS-PM D.2`: https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-2 — conferido em 28/12/2026).
+
 ### Outras portas familiares próximas (mapa, sem depth)
 
 | Situação | Instrumento típico | Nota |
@@ -69,6 +71,10 @@ Estatuto: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title8-se
 
 Se o peticionário LPR **naturaliza**, o cônjuge/filho F2A pode passar a IR (visto “sempre disponível”). Isso muda a estratégia de espera — mas **não** inventar prazo de naturalização: N-400 + requisitos de residência (C6).
 
+⛔ **Antes de naturalizar, conferir os filhos.** O filho que ia de carona no caso F2A do cônjuge **perde** a carona quando o cônjuge vira IR: precisa de **I-130 próprio** (`8 CFR 204.2(a)(4)` e `(i)(3)`: https://www.ecfr.gov/current/title-8/section-204.2). Isso vale para o I-130 comum.
+
+**VAWA é diferente.** A *self-petition* contra cônjuge ou genitor LPR, pendente ou aprovada, é **reclassificada automaticamente** para IR quando o abusador vira cidadão, **sem nova petição** e mesmo depois de divórcio (INA 204(a)(1)(B)(v)(II), `8 U.S.C. 1154`; `3 USCIS-PM D.3`, seção F: https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-3 — conferido em 28/12/2026). ⚠️ O `8 CFR 204.2(c)(1)(iii)`, `(e)(1)(iii)` e a **última frase** do `(i)(3)` ainda dizem o contrário: só esses trechos estão **superados pela lei**. Detalhe em `u-t-vawa`.
+
 ---
 
 ## 3. Petição — Form I-130
@@ -80,12 +86,14 @@ Regra geral: `8 CFR 204.1` · relação e provas: `8 CFR 204.2` · eCFR: https:/
 - No formulário, escolher **uma** via: ajuste **dentro** dos EUA **ou** processamento **consular** — não ambos, não em branco.  
 - Cônjuge: **I-130A** conforme instruções.  
 - Taxas: **só** https://www.uscis.gov/g-1055 (leitura no dia; TRAVA 3).  
+- Endereço de envio do I-130 mudou em 01/12/2026; o antigo só vale para postagem até 04/01/2027 (conferido em 28/12/2026; reler a página do form).  
 - Provas: primárias quando disponíveis; tradução certificada para documentos em língua estrangeira (`204.1(f)`).  
 - Casamento: certidão + término de casamentos anteriores; *bona fides*; vedações de fraude (`204(c)` do Act) e casamento em *proceedings* (`204.2(a)(1)(iii)`).
 
 ### Self-petition VAWA (abuso)
 
-Cônjuge/filho abusado de cidadão ou LPR: **I-360** self-petition (`204.2(c)` e correlatos). Não depende de o abusador assinar I-130. Depth em skill humanitária / VAWA se existir; aqui só o ponteiro.
+Cônjuge/filho abusado de cidadão ou LPR: **I-360** self-petition (`204.2(c)` e correlatos). Não depende de o abusador assinar I-130. Depth em skill humanitária / VAWA se existir; aqui só o ponteiro.  
+Desde **22/12/2025** (PA-2025-33, pedidos pendentes e novos), o USCIS exige prova **primária** do casamento de boa-fé e residência com o abusador **durante** a relação qualificante: https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20251222-VAWASelf-Petitioners.pdf
 
 ---
 
@@ -93,9 +101,9 @@ Cônjuge/filho abusado de cidadão ou LPR: **I-360** self-petition (`204.2(c)` e
 
 | | 👤 Imigrante | 💼 Comercial | ⚖️ Advogado |
 |---|---|---|---|
-| **IR** | “Não há fila de cota; ainda há petição, I-864, AOS ou consulado, e prova de relação” | Dossiê BR (certidões, apostila, tradução, *bona fides*); prep de forms; **referral** a *attorney* US se inland | Package I-130/I-485 ou NVC; entrevista; RFE; fraude |
-| **F1–F4** | Priority date + **ler o Visa Bulletin no dia**; expectativa de **anos** possível | Monitoramento de cut-off (sem prometer data); upgrade se naturalização; prep NVC | I-130, CSPA/*aging out* quando aplicável, concurrent filing só se visto disponível |
-| **Todos** | Escolher cedo **ajuste × consular** (`ajuste-x-consular`) | ⛔ “Garantia de green card” = linguagem de *scam* | Gate 2: G-28 inland só quem está no `292.1`; só-OAB fora = `(a)(6)` + G-28I |
+| **IR** | “Não há fila de cota; ainda há petição, I-864, *public charge*, AOS (discricionário) ou consulado, e prova de relação” | Dossiê BR (certidões, apostila, tradução, *bona fides*); prep de forms; **referral** a *attorney* US se inland | Package I-130/I-485 ou NVC; entrevista; RFE; fraude |
+| **F1–F4** | Priority date + **ler o Visa Bulletin no dia**; expectativa de **anos** possível | Monitoramento de cut-off (sem prometer data); upgrade se naturalização; prep NVC | I-130, CSPA/*aging out* pelo *Final Action Dates* (`priority-date-e-visa-bulletin`), concurrent filing só se visto disponível |
+| **Todos** | Escolher cedo **ajuste × consular** (`ajuste-x-consular`) | ⛔ “Garantia de green card” = linguagem de *scam* | Gate 2: G-28 inland só quem está no `292.1`; só-OAB fora = `(a)(6)`, hipótese residual, sem escritório do USCIS no Brasil (`faixa-292-1-a-6`) |
 
 ---
 
@@ -105,13 +113,13 @@ Cônjuge/filho abusado de cidadão ou LPR: **I-360** self-petition (`204.2(c)` e
 2. `priority-date-e-visa-bulletin` se for preferência.  
 3. `ajuste-x-consular` + `affidavit-of-support` (I-864).  
 4. `dossie-pre-protocolo` / TRAVA 2 (negativa sem RFE desde PA-2026-05).  
-5. `barras-3-10-anos` se houver *unlawful presence* e saída consular.
+5. `barras-3-10-anos` se houver *unlawful presence* e **qualquer** saída (consular ou com *advance parole*).
 
 ## Guard
 
 1. **IR ≠ preferência** — a distinção é a do produto.  
 2. IR: **sem** fila numérica de preferência; **com** processo.  
 3. Preferência: **priority date** + Bulletin **no dia** — zero cut-off hardcoded.  
-4. Derivado IR: **não** carona automática.  
+4. Derivado IR: **não** carona automática — inclusive no upgrade F2A → IR. Exceção: viúvo(a) e *self-petition* VAWA.  
 5. Zero taxa/cota/prazo no corpo — só URL + dispositivo.  
 6. Representação: `trava-de-representacao`.

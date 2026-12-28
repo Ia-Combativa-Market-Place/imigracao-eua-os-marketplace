@@ -1,6 +1,6 @@
 ---
 name: residencia-e-presenca
-description: "Continuous residence × physical presence na naturalização: são requisitos diferentes. Ausência >6 meses e <1 ano presume quebra de residência (rebuttable); ≥1 ano quebra automático sem N-470. 8 CFR 316.5 e 316.2; INA 316 / 8 U.S.C. 1427. Use quando o LPR viajou muito, mora parte do ano no Brasil, pergunta se 'só contar dias' basta, ou se green card válido salva continuous residence. Não hardcodar processing time."
+description: "Continuous residence × physical presence na naturalização: são requisitos diferentes. Ausência >6 meses e <1 ano presume quebra de residência (rebuttable); ≥1 ano quebra automático sem N-470 (volta a contar: 4 anos e 1 dia, ou 4 anos e 6 meses sem presunção). 8 CFR 316.5 e 316.2; INA 316 / 8 U.S.C. 1427. Use quando o LPR viajou muito, mora parte do ano no Brasil, pergunta se 'só contar dias' basta, ou se green card válido salva continuous residence. Não hardcodar processing time."
 ---
 
 # RESIDÊNCIA E PRESENÇA — continuous residence × physical presence
@@ -70,13 +70,27 @@ Ainda relevantes na prática (PM + dossiê): imposto federal como residente, con
 - via de **5 anos**: pode protocolar N-400 **4 years and 1 day** após retomar residência permanente nos EUA;  
 - via de **3 anos**: **2 years and 1 day** após o retorno.
 
-(Ainda pode haver presunção se, no período estatutário novo, houver ausência >6 months — montar timeline.)
+Nesses marcos ainda há **presunção** de quebra, porque a ausência antiga continua contando mais de 6 meses dentro do período. Duas saídas (`12 USCIS-PM D.3` — https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3):
+
+| Via | Pode protocolar, mas tem de vencer a presunção | Protocola **sem** a presunção |
+|---|---|---|
+| **5 anos** | 4 anos e 1 dia após o retorno | **4 anos e 6 meses** após o retorno |
+| **3 anos** | 2 anos e 1 dia após o retorno | **2 anos e 6 meses** após o retorno |
+
+A coluna da direita só vale se não houver **outra** ausência longa no período. Prova fraca de vínculo? Esperar os 6 meses costuma ser o caminho seguro.
 
 ### N-470 — preservação (não é “liberou geral”)
 
 `8 CFR 316.5(d)` · Form N-470: https://www.uscis.gov/n-470  
 
-Preserva continuous residence em hipóteses de emprego qualificado no exterior (INA 316(b) / 317) se protocolado **antes** de completar 1 year de ausência contínua.  
+Preserva continuous residence em hipóteses de emprego qualificado no exterior (INA 316(b) / 317).
+
+| Regime | Requisitos de tempo | Physical presence |
+|---|---|---|
+| **Emprego qualificado** — INA 316(b) · `8 CFR 316.5(d)` | **1 ano ininterrupto** de presença física nos EUA **como LPR, antes** da ausência; N-470 protocolado **antes** de completar 1 ano fora | Continua exigida, salvo Governo dos EUA |
+| **Função religiosa** — INA 317 | O ano ininterrupto pode ser cumprido em qualquer momento antes do N-400; N-470 pode ser pedido **antes, durante ou depois** da ausência, mesmo acima de 1 ano, mas tem de estar aprovado antes da aprovação do N-400 | O tempo fora também **conta** |
+
+Fonte: `12 USCIS-PM D.3` e `D.5` — https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-5  
 `8 U.S.C. 1427(c)`: benefícios de 316(b) **não** dispensam physical presence **exceto** emprego/contrato com o Governo dos EUA (e regras específicas).  
 ⛔ N-470 **não** é atalho mágico para quem “mora no Brasil e visita os EUA”.
 
@@ -108,7 +122,7 @@ Preserva continuous residence em hipóteses de emprego qualificado no exterior (
 1. Listar **todas** as viagens no período estatutário (e até a data do Oath futuro).  
 2. Marcar qualquer ausência **> 180 days** e qualquer **≥ 365 days**.  
 3. Se 6m–1y: montar dossiê de **rebuttal** (emprego, família, moradia, impostos).  
-4. Se ≥1y sem N-470: recalcular *clock* (4y+1d / 2y+1d).  
+4. Se ≥1y sem N-470: recalcular *clock* — 4y+1d / 2y+1d **com** presunção a vencer; 4y6m / 2y6m **sem** presunção.  
 5. Somar dias de physical presence **separadamente**.  
 6. Só então liberar `n400-elegibilidade` / filing.
 
@@ -118,4 +132,6 @@ Preserva continuous residence em hipóteses de emprego qualificado no exterior (
 2. Green card na carteira **não** salva break de residência.  
 3. Zero fee/processing time no corpo — URL do form/G-1055 no dia.  
 4. Citação: dispositivo + URL oficial.  
-5. Representação: `trava-de-representacao`.
+5. Representação: `trava-de-representacao`.  
+6. N-470 comum exige 1 ano ininterrupto de presença **antes** da viagem; o religioso tem regime próprio. Não misturar.  
+7. Marcos de retorno e N-470 conferidos no Policy Manual em 28/12/2026: reler no dia.

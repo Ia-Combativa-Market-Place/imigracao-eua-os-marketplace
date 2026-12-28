@@ -1,12 +1,12 @@
 ---
 name: saida-fiscal-e-patrimonio
-description: "Saída fiscal e patrimônio que fica no Brasil quando o cliente emigra. Caminho RFB: comunicação de saída definitiva + Declaração de Saída Definitiva do País (DSDP) + comunicação a fontes pagadoras (IN RFB 208/2002 e correlatas). Zero valor e zero alíquota no corpo — só o caminho e a URL da Receita. Fora de escopo declarado: bitributação BR-EUA, FATCA/FBAR, exit tax americano (lacunas do corpus). Frentes 👤💼⚖️."
+description: "Saída fiscal e patrimônio que fica no Brasil quando o cliente emigra. Caminho RFB: comunicação de saída definitiva + Declaração de Saída Definitiva do País (DSDP) + comunicação a fontes pagadoras (IN RFB 208/2002 e correlatas). Traz os prazos oficiais e o efeito do atraso. Zero valor e zero alíquota no corpo. Fora de escopo declarado: bitributação BR-EUA, FATCA/FBAR, exit tax americano (lacunas do corpus). Frentes 👤💼⚖️."
 ---
 
 # SAÍDA-FISCAL-E-PATRIMÔNIO — DSDP · comunicação · o que fica no BR
 
 > **Camada C8 · Ponte Brasil.** Frentes: 👤 imigrante · 💼 comercial · ⚖️ advogado (tributário/civil BR).  
-> ⛔ **Nenhum valor, nenhuma alíquota** nesta skill — só o **caminho** e a **URL** oficial.  
+> ⛔ **Nenhum valor, nenhuma alíquota** nesta skill — só o **caminho**, os **prazos legais** e a **URL** oficial.  
 > ⛔ **Fora de escopo (lacuna assumida do corpus):** bitributação BR–EUA, FATCA/FBAR, *exit tax* / *covered expatriate* IRS. Remeter a **especialista** (tributarista internacional / counsel US tax).
 
 ## O que o cliente precisa entender (👤)
@@ -18,9 +18,9 @@ description: "Saída fiscal e patrimônio que fica no Brasil quando o cliente em
 
 ---
 
-## Caminho oficial (RFB) — sem números
+## Caminho oficial (RFB) — sem valores
 
-Fontes a **abrir no dia** (não cachear prazo/valor):
+Fontes a **abrir no dia** (prazos conferidos em 28/12/2026; valor nunca):
 
 | Passo | O quê | URL |
 |---|---|---|
@@ -34,6 +34,20 @@ Legislação de referência citada nos serviços RFB: **IN RFB nº 208/2002** e 
 - https://www.gov.br/receitafederal  
 - normas oficiais da RFB (portal de legislação da Receita)
 
+### Prazos e efeito do atraso (conferido em 28/12/2026)
+
+Fontes: https://www.gov.br/pt-br/servicos/comunicar-saida-definitiva-do-pais · nota da RFB de outubro de 2025: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/outubro/receita-federal-alerta-para-fake-news-sobre-rastreamento-de-brasileiros-que-passaram-a-residir-no-exterior/ne-saida-definitiva-do-pais.pdf · MRE: https://www.gov.br/mre/pt-br/assuntos/portal-consular/saida-fiscal-definitiva-do-brasil/saida-fiscal-definitiva-do-brasil-orientacoes-para-brasileiros-no-exterior
+
+| Ponto | Regra |
+|---|---|
+| **Comunicação** (CSDP) — saída **permanente** | Da **data da saída** até o **último dia de fevereiro** do ano seguinte |
+| **Comunicação** (CSDP) — saída **temporária** que se prolongou | Da **data em que vira não residente** (dia seguinte aos 12 meses consecutivos fora) até o último dia de fevereiro do ano seguinte **a essa data**. Ex.: saiu em 2025, virou não residente em 2026 → até fevereiro de 2027 |
+| **Declaração** (DSDP) | No ano seguinte ao da saída definitiva **ou** ao da caracterização como não residente, no prazo da declaração anual; imposto em **quota única** |
+| Saiu em definitivo **sem comunicar** | Vira não residente depois de **12 meses consecutivos** fora; até lá segue tratado como residente |
+| Perdeu o prazo, não residente há **menos de 6 anos** | A CSDP não é mais aceita; entrega-se a **DSDP**, com multa por atraso (valor: só na fonte) |
+| Não residente há **mais de 6 anos**, sem comunicar | Só regularização do **CPF** |
+| Empresa no Brasil | Não residente **não** pode ser **MEI**, nem **titular ou sócio** de empresa do **Simples** (LC 123, art. 17, II: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm). A nota da RFB inclui também o **administrador**, que a lei não cita: conferir. Resolver **antes** da saída |
+
 Definição operacional (RFB, página DSDP — reler no dia): a DSDP é a declaração de imposto de renda de quem deixa o país com **ânimo definitivo** (não pretende voltar a residir no Brasil) ou se enquadra como **não residente**.
 
 ---
@@ -45,7 +59,7 @@ A skill **mapeia temas** e **encaminha** — não liquida tributo:
 | Tema | O que fazer |
 |---|---|
 | Imóveis, aluguéis, venda | Renda de fonte BR na não residência; retenção; escritura — tributarista BR |
-| Participações societárias / holding | Reorganização, ITCMD, ITBI se integralização — skills da família holding/imobiliário/tributário **BR**, não imigração US |
+| Participações societárias / holding | Não residente não pode ser MEI, nem titular ou sócio de empresa do Simples (administrador: ver tabela acima): checar antes de sair. Reorganização, ITCMD, ITBI se integralização — skills da família holding/imobiliário/tributário **BR**, não imigração US |
 | Contas, aplicações, previdência | Comunicação a instituições; condição de não residente |
 | Procurações / administração | Cadeia cartorária (`cadeia-documental-br` · `apostila-de-haia` se for usar no exterior) |
 | Sucessão | Planejamento sucessório BR **≠** *estate tax* US (fora de escopo desta skill) |
@@ -61,7 +75,7 @@ A skill **mapeia temas** e **encaminha** — não liquida tributo:
 3. Checklist de atos: comunicação → DSDP → fontes pagadoras → (se houver) regularização de pendências no e-CAC.  
 4. Separar **fiscal BR** de **imigração US** (duas linhas no contrato comercial).  
 5. Se aparecer bitributação, FATCA, FBAR, *exit tax* US → **declarar fora de escopo** e referir especialista.  
-6. Zero inventar multa, alíquota, prazo em dias ou valor de DARF.
+6. Zero inventar multa, alíquota ou valor de DARF. Prazo: só os da tabela acima, relidos na fonte no dia.
 
 ### Formato de saída
 
@@ -71,7 +85,11 @@ A skill **mapeia temas** e **encaminha** — não liquida tributo:
 - URLs lidas:
   - comunicação: …
   - DSDP: …
-- Passos aplicáveis: [ ] comunicar [ ] DSDP [ ] fontes pagadoras
+- Tipo de saída: permanente | temporária
+- Data da saída: AAAA-MM-DD
+- Data em que virou não residente, se temporária (após 12 meses fora): AAAA-MM-DD
+- Prazo da comunicação (permanente: conta da data da saída; temporária: da data em que virou não residente): AAAA-MM-DD | dentro do prazo? sim | não
+- Passos aplicáveis: [ ] comunicar [ ] DSDP [ ] fontes pagadoras [ ] MEI/Simples [ ] CPF
 - Patrimônio que permanece no BR: (lista factual do cliente — sem valor de tributo)
 - ⛔ Fora de escopo: bitributação · FATCA/FBAR · exit tax US
 - ⛔ Nenhum valor/alíquota nesta saída
@@ -106,7 +124,7 @@ Esses temas **não** são preenchidos com treino do modelo. A skill **nomeia a l
 ## Guard (inviolável)
 
 1. **Zero** valor em R$ ou US$, **zero** alíquota, **zero** multa numérica.  
-2. Só **caminho + URL RFB/gov.br** (+ data).  
+2. Só **caminho, prazo legal + URL RFB/gov.br** (+ data).  
 3. Marcar bitributação / FATCA / exit tax US como **fora de escopo**.  
 4. Não confundir saída fiscal BR com abandono de residência imigratória US.  
 5. Entrega 💼/⚖️ de imigração US continua sob `trava-de-representacao`.  

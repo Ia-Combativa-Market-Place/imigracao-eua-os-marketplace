@@ -1,6 +1,6 @@
 ---
 name: teste-civico-2025
-description: "Teste cívico de naturalização: DEFAULT 2025 = 20 perguntas de banco de 128, passa com 12, reprova com 9 erros. Quem protocolou N-400 ANTES de 20/10/2025 faz o de 2008 (10 de 100, passa com 6). Em 2026 todo N-400 novo cai no 2025 — proibido material defaultar 100/10/6. Inclui inglês (speak/read/write) e 2ª tentativa 60–90 dias. Frentes 👤. Use em prep de entrevista e estudo."
+description: "Teste cívico de naturalização: DEFAULT 2025 = 20 perguntas de banco de 128, passa com 12, reprova com 9 erros. Quem protocolou N-400 ANTES de 20/10/2025 faz o de 2008 (10 de 100, passa com 6). Em 2026 todo N-400 novo cai no 2025 — proibido material defaultar 100/10/6. Exceção 65/20: 10 perguntas de 20 designadas, passa com 6. Inclui inglês (speak/read/write), isenções 50/20 e 55/15 e 2ª tentativa 60–90 dias. Frentes 👤. Use em prep de entrevista e estudo."
 ---
 
 # TESTE CÍVICO 2025 — default 128 / 20 / 12
@@ -39,7 +39,8 @@ Verbatim de política USCIS (página *Naturalization Interview and Test*, atuali
 | Erros que **reprovam** | **5** | **9** |
 
 Atalho de produto: **default = 128 / 20 / 12**.  
-Só use 100 / 10 / 6 se o cliente **provar** filing do N-400 **antes** de 20/10/2025 (receipt notice).
+Só use 100 / 10 / 6 se o cliente **provar** filing do N-400 **antes** de 20/10/2025 (receipt notice).  
+**Exceção nos dois regimes:** quem tem **65 anos ou mais e 20 anos como LPR** (abaixo).
 
 Materiais de estudo oficiais do teste **2025**: página *2025 Civics Test* no uscis.gov (link acima).  
 Não inventar lista de perguntas de memória — apontar o PDF/lista oficial da página.
@@ -56,7 +57,19 @@ Mesma página *Interview and Test*:
 | **Reading** | Lê **1 de 3** sentenças corretamente |
 | **Writing** | Escreve **1 de 3** sentenças corretamente |
 
-Isenções de inglês e/ou civics (idade + tempo como LPR, ou deficiência médica via **N-648**): seguir as faixas oficiais na página de entrevista/teste e no form N-648 — https://www.uscis.gov/n-648 — **sem** inventar idade/anos de memória se a página do dia listar a tabela.
+### Isenções por idade e tempo de residência
+
+Idade e tempo como LPR são medidos **na data do protocolo** do N-400 (`12 USCIS-PM E.2` — https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2):
+
+| Faixa | Inglês | Civics |
+|---|---|---|
+| **50 anos + 20 como LPR** | Isento | Teste completo, no idioma da pessoa, com intérprete |
+| **55 anos + 15 como LPR** | Isento | Teste completo, no idioma da pessoa, com intérprete |
+| **65 anos + 20 como LPR** | Isento | Teste **reduzido**: **10** perguntas tiradas de **20 designadas**, passa com **6**; no idioma da pessoa, com intérprete |
+
+Na faixa 65/20, as 20 perguntas designadas saem da versão **2025** para N-400 protocolado a partir de 20/10/2025, e da versão **2008** para os anteriores. Lista oficial: https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test
+
+**Deficiência médica:** isenção de inglês, de civics ou dos dois, pelo form **N-648** — https://www.uscis.gov/n-648
 
 ---
 
@@ -73,8 +86,8 @@ Política citada na página oficial (com base em `8 CFR 312.5(a)` e `335.3(b)`):
 ## Protocolo 👤 — como estudar (2025)
 
 1. Confirmar a **data de filing** do N-400 (receipt).  
-2. Se filing ≥ 20/10/2025 **ou** ainda vai protocolar → estudar **somente** o banco **2025** (128).  
-3. Meta de entrevista: **12 acertos em 20** (parar de estudar como se bastasse 6/10).  
+2. Se filing ≥ 20/10/2025 **ou** ainda vai protocolar → estudar **somente** o banco **2025** (128). **Antes disso, perguntar idade e anos como LPR:** quem é 65/20 estuda só as **20 designadas**.  
+3. Meta de entrevista: **12 acertos em 20** (parar de estudar como se bastasse 6/10). Para 65/20: **6 em 10**.  
 4. Treinar oralmente (o teste é falado).  
 5. Separar: civics ≠ inglês ≠ perguntas de elegibilidade do formulário (história pessoal, viagens, GMC).  
 6. No dia: ouvir a pergunta inteira; se não entendeu, pedir repetição educadamente — sem inventar resposta.
@@ -83,9 +96,9 @@ Política citada na página oficial (com base em `8 CFR 312.5(a)` e `335.3(b)`):
 ## Prep civics
 - Data filing N-400: AAAA-MM-DD | Regime: 2025 | 2008
 - Material oficial usado: URL + data da consulta
-- Meta: 12/20 (2025) ou 6/10 (2008 legado)
+- Meta: 12/20 (2025) | 6/10 (65/20, nos dois regimes) | 6/10 (2008 legado)
 - Inglês: reading/writing 1 de 3; speaking na entrevista
-- Isenção alegada: não | tipo | form (N-648 se médico)
+- Isenção alegada: não | 50/20 | 55/15 | 65/20 | médica (N-648)
 ```
 
 ---
@@ -103,8 +116,8 @@ Política citada na página oficial (com base em `8 CFR 312.5(a)` e `335.3(b)`):
 
 ## Guard
 
-1. **Default 2025 = 128 perguntas no banco / 20 na entrevista / 12 para passar / 9 erros reprovam.**  
-2. **2008 = 100 / 10 / 6** só com filing **antes** de 20/10/2025.  
+1. **Default 2025 = 128 perguntas no banco / 20 na entrevista / 12 para passar / 9 erros reprovam.** Exceção: **65/20** = 10 perguntas de 20 designadas, passa com 6.  
+2. **2008 = 100 / 10 / 6** só com filing **antes** de 20/10/2025. Não confundir com o 6/10 da faixa 65/20. Faixas de isenção conferidas em 28/12/2026: reler no dia.  
 3. ⛔ Material de estudo **nunca** defaulta 100/10/6 em N-400 novo (2026+).  
 4. Fonte = uscis.gov; sem blog.  
 5. Zero fee/processing time hardcoded.

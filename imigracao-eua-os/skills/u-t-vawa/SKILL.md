@@ -24,7 +24,7 @@ description: "Vítimas: U nonimmigrant (crime), T (tráfico severo) e VAWA self-
 |---|---|---|---|
 | **U** | Vítima de *qualifying criminal activity* nos EUA (ou violação de lei federal) | Sofrimento substancial + útil à investigação/persecução + certificação de agência de lei | I-918 / I-918A / I-918B — https://www.uscis.gov/i-918 |
 | **T** | Vítima de *severe form of trafficking in persons* | Presente nos EUA por causa do tráfico (ou admissível sob regras T) + cooperação (com exceções) + extreme hardship se removido (faixas estatutárias) | I-914 — https://www.uscis.gov/i-914 |
-| **VAWA** | Cônjuge ou filho abusado por cidadão ou LPR; pai/mãe abusado por filho ou filha **cidadão dos EUA** (self-petition) | *Battery or extreme cruelty* + casamento/relação qualificante de **boa-fé** + coabitação **durante** o relacionamento (PM endurecido); demais requisitos da categoria | I-360 — https://www.uscis.gov/i-360 |
+| **VAWA** | Cônjuge ou filho abusado por cidadão ou LPR; pai/mãe abusado por filho ou filha **cidadão dos EUA** (self-petition) | *Battery or extreme cruelty* + casamento/relação qualificante de **boa-fé** + coabitação **durante** o relacionamento (PM endurecido); demais requisitos da categoria | I-360 — https://www.uscis.gov/i-360. O local de protocolo mudou em 01/12/2026: endereço antigo só com postagem até 04/01/2027 (conferido em 28/12/2026; reler no dia) |
 
 Cada uma tem **waivers** e regras de **inadmissibilidade** próprias — cruzar com `inadmissibilidade-212a` e, se barras de presença, `barras-3-10-anos` / `waivers-i601`.
 
@@ -46,6 +46,13 @@ Elementos práticos que a peça deve organizar:
 Derivados: cônjuge/filhos (e em alguns casos pais/irmãos do menor) sob regras de *qualifying family members*.
 
 **Cota anual** existe no estatuto (teto de visados U por ano fiscal). ⛔ **Não** escrever o número como "verdade da skill" se a política de fila mudar a experiência do cliente — apontar o hub USCIS e o estatuto; **não** prometer posição na fila.
+
+**A fila é longa, de anos.** O USCIS atende por ordem de protocolo, dos mais antigos aos mais novos, e publica no topo da página até que data de protocolo está chegando: ler no dia em https://www.uscis.gov/i-918. Enquanto espera:
+
+- ***Bona fide determination* (BFD):** o USCIS pode reconhecer o pedido como de boa-fé e, a seu critério, dar **EAD** e **ação diferida**. Não é o U aprovado e não é garantido. Perguntas e respostas na mesma página.
+- **No tribunal:** a espera pelo U **não segura** o processo por si só. Se o visto não está disponível nem deve estar em futuro razoavelmente próximo, o BIA considera indevido o *administrative closure* contra a vontade do DHS: *Matter of Ibarra-Vega*, 29 I&N Dec. 476 (BIA 2026), https://www.justice.gov/eoir/volume-29.
+
+Conferido em 28/12/2026; reler no dia.
 
 Ajuste para LPR: regras de `8 U.S.C.` sobre U adjustment (incl. *extreme hardship* para certos familiares) — ler o hub + estatuto no dia do caso.
 
@@ -78,6 +85,8 @@ Policy Manual (obriga o oficial, **não cria direito acionável** — TRAVA 8): 
 
 Entrega ⚖️: montar **timeline** de relacionamento + abuso + evidência primária (correspondência conjunta, filhos em comum, leases, fotos datadas, *police reports*, ordens de proteção, laudos) **antes** de protocolar (TRAVA 2).
 
+**Abusador LPR que vira cidadão:** a *self-petition* do cônjuge ou filho, pendente ou aprovada, é **reclassificada automaticamente** para *immediate relative*, sem nova petição e mesmo após divórcio (INA 204(a)(1)(B)(v)(II); `3 USCIS-PM D.3`, seção F: https://www.uscis.gov/policy-manual/volume-3-part-d-chapter-3 — conferido em 28/12/2026). O `8 CFR 204.2(c)(1)(iii)`, `(e)(1)(iii)` e a última frase do `(i)(3)` ainda dizem o contrário; estão superados pela lei.
+
 Self-petitioners têm faixas especiais de waiver e de *unlawful presence* em alguns subparágrafos de `1182(a)(9)` / `(6)(A)` — **citar o dispositivo** do caso, não generalizar "VAWA limpa tudo".
 
 ---
@@ -109,5 +118,5 @@ Self-petitioners têm faixas especiais de waiver e de *unlawful presence* em alg
 1. U ≠ T ≠ VAWA — não misturar elementos.  
 2. U exige **certificação de lei** forte.  
 3. VAWA 2025: coabitação **durante** + boa-fé com **prova primária**.  
-4. Zero $ · zero "U em X meses".  
+4. Zero $ · zero "U em X meses". Fila longa: falar de BFD sem prometer, e não contar com pausa no tribunal.  
 5. PM ≠ lei; estatuto → CFR → PM.

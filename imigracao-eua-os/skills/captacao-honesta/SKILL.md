@@ -18,7 +18,8 @@ description: "Copy e captação de clientes de imigração BR→EUA que vendem o
 |---|---|
 | “Advogado brasileiro representa no field office / AOS / USCIS inland” (só OAB) | ⛔ Proibido |
 | “Montamos dossiê no Brasil + trabalhamos com attorney admitido nos EUA” | ✅ |
-| “Fora dos EUA, em matéria DHS, pode haver aparência sob 292.1(a)(6) se o oficial permitir” | ✅ com discricionariedade explícita |
+| “Representamos perante o DHS a partir do Brasil” / “temos G-28I” (só OAB) | ⛔ Não anunciar: a 292.1(a)(6) só alcança matéria decidida inteiramente em escritório do USCIS no exterior, e não há nenhum no Brasil (conferido em 28/12/2026) |
+| “A regra prevê hipótese estreita e discricionária fora dos EUA” (explicação técnica, não oferta) | ✅ se perguntarem |
 | “Autorizado / credenciado pelo USCIS como consultor BR→US” | ⛔ Não existe categoria federal |
 
 ---
@@ -73,7 +74,7 @@ https://www.uscis.gov/avoid-scams
 | Copy proibida | Copy honesta |
 |---|---|
 | “Representamos você no USCIS” | “Apoiamos com dossiê e direito brasileiro; a representação inland é do attorney correspondente (G-28)” |
-| “Advogado BR não pode nada no DHS” (absoluto) | “Dentro dos EUA, só quem está no 292.1(a)(1)–(5); **fora**, há a faixa (a)(6), discricionária” |
+| “Advogado BR não pode nada no DHS” (absoluto) | “Dentro dos EUA, só quem está no 292.1(a)(1)–(5); **fora**, a regra prevê a (a)(6), discricionária e restrita a escritório do USCIS no exterior; não há um no Brasil hoje” |
 | “Garantimos o B-1/B-2” | “Preparação documental e orientação; a decisão é do consulado/DOS — sem garantia de visto” |
 | “U visa em poucos meses, garantido” | “Há tetos anuais e filas; tempo **não** se promete — lemos a fonte oficial no dia” |
 | “Pacote R$ X com todas as taxas USCIS” (sem discriminar) | “Honorário A + taxas de governo (G-1055 no dia) + honorário B, se houver” |
@@ -114,9 +115,9 @@ Publicidade de advogado no Brasil tem limites próprios (CED / provimentos). Est
 | Tema | Como captar | Como **não** captar |
 |---|---|---|
 | Negativa sem RFE (PA-2026-05) | “O dossiê completo deixou de ser luxo” | “USCIS sempre pede RFE se faltar algo” |
-| Taxas / H.R. 1 | “Lemos o alerta e o G-1055 no dia do orçamento” | Valor em dólar fixo no anúncio eterno |
+| Taxas / litígios | “Lemos o alerta e o G-1055 no dia do orçamento” | Valor em dólar fixo no anúncio eterno |
 | TPS / humanitário | “Checamos a country page no dia” | “TPS do país X garantido” de memória |
-| Faixa (a)(6) | “Há caminho discricionário fora dos EUA” | “Somos iguais a attorney americano” |
+| Faixa (a)(6) | Não usar como chamariz; se perguntarem, explicar que é hipótese residual | “Representamos você no DHS daqui do Brasil” · “Somos iguais a attorney americano” |
 
 Policy Manual e Policy Alerts **não são lei** (TRAVA 8) — na copy técnica, prefira “política/atualização do USCIS de [data]” + link, e reserve o verbo “obriga o particular” ao estatuto/regulamento.
 

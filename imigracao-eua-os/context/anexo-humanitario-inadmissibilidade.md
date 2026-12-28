@@ -1,6 +1,11 @@
 # Humanitario e o lado duro
 
 > **Fonte:** eCFR, Titulo 8, *up to date as of* 2026-08-04.
+>
+> **Nota de vigência (28/12/2026).** O texto transcrito abaixo (8 CFR 208.4, 208.7, 208.9, 212.7 e 244.2) foi comparado com o eCFR de 22/12/2026 e está igual. Texto publicado não é o mesmo que texto em vigor:
+> - **Annual Asylum Fee:** a aplicação, pelo USCIS, das consequências de não pagar a taxa está **suspensa provisoriamente** por ordem de 05/08/2026 (*Venezuelan Ass'n of Mass. v. USCIS*, nº 26-cv-13038-NMG, D. Mass., Dkt. 53: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_26-cv-13038/pdf/USCOURTS-mad-1_26-cv-13038-1.pdf). A ordem fala das consequências do não pagamento, não do 208.7 em geral: as demais hipóteses de 208.7(b) seguem no texto. A taxa continua devida: https://www.uscis.gov/i-589. Ver a skill `asilo`.
+> - **208.9 (entrevista):** desde 21/08/2026 o USCIS aplica regras próprias de remarcação e de entrega de prova: https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum.
+> - Reler no dia: https://www.ecfr.gov/current/title-8/chapter-I/part-208 e a camada 5 de `varredura-de-vigencia`.
 
 
 ---

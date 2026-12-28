@@ -15,7 +15,7 @@ description: "Cláusulas mínimas do contrato de serviço de imigração BR→EU
 ## Linha geográfica (toda cláusula de representação repete)
 
 - **Dentro** dos confins geográficos dos EUA: só-OAB **não** representa perante o DHS pelas vias de *attorney* `1.2` / G-28 inland.
-- **Fora**: possível sob `292.1(a)(6)` + G-28I, **a critério do oficial** — sem direito adquirido (`faixa-292-1-a-6`).
+- **Fora**: hipótese **residual** sob `292.1(a)(6)` + G-28I, **a critério do oficial**, só em matéria decidida inteiramente em escritório do USCIS no exterior. Não há nenhum no Brasil (conferido em 28/12/2026) — `faixa-292-1-a-6`.
 
 ⛔ **Não escreva** que a estrutura contratual é **“autorizada pelo USCIS”**.  
 ⛔ **Não existe** categoria federal de “consultor de imigração BR→EUA”. O modelo é **arquitetura de conformidade** com a lista fechada do `292.1(e)`, não um *status* que alguém concede (TRAVA 1).
@@ -47,7 +47,8 @@ Listar de forma **positiva** e **fechada**, por exemplo:
 2. Serviços de **direito brasileiro** (certidões, apostila, tradução pública no eixo BR, menor/ECA, saída fiscal/patrimônio — conforme o caso).
 3. Montagem e organização de **dossiê documental** e checklist (sem assinar como representante DHS inland).
 4. **Referral** documentado a *attorney* / org authorized, com critérios e sem garantia de resultado do correspondente.
-5. **Opcional e condicionado:** representação sob `292.1(a)(6)` se a matéria for fora dos EUA **e** o oficial permitir — remeter à skill `faixa-292-1-a-6` e a um anexo de escopo.
+
+⛔ **Não** listar representação sob `292.1(a)(6)` como item padrão do objeto. Caso excepcional, já testado em `faixa-292-1-a-6`, vai em **anexo próprio**, condicionado à permissão prévia do oficial.
 
 ### 2.2 Fora do escopo — o que **não** está (obrigatório)
 
@@ -61,8 +62,8 @@ Cláusula expressamente **negativa**:
 
 ### 2.3 Linha geográfica e formulários de aparência
 
-- Define **onde** a matéria está (dentro × fora) e **quem** assina aparência (ninguém / G-28I / G-28 de B).
-- Se (a)(6): texto de que a aceitação é **discricionária**; se o oficial recusar, o contrato prevê **replanejamento** (referral B, *pro se*, ou término parcial do objeto de representação) **sem** reclassificar o prestador como attorney US.
+- Define **onde** a matéria está (dentro × fora) e **quem** assina aparência (ninguém / G-28 de B; G-28I só no caso excepcional).
+- Se houver anexo (a)(6): texto de que a aceitação é **discricionária**; se o oficial recusar, o contrato prevê **replanejamento** (referral B, *pro se*, ou término parcial do objeto de representação) **sem** reclassificar o prestador como attorney US.
 - Hub de formulários: https://www.uscis.gov/g-28 · `8 CFR 292.4`.
 
 ### 2.4 Honorários e taxas de governo (três linhas)
@@ -91,7 +92,7 @@ O contrato **separa**:
 ### 2.7 Disciplina e ética
 
 - Se B: B está sujeito a regras de *professional conduct* (`8 CFR 292.3`, PA-2026-04).
-- Se A atuar sob (a)(6): A entende que practitioners authorized estão no radar disciplinar do eixo DHS quando aparecem.
+- Se houver anexo (a)(6): A entende que practitioners authorized estão no radar disciplinar do eixo DHS quando aparecem.
 - Remissão à ética da OAB no Brasil (publicidade e contrato) — cross-link soft com família `etica-adv-os`, sem dependência dura.
 
 ### 2.8 Limites de *practice* (`8 CFR 1.2`)
@@ -117,7 +118,7 @@ Quando o objeto for educação/dossiê **sem** representação:
 | “Somos accredited representatives” (for-profit) | Accredited = org nonprofit recognized |
 | “Garantimos green card / visto / prazo de X” | Linguagem de *scam* — Avoid Scams |
 | “Notário resolve o processo de imigração” | *Notario* ≠ *notary* ≠ representante |
-| “G-28I = direito à aparência” | Discricionário sob (a)(6) |
+| “G-28I = direito à aparência” | Discricionário sob (a)(6), e sem escritório do USCIS no Brasil |
 | “Taxa de governo inclusa: US$ …” como verdade eterna | TRAVA 3 — só URL + dia |
 
 ---
@@ -129,7 +130,7 @@ Quando o objeto for educação/dossiê **sem** representação:
 3. Promessa de resultado/prazo? → **cortar**.  
 4. “Consultor federal” / “autorizado USCIS”? → **cortar**.  
 5. Taxa de governo fixa em dólar sem remissão ao G-1055? → **corrigir**.  
-6. Falta cláusula de discricionariedade se vender (a)(6)? → **incluir**.
+6. Contrato oferece representação (a)(6) a partir do Brasil? → **retirar do objeto**. Caso excepcional sem cláusula de discricionariedade? → **incluir**.
 
 ---
 
@@ -137,7 +138,7 @@ Quando o objeto for educação/dossiê **sem** representação:
 
 1. Rodar GATE 2; desenhar A/B/C (`arquitetura-do-servico`).  
 2. Redigir objeto + fora do escopo + linha geográfica + honorários em 3 linhas.  
-3. Anexar (se couber) escopo (a)(6) ou carta de referral a B.  
+3. Anexar carta de referral a B (escopo (a)(6) só no caso excepcional).  
 4. Passar por `o-que-nao-vender` e `captacao-honesta` se o contrato for usado em material de venda.  
 5. Zero número operacional solto de taxa/cota/cut-off.
 
@@ -147,4 +148,4 @@ Quando o objeto for educação/dossiê **sem** representação:
 2. ⛔ Nunca “autorizado pelo USCIS”.  
 3. Linha geográfica nas duas direções.  
 4. Fora do escopo escrito é tão importante quanto o objeto.  
-5. Discricionariedade (a)(6) explícita ou não vender representação federal em nome próprio.
+5. Não vender representação federal em nome próprio; a (a)(6) é exceção em anexo, com discricionariedade explícita.

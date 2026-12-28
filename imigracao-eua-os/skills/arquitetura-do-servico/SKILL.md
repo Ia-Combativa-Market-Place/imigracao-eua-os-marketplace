@@ -16,7 +16,7 @@ description: "Arquitetura A/B/C do serviço de imigração BR→EUA: A = operado
 | Matéria perante o DHS | Só-OAB (sem bar dos EUA) | Quem aparece |
 |---|---|---|
 | **Dentro** dos confins geográficos dos EUA (INA 101(a)(38)) | Só-OAB **não** representa por essa credencial. Lista fechada: 292.1(a)(1)–(5) | Default comercial = camada **B** (attorney/accredited + G-28); hipóteses (a)(2)/(3)/(5) existem sob requisitos próprios; cliente também pode *pro se* |
-| **Fora** dos confins | **Pode** sob `292.1(a)(6)` + G-28I, **a critério do oficial** | Camada A **em nome próprio** só nessa faixa — ver `faixa-292-1-a-6` |
+| **Fora** dos confins | Hipótese **residual**: `292.1(a)(6)` + G-28I, **a critério do oficial**, só em matéria decidida inteiramente em escritório do USCIS no exterior (`1 USCIS-PM D.2`) | No Brasil, ninguém por essa via: não há escritório do USCIS (conferido em 28/12/2026) — ver `faixa-292-1-a-6` |
 
 Lista fechada — `8 CFR 292.1(e)`: *except as set forth in this section, no other person… shall represent others*.  
 Fonte: https://www.ecfr.gov/current/title-8/chapter-I/part-292/section-292.1
@@ -58,7 +58,8 @@ A e B **não** se fundem no marketing. O cliente precisa saber **quem** faz o qu
 | **Educação geral** | mapa de categorias, glossário, diferença AOS × consular **sem** parecer de elegibilidade como *practice* | `8 CFR 1.2` — carve-out ≠ conselho |
 | **Dossiê documental** | organização de provas, checklist, pasta pré-protocolo **sem** assinar como representante DHS inland | TRAVA 2: dossiê completo antes de protocolar |
 | **Referral documentado** | indicação escrita a *attorney* bar dos EUA ou org *recognized* | contrato + `rede-de-correspondentes` |
-| **Faixa (a)(6)** | só se a matéria for **fora** dos EUA e o oficial permitir — skill `faixa-292-1-a-6` | `292.1(a)(6)` + G-28I |
+
+A **faixa (a)(6)** não está nesta lista de propósito: é hipótese residual, testada caso a caso em `faixa-292-1-a-6`, e não receita da camada A.
 
 Definições de *practice* / *preparation* / carve-out de preencher formulário com remuneração **nominal** e **sem** se apresentar como qualificado: `8 CFR 1.2` — https://www.ecfr.gov/current/title-8/chapter-I/part-1/section-1.2
 
@@ -100,7 +101,7 @@ Como escolher e checar B: skill `rede-de-correspondentes`.
 |---|---|
 | Cliente no Brasil montando consular / DS-160 / documentos BR | A forte (dossiê + ponte BR); B só se houver *benefit request* DHS com aparência |
 | Ajuste de status / field office / matéria **dentro** dos EUA | **B obrigatório** para representação; A = BR + dossiê + coordenação |
-| Matéria DHS **fora** dos confins + só-OAB quer aparecer | Avaliar `faixa-292-1-a-6` — discricionário; **não** vender como bar americana |
+| Matéria em escritório do USCIS **em outro país** + só-OAB quer aparecer | Testar `faixa-292-1-a-6`: exige licença no país da matéria e permissão prévia. Em regra, a OAB não basta |
 | Escritório quer “só consultoria de imigração US” sem B | ⛔ Redesenhar ou recusar — ver `o-que-nao-vender` |
 
 ---
@@ -125,7 +126,7 @@ Como escolher e checar B: skill `rede-de-correspondentes`.
 
 ## Encadeamento C7
 
-`trava-de-representacao` → **esta skill** → `faixa-292-1-a-6` (se A atuar em nome próprio fora) → `contrato-e-escopo` → `precificacao-e-proposta` → `rede-de-correspondentes` → `captacao-honesta` / `o-que-nao-vender`.
+`trava-de-representacao` → **esta skill** → `contrato-e-escopo` → `precificacao-e-proposta` → `rede-de-correspondentes` → `captacao-honesta` / `o-que-nao-vender`.
 
 ## Guard
 

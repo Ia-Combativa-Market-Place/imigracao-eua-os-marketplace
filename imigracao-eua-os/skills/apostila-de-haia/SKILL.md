@@ -1,9 +1,9 @@
 ---
 name: apostila-de-haia
-description: "Apostila de Haia no Brasil para documentos públicos usados no exterior (USCIS, consulado, cartório estrangeiro). Norma de aplicação: Resolução CNJ 228/2016 e alterações; portal CNJ lista cartórios autorizados e validação. Use quando o cliente tiver certidão/ato notarial BR a apresentar fora do Brasil, ou ao orçar a etapa de legalização na cadeia documental. Frentes 👤💼. Não confunde apostila com tradução nem com aprovação de visto."
+description: "Apostila de Haia no Brasil para documentos públicos usados no exterior (USCIS, consulado, cartório estrangeiro). Normas: Código Nacional de Normas (Provimento CNJ 149/2023, arts. 1º a 17) e Resolução CNJ 228/2016; portal CNJ lista cartórios autorizados e validação. Use quando o cliente tiver certidão/ato notarial BR a apresentar fora do Brasil, ou ao orçar a etapa de legalização na cadeia documental. Frentes 👤💼. Não confunde apostila com tradução nem com aprovação de visto."
 ---
 
-# APOSTILA-DE-HAIA — Res. CNJ 228/2016 · onde apostilar
+# APOSTILA-DE-HAIA — Prov. CNJ 149/2023 · Res. CNJ 228/2016 · onde apostilar
 
 > **Camada C8 · Ponte Brasil.** Frentes: 👤 imigrante · 💼 comercial.  
 > ⚖️ entra só como orquestração cartorária (não substitui *counsel* US).  
@@ -20,8 +20,17 @@ description: "Apostila de Haia no Brasil para documentos públicos usados no ext
 Portal CNJ (definição, cartórios, validação) — ler no dia:  
 https://www.cnj.jus.br/poder-judiciario/relacoes-internacionais/apostila-da-haia/
 
-Norma de aplicação no Brasil: **Resolução CNJ nº 228/2016** (+ alterações posteriores, incl. fluxos digitais quando vigentes):  
-https://atos.cnj.jus.br/atos/detalhar/2299
+Normas de aplicação no Brasil (conferidas em 28/12/2026; reler no dia):
+
+- **Código Nacional de Normas — Provimento CNJ nº 149/2023, arts. 1º a 17:** é onde está o **procedimento** hoje. https://atos.cnj.jus.br/atos/detalhar/5243  
+- **Resolução CNJ nº 228/2016**, em vigor, alterada pelas Res. 247/2018, 302/2019 e 392/2021: https://atos.cnj.jus.br/atos/detalhar/2299
+
+| Ponto útil | Artigo do Prov. 149/2023 |
+|---|---|
+| Qualquer notário ou registrador **cadastrado** pode apostilar, *"independentemente de especialização do serviço ou de circunscrição territorial"* | 4º, §1º |
+| Prazo de entrega: não pode passar de **5 dias** | 9º |
+| Documento eletrônico pode ser apostilado sem imprimir, se compatível e assinado eletronicamente | 14 |
+| **Tradução** só recebe apostila se feita por tradutor público ou *ad hoc* da junta comercial | 15 |
 
 Cartórios autorizados:  
 https://www.cnj.jus.br/poder-judiciario/relacoes-internacionais/apostila-da-haia/cartorios-autorizados/
@@ -50,11 +59,18 @@ Os EUA são Parte da Convenção. Uso típico: certidões BR apostiladas para US
 ## Protocolo de emissão (ordem que evita refazer)
 
 1. **Corrigir o documento-base** (averbação, nome, inteiro teor) **antes** de apostilar.  
-2. Escolher **cartório autorizado** na lista CNJ (estado competente / regras do portal).  
-3. Emitir a apostila (papel ou meio digital se o fluxo CNJ vigente permitir para aquele ato — **ler o ato CNJ atual**).  
+2. Escolher **qualquer cartório cadastrado** na lista CNJ. **Não** precisa ser do estado que emitiu o documento (Prov. 149/2023, art. 4º, §1º).  
+3. Emitir a apostila, em papel ou em meio eletrônico (Prov. 149/2023, art. 14).  
 4. **Validar** no sistema CNJ quando aplicável.  
 5. Seguir para tradução conforme o **destino** (`traducao-publica` — ⛔ não assumir que "juramentada BR" é regra USCIS).  
 6. Anexar ao dossiê (`dossie-pre-protocolo` ou dossiê consular).
+
+### Quando a **tradução** também vai apostilada (Prov. 149/2023, art. 15)
+
+- Só se apostila tradução de **tradutor público** ou nomeado *ad hoc* pela junta comercial.  
+- São **duas apostilas distintas**: primeiro a do **documento original**, depois a da **tradução** (§1º).  
+- Documento bilíngue **não** dispensa a tradução juramentada para esse fim (§2º).  
+- ⛔ Isto é regra **brasileira de apostilamento**. **Não** significa que o USCIS exija tradução juramentada nem tradução apostilada: para o USCIS vale o `8 CFR 103.2(b)(3)` (`traducao-publica`).
 
 ### Formato de saída
 
@@ -67,6 +83,7 @@ Os EUA são Parte da Convenção. Uso típico: certidões BR apostiladas para US
 - Meio: físico | digital (se aplicável)
 - Validação CNJ: feita | pendente | N/A
 - Próximo elo: tradução? (sim/não — ver traducao-publica)
+- O destino pede a TRADUÇÃO apostilada? sim → tradutor público + 2 apostilas | não
 ```
 
 ---
@@ -92,9 +109,9 @@ Os EUA são Parte da Convenção. Uso típico: certidões BR apostiladas para US
 
 ## Guard (inviolável)
 
-1. Fonte de topo no BR: **CNJ** (portal + Res. 228/2016 e atos).  
+1. Fonte de topo no BR: **CNJ** (Prov. 149/2023, arts. 1º a 17 + Res. 228/2016 + portal).  
 2. Fonte de topo no destino EUA: instruções do form / `travel.state.gov` / embaixada — com **data**.  
 3. Zero taxa cartorial hardcoded (valores mudam por cartório/tabela).  
-4. Não misturar apostila com tradução juramentada.  
+4. Não misturar apostila com tradução juramentada. A regra das duas apostilas só entra quando o destino pede a tradução apostilada.  
 5. Não afirmar que "todo documento para o USCIS precisa de apostila" sem a instrução do form.  
 6. Encadear `trava-de-representacao` se a conversa deslizar para "nós protocolamos no USCIS".

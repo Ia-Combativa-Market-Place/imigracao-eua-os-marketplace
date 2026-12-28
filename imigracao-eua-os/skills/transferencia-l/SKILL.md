@@ -62,6 +62,11 @@ Green card (ex.: EB-1C multinacional) **pode** coexistir na arquitetura dual-int
 - Extensão / individualização: seguir página I-129 e eCFR.  
 Fees de *fraud prevention* / Border Security Act para certos empregadores grandes: **só** na tabela DOS/USCIS do dia — **nunca** copiar dólar no corpo.
 
+### Taxa 9-11 *Biometric* — mudou em 09/09/2026
+
+Empregador com **50 ou mais** empregados nos EUA e **mais de 50%** deles em H-1B/L-1 paga essa taxa também em **toda petição de extensão**, mesmo sem troca de empregador; antes a cobrança acompanhava a taxa antifraude. Petição inicial: continua devida (91 FR 51360).  
+https://www.federalregister.gov/d/2026-16231 · orientação do USCIS de 27/10/2026 (2 USCIS-PM L.7): https://www.uscis.gov/policy-manual/updates — conferido em 28/12/2026.
+
 ---
 
 ## 3. L-1A × L-1B — o que a RFE costuma atacar
@@ -80,7 +85,9 @@ Definições de *managerial* e *executive*: `8 U.S.C. 1101(a)(44)`.
 ## 4. Trabalho do cônjuge L-2
 
 USCIS: cônjuge L-2 com autorização de emprego **incident to status** em regimes publicados (códigos L-2S etc. na prática atual).  
-✅ Confirmar na página USCIS L-2 / EAD **no dia**.  
+A prova é o **I-94 com a anotação L-2S**; o EAD é opcional. https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager  
+**Quem usa EAD:** acabou a prorrogação automática na renovação (regra final vigente em 14/10/2026, 91 FR 65306). O EAD vale até a data impressa; a autorização pelo status L-2S continua enquanto o status for válido. https://www.federalregister.gov/d/2026-20955  
+✅ Confirmar na página USCIS L-2 / EAD **no dia** (conferido em 28/12/2026).  
 ⛔ Não afirmar regra de EAD de memória se a página mudou.
 
 ---
@@ -90,7 +97,7 @@ USCIS: cônjuge L-2 com autorização de emprego **incident to status** em regim
 | Frente | Entrega |
 |---|---|
 | 💼 | Package societário + employment proof + job description; bridging com counsel US; proposta honesta (sem “L garantido”); separar honorário BR × fee (URL) × attorney US |
-| ⚖️ | I-129 L-1A/B, blanket, RFE de specialized knowledge, new office, compliance; inland = G-28 attorney US; matéria fora dos EUA = `292.1(a)(6)` + G-28I |
+| ⚖️ | I-129 L-1A/B, blanket, RFE de specialized knowledge, new office, compliance; inland = G-28 attorney US; matéria fora dos EUA = `292.1(a)(6)`, hipótese residual, sem escritório do USCIS no Brasil (`faixa-292-1-a-6`) |
 | 👤 | Explicar 1 ano / 3 anos, dual intent, tetos 5/7 anos, que o **empregador** pede |
 
 ---
@@ -99,7 +106,7 @@ USCIS: cônjuge L-2 com autorização de emprego **incident to status** em regim
 
 - Não confundir L-1 com **H-1B** (cap, LCA, specialty occupation).  
 - Não confundir L-1A com **EB-1C** (imigrante) — skills C4.  
-- Fees e alertas H.R.1 em I-129: `varredura-de-vigencia` + G-1055.  
+- Fees (inclusive 9-11 *Biometric* em extensões) e alertas H.R.1 em I-129: `varredura-de-vigencia` + G-1055.  
 - Consular: `dossie-consular-ds160` · `entrevista-consular`.
 
 ## Guard

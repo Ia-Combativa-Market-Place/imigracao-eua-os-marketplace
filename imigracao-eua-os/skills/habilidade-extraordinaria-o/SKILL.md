@@ -33,7 +33,7 @@ URL: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title8-section
 Petição do empregador/agente: `1184(c)` — aprovação **antes** do visto; petição aprovada **não** prova sozinha o status não-imigrante.  
 Consultation com peer group / labor/management: `1184(c)(3)` e `214.2(o)`.
 
-Duração: “for such period as the Attorney General may specify” ligada ao evento/atividade (`1184(a)(2)(A)` e regulamento) — **ler eCFR/página USCIS no dia** para initial/extension; **não** inventar anos de memória.
+Duração: “for such period as the Attorney General may specify” ligada ao evento/atividade (`1184(a)(2)(A)` e regulamento) . Pelo regulamento, a petição O-1 vale pelo tempo necessário ao evento ou atividade, **até 3 anos** (`8 CFR 214.2(o)(6)(iii)`). Extensão: **ler eCFR/página USCIS no dia**.
 
 ---
 
@@ -64,14 +64,15 @@ A prática USCIS e o `214.2(o)` separam evidência de:
 ## 3. O-2 e O-3
 
 - **O-2:** essencialidade, skills não genéricas, experiência com o O-1 (especialmente MPTV). Petição separada / linkada conforme instruções I-129.  
-- **O-3:** dependentes; trabalho do O-3 **não** assumir — checar página USCIS no dia (em regra O-3 não é dual work auth automático como L-2S).
+- **O-3:** dependentes; **não** podem trabalhar, salvo se tiverem autorização de emprego própria (`8 CFR 214.2(o)(6)(iv)`). Não é como o L-2S.
 
 ---
 
 ## 4. Dual intent e 214(b)
 
 O-1 **não** está na lista estatutária de exclusões de `1184(b)` (L, V, H(i) exceto b1).  
-A política/prática sobre intenção imigrante em O é **mais nuançada** que H-1B/L — **não** afirmar dual intent “igual H-1B” sem base de Policy Manual/precedente lido no dia.  
+O regulamento, porém, protege o **O-1**: certificação de trabalho permanente aprovada ou petição de preferência protocolada **não** é motivo para negar a petição O-1, sua extensão, a admissão ou a mudança de status, e o O-1 pode buscar a residência ao mesmo tempo (`8 CFR 214.2(o)(13)`). https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2  
+⛔ Não chamar de “igual ao H-1B”: a base é regulamentar, não a exceção do `1184(b)`. O dispositivo fala do **O-1**; não estender ao O-2/O-3 sem base.  
 Se houver I-140/EB paralelo: honestidade no DS-160 + counsel; não ensinar fraude de visto.
 
 ---
@@ -102,4 +103,5 @@ Fees e premium processing: **só** G-1055 + página I-129/I-907 no dia.
 2. Critérios no **eCFR/página USCIS lidos**, não de memória.  
 3. O ≠ EB-1A (não-imigrante × imigrante).  
 4. Negativa sem RFE possível — dossiê completo na primeira.  
-5. Zero taxa hardcoded. Dispositivo + URL de topo.
+5. O-1: até 3 anos por petição; O-3 sem trabalho automático; petição de green card não derruba o O-1 (`214.2(o)(13)`).  
+6. Zero taxa hardcoded. Dispositivo + URL de topo.
